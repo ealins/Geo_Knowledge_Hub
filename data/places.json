@@ -307,6 +307,10 @@
   "src": "city",
   "t": "2026-11-28T05:11:31.602Z"
  },
+ "city|armidale region|AU": {
+  "miss": true,
+  "t": "2026-11-29T05:11:35.025Z"
+ },
  "city|armilla|ES": {
   "lat": 37.14386,
   "lon": -3.62534,
@@ -865,7 +869,7 @@
  },
  "city|bouches-du-rhône|FR": {
   "miss": true,
-  "t": "2026-11-22T05:11:14.781Z"
+  "t": "2026-11-29T05:11:35.336Z"
  },
  "city|bourg-en-bresse|FR": {
   "lat": 46.20574,
@@ -1821,7 +1825,7 @@
  },
  "city|doornik|BE": {
   "miss": true,
-  "t": "2026-11-22T05:11:15.088Z"
+  "t": "2026-11-29T05:11:36.134Z"
  },
  "city|doral|US": {
   "lat": 25.81954,
@@ -1926,6 +1930,14 @@
   "cc": "AU",
   "src": "city",
   "t": "2026-11-05T13:30:38.949Z"
+ },
+ "city|east grand forks|US": {
+  "lat": 47.92998,
+  "lon": -97.02452,
+  "city": "East Grand Forks",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-11-29T05:11:35.026Z"
  },
  "city|east lake-orient park|US": {
   "lat": 27.98269,
@@ -3659,6 +3671,14 @@
   "src": "city",
   "t": "2026-11-11T13:01:18.991Z"
  },
+ "city|lippstadt|DE": {
+  "lat": 51.67369,
+  "lon": 8.34482,
+  "city": "Lippstadt",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-11-29T05:11:35.026Z"
+ },
  "city|lisburn|GB": {
   "lat": 54.52337,
   "lon": -6.03527,
@@ -4622,6 +4642,14 @@
  "city|oskemen/ust-kamenogorsk kazakhstan|": {
   "miss": true,
   "t": "2026-11-27T09:07:20.014Z"
+ },
+ "city|osnabrück|DE": {
+  "lat": 52.27411,
+  "lon": 8.05056,
+  "city": "Osnabrück",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-11-29T05:11:35.026Z"
  },
  "city|ottawa|CA": {
   "lat": 45.41117,
@@ -6315,6 +6343,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:49.348Z"
  },
+ "city|utrecht|NL": {
+  "lat": 52.09083,
+  "lon": 5.12222,
+  "city": "Utrecht",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-11-29T05:11:35.336Z"
+ },
  "city|val-d'or|CA": {
   "lat": 48.0974,
   "lon": -77.79737,
@@ -6957,7 +6993,7 @@
  },
  "ror|american university|US": {
   "miss": true,
-  "t": "2026-11-22T05:11:15.879Z"
+  "t": "2026-11-29T05:11:35.663Z"
  },
  "ror|apex geomatics construction surveyors ltd|CA": {
   "miss": true,
@@ -7386,6 +7422,14 @@
   "cc": "US",
   "src": "ror",
   "t": "2026-11-05T00:35:58.500Z"
+ },
+ "ror|university of birmingham|GB": {
+  "lat": 52.48142,
+  "lon": -1.89983,
+  "city": "Birmingham",
+  "cc": "GB",
+  "src": "ror",
+  "t": "2026-11-29T05:11:35.826Z"
  },
  "ror|university of bristol|": {
   "lat": 51.45523,
