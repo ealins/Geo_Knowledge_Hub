@@ -183,7 +183,7 @@ function section(it) {
   }
   if (it.kind === "event" && upcoming(it)) return "Upcoming events";
   if (it.open_posting) return "Open postings without a closing date";
-  if (it.register) return "Programmes without a listed deadline";
+  if (it.kind === "course") return "Programmes without a listed deadline";
   return "Other";
 }
 

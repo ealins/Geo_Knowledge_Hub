@@ -162,7 +162,8 @@ function filtered(ignoreKind, ignoreDomain, ignoreSub, ignoreWhere) {
     (!st.ptype || it.kind !== "job" || ptypeOf(it) === st.ptype) &&
     (!st.source || it.source_name === st.source) &&
     (!st.newOnly || isNew(it)) &&
-    (!NEEDS_DEADLINE.has(it.kind) || st.unlisted || (it.deadline && Date.parse(it.deadline) >= Date.now()) || upcoming(it) || it.open_posting || it.register) &&
+    // Programmes are standing offers, so they are listed with or without a deadline.
+    (!NEEDS_DEADLINE.has(it.kind) || it.kind === "course" || st.unlisted || (it.deadline && Date.parse(it.deadline) >= Date.now()) || upcoming(it) || it.open_posting) &&
     (!st.savedOnly || saved.has(it.id)) &&
     (!q || [it.title, it.source_name, (it.matched || []).join(" ")].join(" ").toLowerCase().includes(q)));
 }
