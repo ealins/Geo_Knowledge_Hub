@@ -1,0 +1,41 @@
+name: Open programme data
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Weekly, Tuesday 05:19 UTC. The registers change monthly or less often.
+    - cron: "19 5 * * 2"
+  push:
+    branches: [main]
+    paths: ["scripts/opendata.mjs", "scripts/opendata-lib.mjs", "config/opendata.json", ".github/workflows/opendata.yml"]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: geo-radar-opendata
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Import programmes from open registers
+        run: node scripts/opendata.mjs
+      - name: Commit result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/programmes-opendata.json
+          if git diff --cached --quiet; then echo "No changes."; else
+            git commit -m "opendata: refresh programmes"; git pull --rebase -q; git push; fi
+      - name: Start the radar so the new data goes live now
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run radar.yml --ref main

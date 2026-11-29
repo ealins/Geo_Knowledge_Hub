@@ -3,7 +3,7 @@ const ORG_WORDS = /univers|hochschule|institut|college|fraunhofer|\bdlr\b|max[- 
 const GENERIC_PLACE = /^(remote|hybrid|home ?office|deutschland|germany|united kingdom|uk|usa|united states|canada|netherlands|nederland|switzerland|schweiz|austria|österreich|australia|france|europe|worldwide|bundesweit|not stated)$/i;
 
 const US_STATES = new Set("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC".split(" "));
-const TRUSTED_CC = /^(adzuna|discovered-programmes|jobsac)/; // these sources end the location with an ISO country code
+const TRUSTED_CC = /^(adzuna|discovered-programmes|cricos|jobsac)/; // these sources end the location with an ISO country code
 const DISTRICT = /^(altstadt|neustadt|innenstadt|stadtmitte|mitte|zentrum|nord|süd|ost|west|city centre|city center)$/i;
 
 export function ccOf(location = "", source = "") {
@@ -15,7 +15,7 @@ export function ccOf(location = "", source = "") {
 
 export function orgOf(it) {
   const loc = it.location || "";
-  if (it.kind === "course" && it.source === "discovered-programmes") {
+  if (it.kind === "course" && /^(discovered-programmes$|cricos)/.test(it.source || "")) {
     // The whole location names the campus ("University of California, Los Angeles"), so keep it all but the country code.
     const cc = ccOf(loc, it.source);
     const name = (cc ? loc.replace(/,\s*[A-Za-z]{2}\s*$/, "") : loc).trim();

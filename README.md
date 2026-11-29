@@ -72,6 +72,7 @@ It is not a research database or a search engine. It is a short, fresh list: wha
 3. **Find deadlines.** [`scripts/deadline.mjs`](scripts/deadline.mjs) opens the item's own page and reads the closing date, first from schema.org JSON-LD (`validThrough`), then from dates written next to words like "deadline", "closing date", "apply by" or "Bewerbungsfrist".
 4. **Discover.** Three extra jobs widen the net without manual source lists:
    - [`discover.mjs`](scripts/discover.mjs) (weekly): ranks universities by recent output in the field via OpenAlex, then finds their programme pages and deadlines.
+   - [`opendata.mjs`](scripts/opendata.mjs) (weekly): imports geospatial programmes from official registers, with level, language, duration and fees. Australia: [CRICOS](https://data.gov.au/data/dataset/cricos), © Australian Government, [CC BY 2.5 AU](https://creativecommons.org/licenses/by/2.5/au/), filtered and reformatted.
    - [`discover-events.mjs`](scripts/discover-events.mjs) (daily): starts from ISPRS member societies and related calendars, visits each organisation and keeps upcoming events.
    - [`adzuna.mjs`](scripts/adzuna.mjs) (daily, capped): job search via the Adzuna API.
 5. **Render JavaScript pages.** The Worker ([`worker/index.js`](worker/index.js)) renders career pages that need a browser (Cloudflare Browser Rendering) twice a day and stores the links in KV; the radar reads them from `/api/collected`.
@@ -161,6 +162,7 @@ Nothing in the code is specific to geoinformatics. To build a radar for another 
 | `config/collector.json` | Career pages the Worker renders in a browser |
 | `config/discover.json` | Programme discovery: OpenAlex queries, countries, limits per university |
 | `config/discover-events.json` | Event discovery: societies, hubs, hosts to include or skip |
+| `config/opendata.json` | Open programme registers: search terms and study levels |
 | `config/adzuna.json` | Adzuna queries and daily call cap |
 
 Set `enabled: true` on a source only after its URL has been checked.

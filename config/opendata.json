@@ -1,0 +1,10 @@
+{
+  "_comment": "Programme registers published as open data. Used by scripts/opendata.mjs.",
+  "cricos": {
+    "api": "https://data.gov.au/data/api/3/action/datastore_search",
+    "resource_id": "48cacf69-2082-415e-9595-f17d0c3a4af0",
+    "field": "0311 - Geomatic Engineering",
+    "queries": ["geospatial", "spatial", "geomatic", "surveying", "geographic", "geographical", "GIS", "remote sensing", "photogrammetry", "geodesy", "earth observation"],
+    "levels": ["Bachelor Degree", "Bachelor Honours Degree", "Graduate Certificate", "Graduate Diploma", "Masters Degree (Coursework)", "Masters Degree (Research)", "Masters Degree (Extended)", "Doctoral Degree"]
+  }
+}

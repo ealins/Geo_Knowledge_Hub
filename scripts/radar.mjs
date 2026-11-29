@@ -9,6 +9,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { getEnabledSources } from "./source-config.mjs";
 import { UA, fetchText, robotsAllows } from "./net.mjs";
+import { dedupe } from "./dedupe.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA_DIR = path.join(ROOT, "data");
@@ -430,6 +431,7 @@ function classify(raw, source) {
   return {
     ...paper,
     ...(closed ? { apply_closed: true } : {}),
+    ...(raw.facts ? { facts: raw.facts, register: true } : {}),
     ...(raw.open_posting ? { open_posting: true } : {}),
     id: createHash("sha1").update(raw.link).digest("hex").slice(0, 16),
     title: raw.title,
@@ -464,6 +466,14 @@ async function runSource(src, statusOut) {
       const raw = file.items.map((p) => ({ title: p.title, link: p.url, date: "", summary: `${p.summary || ""} ${p.university}`, deadline: p.deadline || "", location: `${p.university}, ${p.country}` }));
       const kept = raw.map((r) => classify(r, src)).filter(Boolean);
       statusOut[src.id] = { state: "ok", last_checked: nowIso, last_success: nowIso, items_found: raw.length, items_matched: kept.length, consecutive_failures: 0, last_error: null };
+      return kept;
+    }
+    if (src.type === "opendata") {
+      // Programmes from official registers (scripts/opendata.mjs). Facts come from the register, so no page is read for them.
+      const file = await readJson(path.join(DATA_DIR, "programmes-opendata.json"), { items: [] });
+      const raw = file.items.map((p) => ({ title: p.title, link: p.url, date: "", summary: `${p.university}. ${p.field}. Data: CRICOS, Australian Government, CC BY 2.5 AU (creativecommons.org/licenses/by/2.5/au/), reformatted.`, deadline: "", location: `${p.university}, ${p.country}`, facts: p.facts }));
+      const kept = raw.map((r) => classify(r, src)).filter(Boolean);
+      statusOut[src.id] = { state: "ok", last_checked: nowIso, last_success: nowIso, items_found: raw.length, items_matched: kept.length, consecutive_failures: 0, last_error: null, note: file.generated_at ? `register data of ${file.generated_at.slice(0, 10)}` : "no register data yet" };
       return kept;
     }
     if (src.type === "adzuna") {
@@ -609,7 +619,7 @@ for (const it of fresh) {
 // Listing pages (html) show only what is currently open: if such a source was
 // read successfully and an item is no longer on it, the item is gone. Feeds
 // and APIs roll over quickly, so their items keep the per-kind window instead.
-const htmlOk = new Set(enabled.filter((s) => ["html", "jobtech", "reed", "jobsacuk", "euraxess", "adzuna", "collected", "boards", "page", "discovered", "discovered-events", "curated"].includes(s.type) && statusOut[s.id]?.state === "ok").map((s) => s.id));
+const htmlOk = new Set(enabled.filter((s) => ["html", "jobtech", "reed", "jobsacuk", "euraxess", "adzuna", "collected", "boards", "page", "discovered", "discovered-events", "curated", "opendata"].includes(s.type) && statusOut[s.id]?.state === "ok").map((s) => s.id));
 const enabledIds = new Set(enabled.map((s) => s.id));
 for (const it of previous.items ?? []) {
   if (merged.has(it.id) || htmlOk.has(it.source) || !enabledIds.has(it.source)) continue;
@@ -622,7 +632,7 @@ const ENRICH_KINDS = new Set(["job", "course", "event", "funding"]);
 const isCall = (i) => i.kind === "paper" && i.call;
 const RECHECK_MS = 3 * 864e5;
 const todo = [...merged.values()].filter(
-  (i) => (ENRICH_KINDS.has(i.kind) || isCall(i)) && !i.deadline && !i.apply_closed && !i.open_posting && (!i.deadline_checked || now.getTime() - Date.parse(i.deadline_checked) > RECHECK_MS),
+  (i) => (ENRICH_KINDS.has(i.kind) || isCall(i)) && !i.register && !i.deadline && !i.apply_closed && !i.open_posting && (!i.deadline_checked || now.getTime() - Date.parse(i.deadline_checked) > RECHECK_MS),
 ).slice(0, 80);
 for (let n = 0; n < todo.length; n += 8) {
   await Promise.all(
@@ -651,17 +661,7 @@ const items = [...merged.values()]
   .filter((i) => !i.deadline || Date.parse(i.deadline) >= now.getTime() || (i.kind === "event" && i.ends))
   .sort((a, b) => b.first_seen.localeCompare(a.first_seen));
 
-// The same position or event often arrives from several sources (a university
-// page and a job board). Keep one: the entry with a closing date, else the first.
-const normTitle = (s) => s.toLowerCase().replace(/\([^)]*\)|\[[^\]]*\]/g, " ").replace(/[^\p{L}\p{N}]+/gu, " ").trim().slice(0, 70);
-const bestByKey = new Map();
-for (const it of items) {
-  if (!["job", "event", "course"].includes(it.kind)) continue;
-  const key = `${it.kind}|${normTitle(it.title)}`;
-  const cur = bestByKey.get(key);
-  if (!cur || (!cur.deadline && it.deadline)) bestByKey.set(key, it);
-}
-const dedupedItems = items.filter((it) => !["job", "event", "course"].includes(it.kind) || bestByKey.get(`${it.kind}|${normTitle(it.title)}`) === it);
+const dedupedItems = dedupe(items);
 items.length = 0;
 items.push(...dedupedItems);
 

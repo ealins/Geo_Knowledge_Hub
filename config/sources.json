@@ -784,6 +784,16 @@
       "enabled": true
     },
     {
+      "id": "cricos-australia",
+      "name": "CRICOS register (Australia)",
+      "url": "https://geoacademic.app/data/programmes-opendata.json",
+      "type": "opendata",
+      "kind": "course",
+      "on_topic": true,
+      "tag": "programme",
+      "enabled": true
+    },
+    {
       "id": "isprs-calendar-2026",
       "name": "ISPRS Calendar 2026",
       "url": "https://www.isprs.org/calendar/2026.aspx",
