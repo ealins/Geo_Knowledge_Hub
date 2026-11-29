@@ -215,6 +215,10 @@
   "src": "city",
   "t": "2026-11-19T05:11:27.125Z"
  },
+ "city|altstadt-lehel|DE": {
+  "miss": true,
+  "t": "2026-11-29T06:06:44.610Z"
+ },
  "city|altstadt-nord|DE": {
   "lat": 50.93893,
   "lon": 6.95752,
@@ -354,6 +358,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-27T05:11:24.696Z"
+ },
+ "city|asturias|ES": {
+  "lat": 43.56357,
+  "lon": -6.03462,
+  "city": "Asturias Airport",
+  "cc": "ES",
+  "src": "city",
+  "t": "2026-11-29T06:06:44.610Z"
  },
  "city|atlanta|US": {
   "lat": 33.749,
