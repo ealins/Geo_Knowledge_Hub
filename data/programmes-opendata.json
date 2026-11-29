@@ -1,0 +1,680 @@
+{
+  "generated_at": "2026-11-29T23:12:59.938Z",
+  "source": "CRICOS, Australian Government",
+  "licence": "CC BY 2.5 AU",
+  "count": 48,
+  "items": [
+    {
+      "code": "107551B",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=107551B",
+      "title": "Master of Applied Spatial Science",
+      "university": "Charles Darwin University",
+      "country": "AU",
+      "field": "Agriculture, Environmental and Related Studies, n.e.c.",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "2 years",
+        "tuition": "AUD 74,448 total (international)"
+      }
+    },
+    {
+      "code": "110733C",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=110733C",
+      "title": "Bachelor of Mine and Engineering Surveying",
+      "university": "Curtin University",
+      "country": "AU",
+      "field": "Surveying",
+      "facts": {
+        "degree": "Bachelor",
+        "language": "English",
+        "duration": "3 years",
+        "tuition": "AUD 136,784 total (international)"
+      }
+    },
+    {
+      "code": "003922M",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=003922M",
+      "title": "Bachelor of Surveying",
+      "university": "Curtin University",
+      "country": "AU",
+      "field": "Surveying",
+      "facts": {
+        "degree": "Bachelor",
+        "language": "English",
+        "duration": "4 years",
+        "tuition": "AUD 157,700 total (international)"
+      }
+    },
+    {
+      "code": "102612A",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=102612A",
+      "title": "Bachelor of Surveying (Honours)",
+      "university": "Curtin University",
+      "country": "AU",
+      "field": "Surveying",
+      "facts": {
+        "degree": "Bachelor (Honours)",
+        "language": "English",
+        "duration": "4 years",
+        "tuition": "AUD 186,904 total (international)"
+      }
+    },
+    {
+      "code": "103848F",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=103848F",
+      "title": "Bachelor of Surveying Technology",
+      "university": "Curtin University",
+      "country": "AU",
+      "field": "Surveying",
+      "facts": {
+        "degree": "Bachelor",
+        "language": "English",
+        "duration": "3 years",
+        "tuition": "AUD 112,545 total (international)"
+      }
+    },
+    {
+      "code": "006092J",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=006092J",
+      "title": "Doctor of Philosophy (Spatial Sciences) Research",
+      "university": "Curtin University",
+      "country": "AU",
+      "field": "Surveying",
+      "facts": {
+        "degree": "Doctorate",
+        "language": "English",
+        "duration": "4 years",
+        "tuition": "AUD 168,580 total (international)"
+      }
+    },
+    {
+      "code": "0100582",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=0100582",
+      "title": "Graduate Certificate in Geospatial Intelligence",
+      "university": "Curtin University",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.e.c.",
+      "facts": {
+        "degree": "Graduate certificate",
+        "language": "English",
+        "duration": "26 weeks",
+        "tuition": "AUD 26,068 total (international)"
+      }
+    },
+    {
+      "code": "0100578",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=0100578",
+      "title": "Graduate Diploma in Geospatial Intelligence",
+      "university": "Curtin University",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.f.d.",
+      "facts": {
+        "degree": "Graduate diploma",
+        "language": "English",
+        "duration": "1 year",
+        "tuition": "AUD 50,136 total (international)"
+      }
+    },
+    {
+      "code": "0100574",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=0100574",
+      "title": "Master of Geospatial Intelligence",
+      "university": "Curtin University",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.f.d.",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "2 years",
+        "tuition": "AUD 98,272 total (international)"
+      }
+    },
+    {
+      "code": "074579M",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=074579M",
+      "title": "Master of Philosophy (Geographic Information Science)",
+      "university": "Curtin University",
+      "country": "AU",
+      "field": "Information Systems, n.e.c.",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "2 years",
+        "tuition": "AUD 86,554 total (international)"
+      }
+    },
+    {
+      "code": "061522B",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=061522B",
+      "title": "Master of Philosophy (Surveying and Mapping)",
+      "university": "Curtin University",
+      "country": "AU",
+      "field": "Surveying",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "2 years",
+        "tuition": "AUD 86,554 total (international)"
+      }
+    },
+    {
+      "code": "056083G",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=056083G",
+      "title": "Master of Science (Geospatial Science)",
+      "university": "Curtin University",
+      "country": "AU",
+      "field": "Information Systems, n.e.c.",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "2 years",
+        "tuition": ""
+      }
+    },
+    {
+      "code": "110618F",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=110618F",
+      "title": "Bachelor of Geospatial Information Systems",
+      "university": "Flinders University",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.e.c.",
+      "facts": {
+        "degree": "Bachelor",
+        "language": "English",
+        "duration": "3 years",
+        "tuition": "AUD 112,900 total (international)"
+      }
+    },
+    {
+      "code": "110619E",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=110619E",
+      "title": "Bachelor of Geospatial Information Systems (Honours)",
+      "university": "Flinders University",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.e.c.",
+      "facts": {
+        "degree": "Bachelor (Honours)",
+        "language": "English",
+        "duration": "1 year",
+        "tuition": "AUD 36,000 total (international)"
+      }
+    },
+    {
+      "code": "114450D",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=114450D",
+      "title": "Bachelor of Geospatial Information Systems, Bachelor of Surveying",
+      "university": "Flinders University",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.e.c.",
+      "facts": {
+        "degree": "Bachelor",
+        "language": "English",
+        "duration": "4 years",
+        "tuition": "AUD 169,400 total (international)"
+      }
+    },
+    {
+      "code": "110620A",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=110620A",
+      "title": "Graduate Certificate in Geospatial Information Systems",
+      "university": "Flinders University",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.e.c.",
+      "facts": {
+        "degree": "Graduate certificate",
+        "language": "English",
+        "duration": "26 weeks",
+        "tuition": "AUD 17,750 total (international)"
+      }
+    },
+    {
+      "code": "110621M",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=110621M",
+      "title": "Graduate Diploma in Geospatial Information Systems",
+      "university": "Flinders University",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.e.c.",
+      "facts": {
+        "degree": "Graduate diploma",
+        "language": "English",
+        "duration": "1 year",
+        "tuition": "AUD 35,500 total (international)"
+      }
+    },
+    {
+      "code": "110622K",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=110622K",
+      "title": "Master of Geospatial Information Systems",
+      "university": "Flinders University",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.e.c.",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "2 years",
+        "tuition": "AUD 72,600 total (international)"
+      }
+    },
+    {
+      "code": "112792J",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=112792J",
+      "title": "Master of Geographical Information Science and Technology",
+      "university": "Monash University",
+      "country": "AU",
+      "field": "Natural and Physical Sciences, n.e.c.",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "2 years",
+        "tuition": "AUD 124,918 total (international)"
+      }
+    },
+    {
+      "code": "110980K",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=110980K",
+      "title": "Bachelor of Geospatial Science (Honours)",
+      "university": "Royal Melbourne Institute of Technology",
+      "country": "AU",
+      "field": "Surveying",
+      "facts": {
+        "degree": "Bachelor (Honours)",
+        "language": "English",
+        "duration": "4 years",
+        "tuition": "AUD 191,040 total (international)"
+      }
+    },
+    {
+      "code": "121140D",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=121140D",
+      "title": "Bachelor of Science (Geospatial Science) (Honours)",
+      "university": "Royal Melbourne Institute of Technology",
+      "country": "AU",
+      "field": "Physics",
+      "facts": {
+        "degree": "Bachelor (Honours)",
+        "language": "English",
+        "duration": "1 year",
+        "tuition": "AUD 45,120 total (international)"
+      }
+    },
+    {
+      "code": "110978D",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=110978D",
+      "title": "Bachelor of Surveying (Honours)",
+      "university": "Royal Melbourne Institute of Technology",
+      "country": "AU",
+      "field": "Surveying",
+      "facts": {
+        "degree": "Bachelor (Honours)",
+        "language": "English",
+        "duration": "4 years",
+        "tuition": "AUD 191,040 total (international)"
+      }
+    },
+    {
+      "code": "079727G",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=079727G",
+      "title": "Doctor of Philosophy (Geospatial Sciences)",
+      "university": "Royal Melbourne Institute of Technology",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.f.d.",
+      "facts": {
+        "degree": "Doctorate",
+        "language": "English",
+        "duration": "4 years",
+        "tuition": "AUD 176,640 total (international)"
+      }
+    },
+    {
+      "code": "092796G",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=092796G",
+      "title": "Master of Geospatial Science",
+      "university": "Royal Melbourne Institute of Technology",
+      "country": "AU",
+      "field": "Surveying",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "2 years",
+        "tuition": "AUD 95,040 total (international)"
+      }
+    },
+    {
+      "code": "079825F",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=079825F",
+      "title": "Master of Science (Geospatial Sciences)",
+      "university": "Royal Melbourne Institute of Technology",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.f.d.",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "2 years",
+        "tuition": "AUD 84,480 total (international)"
+      }
+    },
+    {
+      "code": "106111A",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=106111A",
+      "title": "Master of Spatial Engineering",
+      "university": "The University of Melbourne",
+      "country": "AU",
+      "field": "Engineering and Related Technologies, n.f.d.",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "3 years",
+        "tuition": "AUD 191,928 total (international)"
+      }
+    },
+    {
+      "code": "088839C",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=088839C",
+      "title": "Bachelor of Engineering (Honours)/Bachelor of Surveying",
+      "university": "The University of New South Wales",
+      "country": "AU",
+      "field": "Engineering and Related Technologies, n.e.c.",
+      "facts": {
+        "degree": "Bachelor (Honours)",
+        "language": "English",
+        "duration": "5.5 years",
+        "tuition": "AUD 332,000 total (international)"
+      }
+    },
+    {
+      "code": "043482K",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=043482K",
+      "title": "Doctor of Philosophy - Geospatial Engineering",
+      "university": "The University of New South Wales",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.e.c.",
+      "facts": {
+        "degree": "Doctorate",
+        "language": "English",
+        "duration": "4 years",
+        "tuition": "AUD 263,500 total (international)"
+      }
+    },
+    {
+      "code": "111304E",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=111304E",
+      "title": "Bachelor of Civil Engineering (Honours)/Bachelor of Surveying (Honours)",
+      "university": "The University of Newcastle",
+      "country": "AU",
+      "field": "Civil Engineering, n.f.d.",
+      "facts": {
+        "degree": "Bachelor (Honours)",
+        "language": "English",
+        "duration": "5 years",
+        "tuition": "AUD 264,759 total (international)"
+      }
+    },
+    {
+      "code": "111381C",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=111381C",
+      "title": "Bachelor of Surveying (Honours)",
+      "university": "The University of Newcastle",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.f.d.",
+      "facts": {
+        "degree": "Bachelor (Honours)",
+        "language": "English",
+        "duration": "4 years",
+        "tuition": "AUD 200,141 total (international)"
+      }
+    },
+    {
+      "code": "111382B",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=111382B",
+      "title": "Bachelor of Surveying (Honours)/Bachelor of Business",
+      "university": "The University of Newcastle",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.f.d.",
+      "facts": {
+        "degree": "Bachelor (Honours)",
+        "language": "English",
+        "duration": "5 years",
+        "tuition": "AUD 256,231 total (international)"
+      }
+    },
+    {
+      "code": "045935C",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=045935C",
+      "title": "Doctor of Philosophy (Surveying)",
+      "university": "The University of Newcastle",
+      "country": "AU",
+      "field": "Surveying",
+      "facts": {
+        "degree": "Doctorate",
+        "language": "English",
+        "duration": "4 years",
+        "tuition": "AUD 223,364 total (international)"
+      }
+    },
+    {
+      "code": "013963G",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=013963G",
+      "title": "Master of Philosophy (Surveying)",
+      "university": "The University of Newcastle",
+      "country": "AU",
+      "field": "Surveying",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "2 years",
+        "tuition": "AUD 106,238 total (international)"
+      }
+    },
+    {
+      "code": "092850G",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=092850G",
+      "title": "Master of Professional Engineering (Geospatial Engineering and Surveying)",
+      "university": "The University of Newcastle",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.f.d.",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "2 years",
+        "tuition": "AUD 100,543 total (international)"
+      }
+    },
+    {
+      "code": "011168G",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=011168G",
+      "title": "Graduate Certificate in Geographic Information Science",
+      "university": "The University of Queensland",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.e.c.",
+      "facts": {
+        "degree": "Graduate certificate",
+        "language": "English",
+        "duration": "26 weeks",
+        "tuition": "AUD 20,968 total (international)"
+      }
+    },
+    {
+      "code": "003854G",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=003854G",
+      "title": "Graduate Diploma in Geographic Information Science",
+      "university": "The University of Queensland",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.e.c.",
+      "facts": {
+        "degree": "Graduate diploma",
+        "language": "English",
+        "duration": "1 year",
+        "tuition": "AUD 41,936 total (international)"
+      }
+    },
+    {
+      "code": "084723C",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=084723C",
+      "title": "Master of Geographic Information Science",
+      "university": "The University of Queensland",
+      "country": "AU",
+      "field": "Mapping Science",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "2 years",
+        "tuition": "AUD 88,980 total (international)"
+      }
+    },
+    {
+      "code": "114375K",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=114375K",
+      "title": "Bachelor of Geographical and Spatial Science",
+      "university": "The University of Western Australia",
+      "country": "AU",
+      "field": "Environmental Studies, n.e.c.",
+      "facts": {
+        "degree": "Bachelor",
+        "language": "English",
+        "duration": "3 years",
+        "tuition": "AUD 163,800 total (international)"
+      }
+    },
+    {
+      "code": "114454M",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=114454M",
+      "title": "Bachelor of Geographical and Spatial Science and Master of Environmental Science",
+      "university": "The University of Western Australia",
+      "country": "AU",
+      "field": "Environmental Studies, n.e.c.",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "4 years",
+        "tuition": "AUD 220,000 total (international)"
+      }
+    },
+    {
+      "code": "079520A",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=079520A",
+      "title": "Bachelor of Surveying (Honours)",
+      "university": "University of Southern Queensland",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.e.c.",
+      "facts": {
+        "degree": "Bachelor (Honours)",
+        "language": "English",
+        "duration": "4 years",
+        "tuition": "AUD 148,320 total (international)"
+      }
+    },
+    {
+      "code": "053512D",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=053512D",
+      "title": "Bachelor of Surveying Technology",
+      "university": "University of Southern Queensland",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.e.c.",
+      "facts": {
+        "degree": "Bachelor",
+        "language": "English",
+        "duration": "3 years",
+        "tuition": "AUD 111,240 total (international)"
+      }
+    },
+    {
+      "code": "114009K",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=114009K",
+      "title": "Bachelor of Geospatial Science",
+      "university": "University of Tasmania",
+      "country": "AU",
+      "field": "Mapping Science",
+      "facts": {
+        "degree": "Bachelor",
+        "language": "English",
+        "duration": "3 years",
+        "tuition": "AUD 141,705 total (international)"
+      }
+    },
+    {
+      "code": "058835M",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=058835M",
+      "title": "Bachelor of Surveying and Spatial Science with Honours",
+      "university": "University of Tasmania",
+      "country": "AU",
+      "field": "Surveying",
+      "facts": {
+        "degree": "Bachelor (Honours)",
+        "language": "English",
+        "duration": "1 year",
+        "tuition": "AUD 42,950 total (international)"
+      }
+    },
+    {
+      "code": "009336C",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=009336C",
+      "title": "Doctor of Philosophy (Geomatic Engineering)",
+      "university": "University of Tasmania",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.f.d.",
+      "facts": {
+        "degree": "Doctorate",
+        "language": "English",
+        "duration": "4 years",
+        "tuition": "AUD 206,670 total (international)"
+      }
+    },
+    {
+      "code": "106223D",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=106223D",
+      "title": "Graduate Diploma of Environmental Geospatial Analysis",
+      "university": "University of Tasmania",
+      "country": "AU",
+      "field": "Mapping Science",
+      "facts": {
+        "degree": "Graduate diploma",
+        "language": "English",
+        "duration": "1 year",
+        "tuition": "AUD 38,250 total (international)"
+      }
+    },
+    {
+      "code": "078556G",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=078556G",
+      "title": "Graduate Diploma of Land Surveying",
+      "university": "University of Tasmania",
+      "country": "AU",
+      "field": "Surveying",
+      "facts": {
+        "degree": "Graduate diploma",
+        "language": "English",
+        "duration": "1 year",
+        "tuition": "AUD 44,950 total (international)"
+      }
+    },
+    {
+      "code": "106224C",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=106224C",
+      "title": "Master of Environmental Geospatial Science",
+      "university": "University of Tasmania",
+      "country": "AU",
+      "field": "Mapping Science",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "2 years",
+        "tuition": "AUD 92,148 total (international)"
+      }
+    },
+    {
+      "code": "082554J",
+      "url": "https://cricos.education.gov.au/Course/CourseDetails.aspx?CourseCode=082554J",
+      "title": "Master of Science (Geomatic Engineering)",
+      "university": "University of Tasmania",
+      "country": "AU",
+      "field": "Geomatic Engineering, n.f.d.",
+      "facts": {
+        "degree": "Master",
+        "language": "English",
+        "duration": "2 years",
+        "tuition": "AUD 93,173 total (international)"
+      }
+    }
+  ]
+}
