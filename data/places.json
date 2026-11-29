@@ -1335,6 +1335,10 @@
   "src": "city",
   "t": "2026-11-06T13:13:58.355Z"
  },
+ "city|charles darwin university|AU": {
+  "miss": true,
+  "t": "2026-11-29T23:15:06.850Z"
+ },
  "city|charleston air force base|US": {
   "lat": 32.89721,
   "lon": -80.04596,
@@ -2218,6 +2222,10 @@
   "cc": "IT",
   "src": "city",
   "t": "2026-11-11T13:01:16.211Z"
+ },
+ "city|flinders university|AU": {
+  "miss": true,
+  "t": "2026-11-29T23:15:06.862Z"
  },
  "city|fontainebleau|FR": {
   "lat": 48.40908,
@@ -4123,6 +4131,10 @@
   "src": "city",
   "t": "2026-11-11T17:55:31.644Z"
  },
+ "city|monash university|AU": {
+  "miss": true,
+  "t": "2026-11-29T23:15:07.143Z"
+ },
  "city|moncton|CA": {
   "lat": 46.09454,
   "lon": -64.7965,
@@ -5311,6 +5323,10 @@
   "src": "city",
   "t": "2026-11-16T05:12:33.767Z"
  },
+ "city|royal melbourne institute of technology|AU": {
+  "miss": true,
+  "t": "2026-11-29T23:15:07.142Z"
+ },
  "city|rspsoc.org.uk|": {
   "miss": true,
   "t": "2026-11-26T02:06:55.843Z"
@@ -6075,6 +6091,26 @@
   "src": "city",
   "t": "2026-11-05T13:30:38.683Z"
  },
+ "city|the university of melbourne|AU": {
+  "miss": true,
+  "t": "2026-11-29T23:15:07.481Z"
+ },
+ "city|the university of new south wales|AU": {
+  "miss": true,
+  "t": "2026-11-29T23:15:07.480Z"
+ },
+ "city|the university of newcastle|AU": {
+  "miss": true,
+  "t": "2026-11-29T23:15:07.826Z"
+ },
+ "city|the university of queensland|AU": {
+  "miss": true,
+  "t": "2026-11-29T23:15:07.824Z"
+ },
+ "city|the university of western australia|AU": {
+  "miss": true,
+  "t": "2026-11-29T23:15:08.355Z"
+ },
  "city|thiais|FR": {
   "lat": 48.76496,
   "lon": 2.3961,
@@ -6318,6 +6354,14 @@
  "city|university of southampton|GB": {
   "miss": true,
   "t": "2026-11-26T02:06:56.712Z"
+ },
+ "city|university of southern queensland|AU": {
+  "miss": true,
+  "t": "2026-11-29T23:15:08.354Z"
+ },
+ "city|university of tasmania|AU": {
+  "miss": true,
+  "t": "2026-11-29T23:15:08.710Z"
  },
  "city|university of twente|NL": {
   "miss": true,
@@ -7051,6 +7095,14 @@
   "src": "ror",
   "t": "2026-11-05T00:55:33.897Z"
  },
+ "ror|charles darwin university|AU": {
+  "lat": -12.46113,
+  "lon": 130.84185,
+  "city": "Darwin",
+  "cc": "AU",
+  "src": "ror",
+  "t": "2026-11-29T23:15:06.773Z"
+ },
  "ror|chartered survey services consultants pte|SG": {
   "miss": true,
   "t": "2026-11-24T05:11:29.810Z"
@@ -7114,6 +7166,14 @@
   "cc": "CH",
   "src": "ror",
   "t": "2026-11-05T00:35:49.336Z"
+ },
+ "ror|flinders university|AU": {
+  "lat": -34.92866,
+  "lon": 138.59863,
+  "city": "Adelaide",
+  "cc": "AU",
+  "src": "ror",
+  "t": "2026-11-29T23:15:06.757Z"
  },
  "ror|gfz helmholtz centre for geosciences|": {
   "lat": 52.39886,
@@ -7235,6 +7295,14 @@
   "miss": true,
   "t": "2026-11-27T06:07:14.673Z"
  },
+ "ror|monash university|AU": {
+  "lat": -37.814,
+  "lon": 144.96332,
+  "city": "Melbourne",
+  "cc": "AU",
+  "src": "ror",
+  "t": "2026-11-29T23:15:07.151Z"
+ },
  "ror|nanyang technological university|SG": {
   "lat": 1.28967,
   "lon": 103.85007,
@@ -7311,6 +7379,14 @@
   "src": "ror",
   "t": "2026-11-06T13:13:58.690Z"
  },
+ "ror|royal melbourne institute of technology|AU": {
+  "lat": -37.814,
+  "lon": 144.96332,
+  "city": "Melbourne",
+  "cc": "AU",
+  "src": "ror",
+  "t": "2026-11-29T23:15:07.201Z"
+ },
  "ror|sandia national laboratories|US": {
   "lat": 35.08449,
   "lon": -106.65114,
@@ -7351,9 +7427,37 @@
   "src": "ror",
   "t": "2026-11-25T01:06:46.984Z"
  },
+ "ror|the university of melbourne|AU": {
+  "lat": -37.814,
+  "lon": 144.96332,
+  "city": "Melbourne",
+  "cc": "AU",
+  "src": "ror",
+  "t": "2026-11-29T23:15:07.543Z"
+ },
+ "ror|the university of new south wales|AU": {
+  "miss": true,
+  "t": "2026-11-29T23:15:07.533Z"
+ },
+ "ror|the university of newcastle|AU": {
+  "miss": true,
+  "t": "2026-11-29T23:15:07.998Z"
+ },
+ "ror|the university of queensland|AU": {
+  "miss": true,
+  "t": "2026-11-29T23:15:08.073Z"
+ },
  "ror|the university of texas at austin|GB": {
   "miss": true,
   "t": "2026-11-26T05:11:14.777Z"
+ },
+ "ror|the university of western australia|AU": {
+  "lat": -31.95224,
+  "lon": 115.8614,
+  "city": "Perth",
+  "cc": "AU",
+  "src": "ror",
+  "t": "2026-11-29T23:15:08.381Z"
  },
  "ror|tu delft vacancies|": {
   "lat": 52.00667,
@@ -7671,6 +7775,14 @@
   "src": "ror",
   "t": "2026-11-05T00:35:52.447Z"
  },
+ "ror|university of southern queensland|AU": {
+  "lat": -27.56056,
+  "lon": 151.95386,
+  "city": "Toowoomba",
+  "cc": "AU",
+  "src": "ror",
+  "t": "2026-11-29T23:15:08.430Z"
+ },
  "ror|university of stirling|": {
   "lat": 56.11903,
   "lon": -3.93682,
@@ -7678,6 +7790,14 @@
   "cc": "GB",
   "src": "ror",
   "t": "2026-11-05T00:35:51.394Z"
+ },
+ "ror|university of tasmania|AU": {
+  "lat": -42.87936,
+  "lon": 147.32941,
+  "city": "Hobart",
+  "cc": "AU",
+  "src": "ror",
+  "t": "2026-11-29T23:15:08.729Z"
  },
  "ror|university of twente vacancies|": {
   "lat": 52.21833,
