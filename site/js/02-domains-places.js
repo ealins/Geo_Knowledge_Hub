@@ -85,9 +85,10 @@ const PTYPES = ["PhD", "Postdoc", "Student and thesis", "Internship", "Industry 
 const AI_TYPES = { phd: "PhD", postdoc: "Postdoc", student: "Student and thesis", internship: "Internship", industry: "Industry and other", other: "Industry and other" };
 let AI = {};
 let PROG = {};
-// Facts read from each programme's own page (degree, language, duration, ECTS, tuition), only when the page states them.
+// Programme facts (degree, language, duration, ECTS, tuition): from an official register when the item has them,
+// else as read from the programme's own page. Only what the source states is shown.
 function progChips(it) {
-  const p = it.kind === "course" && PROG[it.id]; if (!p || p.none) return "";
+  const p = it.kind === "course" && (it.facts || PROG[it.id]); if (!p || p.none) return "";
   const c = [p.degree, p.language, p.duration, p.ects ? p.ects + " ECTS" : "", p.tuition].filter(Boolean);
   return c.map(x => `<span class="pc">${esc(x)}</span>`).join("");
 }
@@ -161,7 +162,8 @@ function filtered(ignoreKind, ignoreDomain, ignoreSub, ignoreWhere) {
     (!st.ptype || it.kind !== "job" || ptypeOf(it) === st.ptype) &&
     (!st.source || it.source_name === st.source) &&
     (!st.newOnly || isNew(it)) &&
-    (!NEEDS_DEADLINE.has(it.kind) || st.unlisted || (it.deadline && Date.parse(it.deadline) >= Date.now()) || upcoming(it) || it.open_posting) &&
+    // Programmes are standing offers, so they are listed with or without a deadline.
+    (!NEEDS_DEADLINE.has(it.kind) || it.kind === "course" || st.unlisted || (it.deadline && Date.parse(it.deadline) >= Date.now()) || upcoming(it) || it.open_posting) &&
     (!st.savedOnly || saved.has(it.id)) &&
     (!q || [it.title, it.source_name, (it.matched || []).join(" ")].join(" ").toLowerCase().includes(q)));
 }

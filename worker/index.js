@@ -119,7 +119,7 @@ async function enrichProgrammes(env) {
   const feed = await (await fetch("https://geoacademic.app/data/feed.json", { cf: { cacheTtl: 300 } })).json();
   const todo = [];
   for (const it of feed.items) {
-    if (it.kind !== "course") continue;
+    if (it.kind !== "course" || it.facts) continue; // register entries already carry their facts
     if (await env.KV.get("prog:" + it.id)) continue;
     todo.push(it);
     if (todo.length >= PROG_MAX_PER_RUN) break;
