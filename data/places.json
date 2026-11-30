@@ -3337,7 +3337,7 @@
  },
  "city|kowloon hong kong|": {
   "miss": true,
-  "t": "2026-11-23T10:07:12.986Z"
+  "t": "2026-11-30T11:06:47.547Z"
  },
  "city|kraków|PL": {
   "lat": 50.06143,
@@ -4698,6 +4698,14 @@
   "cc": "CA",
   "src": "city",
   "t": "2026-11-05T13:30:34.106Z"
+ },
+ "city|ovanåker|": {
+  "lat": 61.3625,
+  "lon": 15.89271,
+  "city": "Ovanåker",
+  "cc": "SE",
+  "src": "city",
+  "t": "2026-11-30T11:06:47.548Z"
  },
  "city|oviedo|ES": {
   "lat": 43.36029,
