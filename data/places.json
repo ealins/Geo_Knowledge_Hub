@@ -3641,7 +3641,7 @@
  },
  "city|lewis and clark county|US": {
   "miss": true,
-  "t": "2026-11-23T05:11:30.430Z"
+  "t": "2026-11-30T06:06:54.963Z"
  },
  "city|lexington|US": {
   "lat": 37.98869,
@@ -5362,6 +5362,14 @@
  "city|rspsoc.org.uk|": {
   "miss": true,
   "t": "2026-11-26T02:06:55.843Z"
+ },
+ "city|rusholme|GB": {
+  "lat": 53.45417,
+  "lon": -2.22459,
+  "city": "Rusholme",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-11-30T06:06:54.962Z"
  },
  "city|ryde|AU": {
   "lat": -33.8188,
