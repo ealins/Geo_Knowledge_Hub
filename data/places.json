@@ -2857,7 +2857,7 @@
  },
  "city|haute-savoie|FR": {
   "miss": true,
-  "t": "2026-11-24T05:11:30.960Z"
+  "t": "2026-12-01T06:07:04.771Z"
  },
  "city|hauts-de-france|FR": {
   "miss": true,
@@ -3561,7 +3561,7 @@
  },
  "city|lansingerland|NL": {
   "miss": true,
-  "t": "2026-11-24T05:11:29.849Z"
+  "t": "2026-12-01T06:07:04.769Z"
  },
  "city|largs north|AU": {
   "lat": -34.8205,
@@ -7261,7 +7261,7 @@
  },
  "ror|chartered survey services consultants pte|SG": {
   "miss": true,
-  "t": "2026-11-24T05:11:29.810Z"
+  "t": "2026-12-01T06:07:05.089Z"
  },
  "ror|colorado school of mines|US": {
   "lat": 39.75554,
@@ -8045,6 +8045,6 @@
  },
  "ror|yjp surveyors pte ltd|SG": {
   "miss": true,
-  "t": "2026-11-24T05:11:30.229Z"
+  "t": "2026-12-01T06:07:04.607Z"
  }
 }
