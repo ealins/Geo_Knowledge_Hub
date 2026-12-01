@@ -207,6 +207,14 @@
   "src": "city",
   "t": "2026-11-11T13:01:19.925Z"
  },
+ "city|altenbeken|DE": {
+  "lat": 51.76455,
+  "lon": 8.94201,
+  "city": "Altenbeken",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-01T05:11:27.438Z"
+ },
  "city|altendorf|DE": {
   "lat": 49.4055,
   "lon": 12.28151,
@@ -650,6 +658,14 @@
  "city|berczy park|CA": {
   "miss": true,
   "t": "2026-11-18T06:06:47.230Z"
+ },
+ "city|berg en dal|NL": {
+  "lat": 51.82167,
+  "lon": 5.91667,
+  "city": "Berg en Dal",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-12-01T05:11:26.892Z"
  },
  "city|bergheim|DE": {
   "lat": 50.95572,
@@ -1147,6 +1163,14 @@
   "src": "city",
   "t": "2026-11-12T14:02:32.652Z"
  },
+ "city|cadours|FR": {
+  "lat": 43.72856,
+  "lon": 1.05057,
+  "city": "Cadours",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-01T05:11:27.170Z"
+ },
  "city|cairns region|AU": {
   "miss": true,
   "t": "2026-11-27T15:06:58.395Z"
@@ -1210,6 +1234,10 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-06T13:14:02.640Z"
+ },
+ "city|canada place|CA": {
+  "miss": true,
+  "t": "2026-12-01T05:11:27.169Z"
  },
  "city|canberra region|AU": {
   "miss": true,
@@ -1518,6 +1546,10 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-05T00:55:32.952Z"
+ },
+ "city|coffs harbour region|AU": {
+  "miss": true,
+  "t": "2026-12-01T05:11:27.440Z"
  },
  "city|coleraine|GB": {
   "lat": 55.13333,
@@ -2795,6 +2827,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:46.076Z"
  },
+ "city|hardenberg|NL": {
+  "lat": 52.57583,
+  "lon": 6.61944,
+  "city": "Hardenberg",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-12-01T05:11:26.894Z"
+ },
  "city|harpenden|GB": {
   "lat": 51.81684,
   "lon": -0.35706,
@@ -3263,6 +3303,14 @@
   "src": "city",
   "t": "2026-11-23T12:09:02.136Z"
  },
+ "city|kassel|DE": {
+  "lat": 51.31667,
+  "lon": 9.5,
+  "city": "Kassel",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-01T05:11:27.438Z"
+ },
  "city|kensington|AU": {
   "lat": -33.92019,
   "lon": 151.22241,
@@ -3331,6 +3379,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:46.704Z"
  },
+ "city|königsborn|DE": {
+  "lat": 52.13787,
+  "lon": 11.75389,
+  "city": "Königsborn",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-01T05:11:27.438Z"
+ },
  "city|konya türkiye|": {
   "miss": true,
   "t": "2026-11-26T02:06:57.636Z"
@@ -3354,6 +3410,10 @@
   "cc": "PL",
   "src": "city",
   "t": "2026-11-28T05:11:31.333Z"
+ },
+ "city|krems-land|AT": {
+  "miss": true,
+  "t": "2026-12-01T05:11:27.703Z"
  },
  "city|kreuzberg|DE": {
   "lat": 52.49973,
@@ -3603,6 +3663,14 @@
   "src": "city",
   "t": "2026-11-06T13:13:56.202Z"
  },
+ "city|leigh creek|AU": {
+  "lat": -30.59308,
+  "lon": 138.40027,
+  "city": "Leigh Creek",
+  "cc": "AU",
+  "src": "city",
+  "t": "2026-12-01T05:11:27.168Z"
+ },
  "city|leipzig|DE": {
   "lat": 51.33962,
   "lon": 12.37129,
@@ -3690,6 +3758,10 @@
   "cc": "IE",
   "src": "city",
   "t": "2026-11-05T00:36:01.519Z"
+ },
+ "city|limoges-isle|FR": {
+  "miss": true,
+  "t": "2026-12-01T05:11:27.167Z"
  },
  "city|lingen|DE": {
   "lat": 52.52269,
@@ -4631,6 +4703,14 @@
   "src": "city",
   "t": "2026-11-11T17:55:31.981Z"
  },
+ "city|oldenzaal|NL": {
+  "lat": 52.31333,
+  "lon": 6.92917,
+  "city": "Oldenzaal",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-12-01T05:11:27.707Z"
+ },
  "city|olivette|US": {
   "lat": 38.66533,
   "lon": -90.37595,
@@ -5111,6 +5191,10 @@
   "src": "city",
   "t": "2026-11-06T13:14:02.932Z"
  },
+ "city|rangueuil|FR": {
+  "miss": true,
+  "t": "2026-12-01T05:11:27.703Z"
+ },
  "city|rapid city|US": {
   "lat": 44.08054,
   "lon": -103.23101,
@@ -5322,6 +5406,14 @@
   "cc": "SE",
   "src": "city",
   "t": "2026-11-10T21:45:14.326Z"
+ },
+ "city|root|CH": {
+  "lat": 47.11458,
+  "lon": 8.39021,
+  "city": "Root",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-01T05:11:26.900Z"
  },
  "city|rosslyn|US": {
   "lat": 38.89678,
@@ -5646,6 +5738,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-06T15:57:59.739Z"
+ },
+ "city|schiphol|NL": {
+  "lat": 52.29843,
+  "lon": 4.79094,
+  "city": "Schiphol",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-12-01T05:11:26.893Z"
  },
  "city|schnetzenhausen|DE": {
   "lat": 47.67751,
