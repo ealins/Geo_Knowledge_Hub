@@ -25,7 +25,7 @@
  },
  "city|8ème arrondissement|FR": {
   "miss": true,
-  "t": "2026-11-25T13:07:10.208Z"
+  "t": "2026-12-02T14:07:16.218Z"
  },
  "city|aag.org|": {
   "miss": true,
@@ -1617,7 +1617,7 @@
  },
  "city|comunidad valenciana|ES": {
   "miss": true,
-  "t": "2026-11-25T13:07:11.003Z"
+  "t": "2026-12-02T14:07:17.030Z"
  },
  "city|concord|CA": {
   "lat": 43.80011,
@@ -1825,7 +1825,7 @@
  },
  "city|den haag|NL": {
   "miss": true,
-  "t": "2026-11-25T13:07:09.766Z"
+  "t": "2026-12-02T14:07:15.889Z"
  },
  "city|denistone west|AU": {
   "lat": -33.80049,
@@ -2401,7 +2401,7 @@
  },
  "city|fort mcmurray region|CA": {
   "miss": true,
-  "t": "2026-11-25T13:07:10.990Z"
+  "t": "2026-12-02T14:07:16.223Z"
  },
  "city|fort mcmurray|CA": {
   "lat": 56.72676,
@@ -2481,7 +2481,7 @@
  },
  "city|fredericksburg city|US": {
   "miss": true,
-  "t": "2026-11-25T13:07:10.993Z"
+  "t": "2026-12-02T14:07:17.029Z"
  },
  "city|fredericton|CA": {
   "lat": 45.94541,
@@ -3193,7 +3193,7 @@
  },
  "city|ille-et-vilaine|FR": {
   "miss": true,
-  "t": "2026-11-25T13:07:10.677Z"
+  "t": "2026-12-02T14:07:16.713Z"
  },
  "city|imst|AT": {
   "lat": 47.24504,
@@ -5257,11 +5257,11 @@
  },
  "city|provincia di milano|IT": {
   "miss": true,
-  "t": "2026-11-25T14:06:56.724Z"
+  "t": "2026-12-02T14:07:15.902Z"
  },
  "city|provincia di roma|IT": {
   "miss": true,
-  "t": "2026-11-25T13:07:09.700Z"
+  "t": "2026-12-02T14:07:17.031Z"
  },
  "city|purdue university west lafayette|US": {
   "miss": true,
@@ -5989,7 +5989,7 @@
  },
  "city|singleton area|AU": {
   "miss": true,
-  "t": "2026-11-25T13:07:10.989Z"
+  "t": "2026-12-02T14:07:17.030Z"
  },
  "city|sinsheim|DE": {
   "lat": 49.2529,
@@ -6125,7 +6125,7 @@
  },
  "city|st. margarethen an der sierning|AT": {
   "miss": true,
-  "t": "2026-11-25T13:07:10.192Z"
+  "t": "2026-12-02T14:07:16.220Z"
  },
  "city|stanford|US": {
   "lat": 37.53119,
@@ -6965,7 +6965,7 @@
  },
  "city|warszawa|PL": {
   "miss": true,
-  "t": "2026-11-25T13:07:09.701Z"
+  "t": "2026-12-02T14:07:15.897Z"
  },
  "city|washington|US": {
   "lat": 38.89511,
@@ -7433,7 +7433,7 @@
  },
  "ror|cooper aerial surveys co|US": {
   "miss": true,
-  "t": "2026-11-25T13:07:09.880Z"
+  "t": "2026-12-02T14:07:15.701Z"
  },
  "ror|curtin university|AU": {
   "lat": -31.95224,
