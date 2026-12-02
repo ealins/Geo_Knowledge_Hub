@@ -135,6 +135,14 @@
   "src": "city",
   "t": "2026-11-27T05:11:24.390Z"
  },
+ "city|aldermaston|GB": {
+  "lat": 51.38391,
+  "lon": -1.15326,
+  "city": "Aldermaston",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-02T00:20:02.791Z"
+ },
  "city|alexandria|US": {
   "lat": 38.80484,
   "lon": -77.04692,
@@ -1447,6 +1455,14 @@
   "src": "city",
   "t": "2026-11-26T05:11:14.515Z"
  },
+ "city|chester|GB": {
+  "lat": 53.1905,
+  "lon": -2.89189,
+  "city": "Chester",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-02T00:20:03.146Z"
+ },
  "city|chesterfield|US": {
   "lat": 34.73599,
   "lon": -80.08812,
@@ -1611,6 +1627,14 @@
   "src": "city",
   "t": "2026-11-05T19:43:08.840Z"
  },
+ "city|concord|US": {
+  "lat": 37.97798,
+  "lon": -122.03107,
+  "city": "Concord",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-02T00:20:01.611Z"
+ },
  "city|conthey|CH": {
   "lat": 46.2237,
   "lon": 7.30283,
@@ -1698,6 +1722,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-08T16:43:52.811Z"
+ },
+ "city|czeladź|PL": {
+  "lat": 50.31542,
+  "lon": 19.07824,
+  "city": "Czeladź",
+  "cc": "PL",
+  "src": "city",
+  "t": "2026-12-02T00:20:03.142Z"
  },
  "city|dallas|US": {
   "lat": 32.78306,
@@ -1939,6 +1971,14 @@
   "src": "city",
   "t": "2026-11-05T00:55:34.188Z"
  },
+ "city|dulles town center|US": {
+  "lat": 39.03761,
+  "lon": -77.41582,
+  "city": "Dulles",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-02T00:20:01.332Z"
+ },
  "city|durham|US": {
   "lat": 35.99403,
   "lon": -78.89862,
@@ -2091,6 +2131,14 @@
   "src": "city",
   "t": "2026-11-06T13:13:58.645Z"
  },
+ "city|eldorado springs|US": {
+  "lat": 39.93249,
+  "lon": -105.27693,
+  "city": "Eldorado Springs",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-02T00:20:02.454Z"
+ },
  "city|elkins park|US": {
   "lat": 40.07706,
   "lon": -75.12684,
@@ -2230,6 +2278,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-15T06:08:59.423Z"
+ },
+ "city|fargo|US": {
+  "lat": 46.87719,
+  "lon": -96.7898,
+  "city": "Fargo",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-02T00:20:01.333Z"
  },
  "city|faridabad india|": {
   "miss": true,
@@ -2582,6 +2638,10 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-11T13:01:17.130Z"
+ },
+ "city|gleißbühl|DE": {
+  "miss": true,
+  "t": "2026-12-02T00:20:02.790Z"
  },
  "city|glendale|US": {
   "lat": 33.53865,
@@ -3511,6 +3571,14 @@
   "src": "city",
   "t": "2026-11-20T05:13:11.799Z"
  },
+ "city|landshut|DE": {
+  "lat": 48.52961,
+  "lon": 12.16179,
+  "city": "Landshut",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-02T00:20:02.792Z"
+ },
  "city|landstraße|AT": {
   "lat": 48.2019,
   "lon": 16.38792,
@@ -3578,6 +3646,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-17T05:11:14.286Z"
+ },
+ "city|latham|US": {
+  "lat": 42.74702,
+  "lon": -73.75901,
+  "city": "Latham",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-02T00:20:02.453Z"
  },
  "city|lawrencetown|CA": {
   "lat": 44.6596,
@@ -4507,6 +4583,14 @@
   "src": "city",
   "t": "2026-11-14T12:33:47.778Z"
  },
+ "city|noordwijk|NL": {
+  "lat": 52.234,
+  "lon": 4.44474,
+  "city": "Noordwijk-Binnen",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-12-02T00:20:03.142Z"
+ },
  "city|normanton|GB": {
   "lat": 53.7,
   "lon": -1.41667,
@@ -4538,6 +4622,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-06T13:13:58.646Z"
+ },
+ "city|north laurel|US": {
+  "lat": 39.139,
+  "lon": -76.87053,
+  "city": "North Laurel",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-02T00:20:01.612Z"
  },
  "city|north logan|US": {
   "lat": 41.76937,
@@ -5659,6 +5751,10 @@
   "src": "city",
   "t": "2026-11-06T13:13:57.186Z"
  },
+ "city|sandia base|US": {
+  "miss": true,
+  "t": "2026-12-02T00:20:02.453Z"
+ },
  "city|sankt gallen|CH": {
   "lat": 47.42391,
   "lon": 9.37477,
@@ -5698,6 +5794,14 @@
   "cc": "CA",
   "src": "city",
   "t": "2026-11-05T13:30:36.751Z"
+ },
+ "city|sassenheim|NL": {
+  "lat": 52.225,
+  "lon": 4.52222,
+  "city": "Sassenheim",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-12-02T00:20:03.143Z"
  },
  "city|sasso marconi|IT": {
   "lat": 44.40064,
@@ -5935,6 +6039,14 @@
   "miss": true,
   "t": "2026-11-18T13:06:58.162Z"
  },
+ "city|south portland|US": {
+  "lat": 43.64147,
+  "lon": -70.24088,
+  "city": "South Portland",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-02T00:20:01.613Z"
+ },
  "city|southampton|GB": {
   "lat": 50.90395,
   "lon": -1.40428,
@@ -6106,6 +6218,14 @@
   "cc": "SE",
   "src": "city",
   "t": "2026-11-10T21:45:14.581Z"
+ },
+ "city|sunrise|US": {
+  "lat": 26.13397,
+  "lon": -80.1131,
+  "city": "Sunrise",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-02T00:20:01.345Z"
  },
  "city|surrey|GB": {
   "lat": 51.49353,
@@ -6350,6 +6470,10 @@
   "cc": "FR",
   "src": "city",
   "t": "2026-11-09T14:19:24.670Z"
+ },
+ "city|townsville region|AU": {
+  "miss": true,
+  "t": "2026-12-02T00:20:01.335Z"
  },
  "city|trammells|US": {
   "lat": 29.53468,
@@ -7355,6 +7479,10 @@
   "src": "ror",
   "t": "2026-11-05T00:35:47.865Z"
  },
+ "ror|gis surveyors, inc.|US": {
+  "miss": true,
+  "t": "2026-12-02T00:20:02.525Z"
+ },
  "ror|global land surveying|US": {
   "miss": true,
   "t": "2026-11-29T07:06:38.856Z"
@@ -7398,6 +7526,14 @@
   "cc": "DE",
   "src": "ror",
   "t": "2026-11-22T05:11:16.205Z"
+ },
+ "ror|johns hopkins applied physics laboratory|US": {
+  "lat": 39.139,
+  "lon": -76.87053,
+  "city": "North Laurel",
+  "cc": "US",
+  "src": "ror",
+  "t": "2026-12-02T00:20:02.186Z"
  },
  "ror|karlsruhe institute of technology|DE": {
   "lat": 49.00937,
@@ -7802,6 +7938,14 @@
   "cc": "GB",
   "src": "ror",
   "t": "2026-11-05T00:36:02.093Z"
+ },
+ "ror|university of edinburgh|GB": {
+  "lat": 55.95206,
+  "lon": -3.19648,
+  "city": "Edinburgh",
+  "cc": "GB",
+  "src": "ror",
+  "t": "2026-12-02T00:20:02.877Z"
  },
  "ror|university of exeter|": {
   "lat": 50.7236,
