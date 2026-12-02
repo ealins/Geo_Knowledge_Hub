@@ -2235,6 +2235,14 @@
   "src": "city",
   "t": "2026-11-05T00:55:33.533Z"
  },
+ "city|essonne|FR": {
+  "lat": 48.60079,
+  "lon": 2.47649,
+  "city": "Essonnes",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-02T01:06:58.758Z"
+ },
  "city|eurosdr.net|": {
   "miss": true,
   "t": "2026-11-26T12:08:13.662Z"
@@ -3058,6 +3066,10 @@
  "city|hft stuttgart|DE": {
   "miss": true,
   "t": "2026-11-26T02:06:55.841Z"
+ },
+ "city|higher ferry|GB": {
+  "miss": true,
+  "t": "2026-12-02T01:06:58.759Z"
  },
  "city|highland park|US": {
   "lat": 42.18169,
@@ -6474,6 +6486,14 @@
  "city|townsville region|AU": {
   "miss": true,
   "t": "2026-12-02T00:20:01.335Z"
+ },
+ "city|townsville|AU": {
+  "lat": -19.26639,
+  "lon": 146.8057,
+  "city": "Townsville",
+  "cc": "AU",
+  "src": "city",
+  "t": "2026-12-02T01:06:58.760Z"
  },
  "city|trammells|US": {
   "lat": 29.53468,
