@@ -31,6 +31,14 @@
   "miss": true,
   "t": "2026-12-03T02:07:04.421Z"
  },
+ "city|aalen|DE": {
+  "lat": 48.83777,
+  "lon": 10.0933,
+  "city": "Aalen",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-03T05:11:37.563Z"
+ },
  "city|aarau|CH": {
   "lat": 47.39254,
   "lon": 8.04422,
@@ -82,6 +90,14 @@
  "city|aix en provence sud-ouest|FR": {
   "miss": true,
   "t": "2026-11-27T15:06:58.037Z"
+ },
+ "city|ajaccio|FR": {
+  "lat": 41.91886,
+  "lon": 8.73812,
+  "city": "Ajaccio",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-03T05:11:35.752Z"
  },
  "city|alabama|US": {
   "lat": 43.09645,
@@ -298,6 +314,14 @@
   "cc": "DE",
   "src": "city",
   "t": "2026-11-05T00:35:46.425Z"
+ },
+ "city|annapolis|US": {
+  "lat": 38.97859,
+  "lon": -76.49184,
+  "city": "Annapolis",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-03T05:11:36.329Z"
  },
  "city|antwerpen|BE": {
   "lat": 51.22047,
@@ -1139,6 +1163,14 @@
   "src": "city",
   "t": "2026-11-18T05:11:54.338Z"
  },
+ "city|burlington|CA": {
+  "lat": 43.38621,
+  "lon": -79.83713,
+  "city": "Burlington",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-03T05:11:37.266Z"
+ },
  "city|burnaby|CA": {
   "lat": 49.26636,
   "lon": -122.95263,
@@ -1294,6 +1326,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-05T00:35:48.785Z"
+ },
+ "city|cartagena|ES": {
+  "lat": 37.60197,
+  "lon": -0.98397,
+  "city": "Cartagena",
+  "cc": "ES",
+  "src": "city",
+  "t": "2026-12-03T05:11:35.751Z"
  },
  "city|cartogis.org|": {
   "miss": true,
@@ -1687,6 +1727,14 @@
   "src": "city",
   "t": "2026-11-05T00:55:33.244Z"
  },
+ "city|crawley|GB": {
+  "lat": 51.11303,
+  "lon": -0.18312,
+  "city": "Crawley",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-03T05:11:35.464Z"
+ },
  "city|creve coeur|US": {
   "lat": 40.64726,
   "lon": -89.59121,
@@ -1822,6 +1870,14 @@
   "cc": "NL",
   "src": "city",
   "t": "2026-11-05T00:35:53.918Z"
+ },
+ "city|den dungen|NL": {
+  "lat": 51.665,
+  "lon": 5.37222,
+  "city": "Den Dungen",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-12-03T05:11:35.464Z"
  },
  "city|den haag|NL": {
   "miss": true,
@@ -2287,6 +2343,14 @@
   "src": "city",
   "t": "2026-11-15T06:08:59.423Z"
  },
+ "city|fano|IT": {
+  "lat": 43.84052,
+  "lon": 13.01665,
+  "city": "Fano",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-03T05:11:36.040Z"
+ },
  "city|fargo|US": {
   "lat": 46.87719,
   "lon": -96.7898,
@@ -2514,6 +2578,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-20T05:13:11.795Z"
+ },
+ "city|friedrichstadt|DE": {
+  "lat": 54.37566,
+  "lon": 9.08672,
+  "city": "Friedrichstadt",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-03T05:11:37.562Z"
  },
  "city|frieze hill|GB": {
   "lat": 51.02181,
@@ -3095,6 +3167,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:54.508Z"
  },
+ "city|houghton|US": {
+  "lat": 47.12187,
+  "lon": -88.56901,
+  "city": "Houghton",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-03T05:11:36.331Z"
+ },
  "city|houston lake|US": {
   "lat": 39.19278,
   "lon": -94.62023,
@@ -3126,6 +3206,14 @@
   "cc": "NL",
   "src": "city",
   "t": "2026-11-22T05:11:16.509Z"
+ },
+ "city|hungen|DE": {
+  "lat": 50.47368,
+  "lon": 8.89326,
+  "city": "Hungen",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-03T05:11:37.866Z"
  },
  "city|hunslet|GB": {
   "lat": 53.7755,
@@ -3253,7 +3341,7 @@
  },
  "city|isère|FR": {
   "miss": true,
-  "t": "2026-11-26T05:11:15.073Z"
+  "t": "2026-12-03T05:11:35.750Z"
  },
  "city|islas baleares|ES": {
   "miss": true,
@@ -4203,6 +4291,14 @@
   "src": "city",
   "t": "2026-11-24T06:07:34.713Z"
  },
+ "city|merrifield|US": {
+  "lat": 38.87428,
+  "lon": -77.22693,
+  "city": "Merrifield",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-03T05:11:36.622Z"
+ },
  "city|merrimack|US": {
   "lat": 42.86509,
   "lon": -71.4934,
@@ -4283,6 +4379,14 @@
   "src": "city",
   "t": "2026-11-06T13:14:03.223Z"
  },
+ "city|milwaukee|US": {
+  "lat": 43.0389,
+  "lon": -87.90647,
+  "city": "Milwaukee",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-03T05:11:36.621Z"
+ },
  "city|mississauga|CA": {
   "lat": 43.5789,
   "lon": -79.6583,
@@ -4334,6 +4438,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-06T13:14:02.641Z"
+ },
+ "city|montpelier|US": {
+  "lat": 44.26006,
+  "lon": -72.57539,
+  "city": "Montpelier",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-03T05:11:36.331Z"
  },
  "city|montpellier|FR": {
   "lat": 43.61093,
@@ -4571,6 +4683,14 @@
   "src": "city",
   "t": "2026-11-11T13:01:14.059Z"
  },
+ "city|nieuwleusen|NL": {
+  "lat": 52.5825,
+  "lon": 6.28194,
+  "city": "Nieuwleusen",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-12-03T05:11:35.751Z"
+ },
  "city|nijeveen|NL": {
   "lat": 52.73333,
   "lon": 6.16806,
@@ -4658,6 +4778,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-05T00:35:48.489Z"
+ },
+ "city|north maclean|AU": {
+  "lat": -27.76759,
+  "lon": 153.01646,
+  "city": "North Maclean",
+  "cc": "AU",
+  "src": "city",
+  "t": "2026-12-03T05:11:36.332Z"
  },
  "city|north pole|US": {
   "lat": 64.75111,
@@ -4758,6 +4886,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-15T06:08:59.420Z"
+ },
+ "city|oak ridge|US": {
+  "lat": 36.01036,
+  "lon": -84.26964,
+  "city": "Oak Ridge",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-03T05:11:37.267Z"
  },
  "city|oberdorf|CH": {
   "lat": 47.39353,
@@ -4915,6 +5051,14 @@
   "src": "city",
   "t": "2026-11-14T12:33:48.409Z"
  },
+ "city|padova|IT": {
+  "lat": 44.38225,
+  "lon": 11.14261,
+  "city": "Padova",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-03T05:11:36.038Z"
+ },
  "city|palaiseau|FR": {
   "lat": 48.71828,
   "lon": 2.2498,
@@ -5067,6 +5211,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:55.384Z"
  },
+ "city|pforzheim|DE": {
+  "lat": 48.88436,
+  "lon": 8.69892,
+  "city": "Pforzheim",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-03T05:11:37.868Z"
+ },
  "city|philippines|": {
   "lat": 13.40882,
   "lon": 122.56155,
@@ -5098,6 +5250,14 @@
   "cc": "IT",
   "src": "city",
   "t": "2026-11-21T05:11:52.443Z"
+ },
+ "city|pieve di soligo|IT": {
+  "lat": 45.89836,
+  "lon": 12.17128,
+  "city": "Pieve di Soligo",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-03T05:11:36.039Z"
  },
  "city|pijnacker|NL": {
   "lat": 52.01954,
@@ -5219,6 +5379,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:47.902Z"
  },
+ "city|poznań|PL": {
+  "lat": 52.40692,
+  "lon": 16.92993,
+  "city": "Poznan",
+  "cc": "PL",
+  "src": "city",
+  "t": "2026-12-03T05:11:36.039Z"
+ },
  "city|pozuelo de alarcón|ES": {
   "lat": 40.43293,
   "lon": -3.81338,
@@ -5285,7 +5453,7 @@
  },
  "city|radolfzell am bodensee|DE": {
   "miss": true,
-  "t": "2026-11-26T05:11:14.514Z"
+  "t": "2026-12-03T05:11:37.868Z"
  },
  "city|raleigh|US": {
   "lat": 35.7721,
@@ -6503,6 +6671,14 @@
   "src": "city",
   "t": "2026-11-08T12:11:02.646Z"
  },
+ "city|tréguier|FR": {
+  "lat": 48.78469,
+  "lon": -3.23196,
+  "city": "Tréguier",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-03T05:11:35.462Z"
+ },
  "city|trelleborg|": {
   "lat": 55.37514,
   "lon": 13.15691,
@@ -6811,6 +6987,14 @@
   "src": "city",
   "t": "2026-11-11T13:01:18.055Z"
  },
+ "city|victoria|CA": {
+  "lat": 48.4359,
+  "lon": -123.35155,
+  "city": "Victoria",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-03T05:11:37.268Z"
+ },
  "city|vienna austria|": {
   "miss": true,
   "t": "2026-12-03T02:07:05.036Z"
@@ -6898,6 +7082,14 @@
  "city|vrije universiteit amsterdam|NL": {
   "miss": true,
   "t": "2026-11-30T03:16:43.668Z"
+ },
+ "city|waddinxveen|NL": {
+  "lat": 52.045,
+  "lon": 4.65139,
+  "city": "Waddinxveen",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-12-03T05:11:35.463Z"
  },
  "city|wageningen university & research|NL": {
   "miss": true,
@@ -7135,6 +7327,10 @@
   "src": "city",
   "t": "2026-11-14T12:33:48.409Z"
  },
+ "city|western australia|AU": {
+  "miss": true,
+  "t": "2026-12-03T05:11:37.563Z"
+ },
  "city|westminster|US": {
   "lat": 39.83665,
   "lon": -105.0372,
@@ -7150,6 +7346,14 @@
   "cc": "CA",
   "src": "city",
   "t": "2026-11-19T06:06:54.775Z"
+ },
+ "city|whati|CA": {
+  "lat": 63.14429,
+  "lon": -117.27567,
+  "city": "Whatì",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-03T05:11:37.268Z"
  },
  "city|white settlement|US": {
   "lat": 32.75957,
@@ -7198,6 +7402,14 @@
   "cc": "CH",
   "src": "city",
   "t": "2026-11-10T21:45:12.096Z"
+ },
+ "city|williams|US": {
+  "lat": 39.15461,
+  "lon": -122.14942,
+  "city": "Williams",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-03T05:11:36.619Z"
  },
  "city|windsor|CA": {
   "lat": 42.30008,
@@ -7373,7 +7585,7 @@
  },
  "ror|bateman civil survey|GB": {
   "miss": true,
-  "t": "2026-11-26T05:11:13.836Z"
+  "t": "2026-12-03T05:11:38.204Z"
  },
  "ror|birmingham city university|": {
   "lat": 52.48142,
@@ -7394,6 +7606,10 @@
  "ror|callon dietz inc ontario land surveyors|CA": {
   "miss": true,
   "t": "2026-11-26T15:06:50.752Z"
+ },
+ "ror|cansel survey equipment inc.|CA": {
+  "miss": true,
+  "t": "2026-12-03T05:11:37.582Z"
  },
  "ror|cardiff university|": {
   "lat": 51.48,
@@ -7655,6 +7871,14 @@
   "src": "ror",
   "t": "2026-11-06T13:14:04.508Z"
  },
+ "ror|oak ridge national laboratory|US": {
+  "lat": 36.01036,
+  "lon": -84.26964,
+  "city": "Oak Ridge",
+  "cc": "US",
+  "src": "ror",
+  "t": "2026-12-03T05:11:36.978Z"
+ },
  "ror|ordnance survey|GB": {
   "lat": 50.90395,
   "lon": -1.40428,
@@ -7769,7 +7993,7 @@
  },
  "ror|the university of texas at austin|GB": {
   "miss": true,
-  "t": "2026-11-26T05:11:14.777Z"
+  "t": "2026-12-03T05:11:37.891Z"
  },
  "ror|the university of utah|US": {
   "lat": 40.76078,
