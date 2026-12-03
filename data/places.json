@@ -2527,6 +2527,14 @@
   "miss": true,
   "t": "2026-12-01T07:07:00.981Z"
  },
+ "city|frankfort|US": {
+  "lat": 38.20091,
+  "lon": -84.87328,
+  "city": "Frankfort",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-03T05:32:43.819Z"
+ },
  "city|frankfurt am main|DE": {
   "lat": 50.11552,
   "lon": 8.68417,
@@ -3283,6 +3291,10 @@
   "miss": true,
   "t": "2026-12-02T14:07:16.713Z"
  },
+ "city|illinois medical district|US": {
+  "miss": true,
+  "t": "2026-12-03T05:32:44.114Z"
+ },
  "city|imst|AT": {
   "lat": 47.24504,
   "lon": 10.73974,
@@ -3330,6 +3342,14 @@
   "cc": "CA",
   "src": "city",
   "t": "2026-11-13T13:30:22.743Z"
+ },
+ "city|inverness|GB": {
+  "lat": 57.47908,
+  "lon": -4.22398,
+  "city": "Inverness",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-03T05:32:43.820Z"
  },
  "city|iqaluit|CA": {
   "lat": 63.74697,
@@ -3394,6 +3414,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-13T17:47:42.174Z"
+ },
+ "city|jackson|US": {
+  "lat": 32.29876,
+  "lon": -90.18481,
+  "city": "Jackson",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-03T05:32:44.110Z"
  },
  "city|jena|DE": {
   "lat": 50.92878,
@@ -4926,6 +4954,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-11T13:01:19.305Z"
+ },
+ "city|oklahoma city|US": {
+  "lat": 35.46756,
+  "lon": -97.51643,
+  "city": "Oklahoma City",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-03T05:32:44.113Z"
  },
  "city|olathe|US": {
   "lat": 38.8814,
@@ -7379,6 +7415,14 @@
   "src": "city",
   "t": "2026-11-05T13:30:39.227Z"
  },
+ "city|wieliczka|PL": {
+  "lat": 49.98738,
+  "lon": 20.06473,
+  "city": "Wieliczka",
+  "cc": "PL",
+  "src": "city",
+  "t": "2026-12-03T05:32:43.818Z"
+ },
  "city|wien|AT": {
   "lat": 48.50847,
   "lon": 14.72331,
@@ -7419,6 +7463,14 @@
   "src": "city",
   "t": "2026-11-27T05:11:24.978Z"
  },
+ "city|winnipeg|CA": {
+  "lat": 49.8844,
+  "lon": -97.14704,
+  "city": "Winnipeg",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-03T05:32:44.109Z"
+ },
  "city|woburn|US": {
   "lat": 42.47926,
   "lon": -71.15228,
@@ -7454,6 +7506,14 @@
  "city|wpafb|US": {
   "miss": true,
   "t": "2026-11-06T13:13:58.981Z"
+ },
+ "city|wrexham|GB": {
+  "lat": 53.04664,
+  "lon": -2.99132,
+  "city": "Wrexham",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-03T05:32:43.820Z"
  },
  "city|wrocław|PL": {
   "lat": 51.10286,
