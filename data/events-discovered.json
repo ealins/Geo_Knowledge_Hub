@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T04:06:07.500Z",
+ "generated_at": "2026-12-03T04:02:02.008Z",
  "organisations": 160,
  "count": 42,
  "items": [
@@ -10,7 +10,7 @@
    "ends": "2027-05-26T23:59:59.000Z",
    "deadline": null,
    "host": "geo-week.com",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "2027 AAG Annual Meeting",
@@ -19,7 +19,7 @@
    "ends": "2027-02-08T23:59:59.000Z",
    "deadline": "2026-12-10T23:59:59.000Z",
    "host": "aag.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "Preparing for the New York City 2027 Annual Meeting",
@@ -28,7 +28,7 @@
    "ends": "2027-02-12T23:59:59.000Z",
    "deadline": null,
    "host": "aag.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "Geo Week 2027",
@@ -37,7 +37,7 @@
    "ends": "2027-02-25T23:59:59.000Z",
    "deadline": null,
    "host": "gogeomatics.ca",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "GeoConnect 2027 Conference",
@@ -46,7 +46,7 @@
    "ends": "2027-05-14T23:59:59.000Z",
    "deadline": null,
    "host": "gogeomatics.ca",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "MISA Ontario 2027 Annual Conference and Trade Show",
@@ -55,7 +55,7 @@
    "ends": "2027-06-02T23:59:59.000Z",
    "deadline": null,
    "host": "gogeomatics.ca",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "Canadian Association of Geographers (CAG) 2027 Annual Meeting",
@@ -64,7 +64,7 @@
    "ends": "2027-06-03T23:59:59.000Z",
    "deadline": null,
    "host": "gogeomatics.ca",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "National Surveyors’ Conference 2027 (ACLS)",
@@ -73,7 +73,7 @@
    "ends": "2027-06-03T23:59:59.000Z",
    "deadline": null,
    "host": "gogeomatics.ca",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "31st International Symposium – CIPA2027 Abu Dhabi",
@@ -82,7 +82,7 @@
    "ends": "2027-11-14T23:59:59.000Z",
    "deadline": null,
    "host": "cipaheritagedocumentation.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "European Navigation Conference (ENC) 2027 19 May 2027 - 21 May 2027 ESA ESTEC",
@@ -91,7 +91,7 @@
    "ends": "2027-04-06T23:59:59.000Z",
    "deadline": "2027-01-10T23:59:59.000Z",
    "host": "iag-aig.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "NGGM Science and Applications Workshop 2027 24 May 2027 - 26 May 2027 TBD",
@@ -100,7 +100,7 @@
    "ends": "2027-05-19T23:59:59.000Z",
    "deadline": null,
    "host": "iag-aig.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "IUGG General Assembly 2027 16 July 2027 - 22 July 2027 Incheon, South Korea",
@@ -109,7 +109,7 @@
    "ends": "2027-05-24T23:59:59.000Z",
    "deadline": null,
    "host": "iag-aig.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "2028 Glacial Isostatic Adjustment Workshop 28 May 2028 - 2 June 2028 TU Dresden",
@@ -118,7 +118,7 @@
    "ends": "2027-07-16T23:59:59.000Z",
    "deadline": null,
    "host": "iag-aig.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "Sponsored and Co-Sponsored Conferences",
@@ -127,7 +127,7 @@
    "ends": "2027-07-16T23:59:59.000Z",
    "deadline": null,
    "host": "grss-ieee.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "Request Conference Sponsorship",
@@ -136,7 +136,7 @@
    "ends": "2027-07-16T23:59:59.000Z",
    "deadline": null,
    "host": "grss-ieee.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "Conference & Event Calendar",
@@ -145,7 +145,7 @@
    "ends": "2027-07-16T23:59:59.000Z",
    "deadline": null,
    "host": "grss-ieee.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "GRSS Webinar Program",
@@ -154,7 +154,7 @@
    "ends": "2027-07-16T23:59:59.000Z",
    "deadline": null,
    "host": "grss-ieee.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "2026 IEEE India Geoscience and Remote Sensing Symposium (InGARSS)",
@@ -163,7 +163,7 @@
    "ends": "2027-07-16T23:59:59.000Z",
    "deadline": null,
    "host": "grss-ieee.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "2027 IEEE Radio and Wireless Symposium (RWS)",
@@ -172,7 +172,7 @@
    "ends": "2027-07-16T23:59:59.000Z",
    "deadline": null,
    "host": "grss-ieee.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "18th AOGEO Symposium",
@@ -181,7 +181,7 @@
    "ends": "2026-12-17T23:59:59.000Z",
    "deadline": null,
    "host": "earthobservations.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "GEO Open House Webinar: CBD COP17 Special",
@@ -190,7 +190,7 @@
    "ends": "2026-12-10T23:59:59.000Z",
    "deadline": null,
    "host": "earthobservations.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "PCP27 - Workshop Point Cloud Processing",
@@ -199,7 +199,7 @@
    "ends": "2027-02-04T23:59:59.000Z",
    "deadline": null,
    "host": "dgpf.de",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "Online Workshop: Data Management with PostgreSQL and Docker",
@@ -208,7 +208,7 @@
    "ends": "2027-02-17T23:59:59.000Z",
    "deadline": null,
    "host": "dgpf.de",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "DGPF Jahrestagung 2027",
@@ -217,7 +217,7 @@
    "ends": "2027-05-19T23:59:59.000Z",
    "deadline": null,
    "host": "dgpf.de",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "ISPRS Workshop Laser Scanning 2027 @ ISPRS Geospatial Week 2027",
@@ -226,7 +226,7 @@
    "ends": "2027-09-19T23:59:59.000Z",
    "deadline": null,
    "host": "dgpf.de",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "Webinar EuroSDR: Securing Critical Geo and Geodetic Expertise in Europe",
@@ -235,7 +235,7 @@
    "ends": "2026-12-03T23:59:59.000Z",
    "deadline": null,
    "host": "geoinformatienederland.nl",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "Workshop OGC Sensor API's voor gevorderden",
@@ -244,7 +244,7 @@
    "ends": "2026-12-09T23:59:59.000Z",
    "deadline": null,
    "host": "geoinformatienederland.nl",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "NIN/HSB/GIN symposium “GNSS Jamming en Spoofing",
@@ -253,25 +253,16 @@
    "ends": "2026-12-10T23:59:59.000Z",
    "deadline": null,
    "host": "geoinformatienederland.nl",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
-  },
-  {
-   "title": "Plan, bygg og geodata – Kommunal geomatikkonferanse 2026",
-   "url": "https://geoforum.no/event/plan-bygg-og-geodata-kommunal-geomatikkonferanse-2026/",
-   "starts": "2026-12-02T00:00:00.000Z",
-   "ends": "2026-12-02T23:59:59.000Z",
-   "deadline": null,
-   "host": "geoforum.no",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "Kartverket Trøndelag inviterer til webinar adressering",
    "url": "https://geoforum.no/event/kartverket-trondelag-inviterer-til-webinar-adressering/",
-   "starts": "2026-12-03T00:00:00.000Z",
-   "ends": "2026-12-03T23:59:59.000Z",
+   "starts": "2026-12-09T00:00:00.000Z",
+   "ends": "2026-12-09T23:59:59.000Z",
    "deadline": null,
    "host": "geoforum.no",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "GeoForum Julemøte for Buskerud og Oslo og Akershus",
@@ -280,7 +271,16 @@
    "ends": "2026-12-14T23:59:59.000Z",
    "deadline": null,
    "host": "geoforum.no",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
+  },
+  {
+   "title": "SkyGeo 2027: Nasjonal konferanse om Cloud Native Geospatial",
+   "url": "https://geoforum.no/event/skygeo-2027-nasjonal-konferanse-om-cloud-native-geospatial/",
+   "starts": "2027-01-19T00:00:00.000Z",
+   "ends": "2027-01-19T23:59:59.000Z",
+   "deadline": null,
+   "host": "geoforum.no",
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "Wavelength 2027: Early Careers Conference in Remote Sensing",
@@ -289,25 +289,7 @@
    "ends": "2027-04-09T23:59:59.000Z",
    "deadline": null,
    "host": "rspsoc.org.uk",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
-  },
-  {
-   "title": "Geo Week 2027 Register Now",
-   "url": "http://www.asprs.org/Main/News---Resources/ASPRS-News/Geo_Week_2027_Register_Now.aspx",
-   "starts": "2027-02-23T00:00:00.000Z",
-   "ends": "2027-02-25T23:59:59.000Z",
-   "deadline": null,
-   "host": "asprs.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
-  },
-  {
-   "title": "Save the Date - 2027 ASPRS Fall Symposium",
-   "url": "http://www.asprs.org/Main/News---Resources/ASPRS-News/Save_the_Date_2027_International_Technical_Symposium.aspx",
-   "starts": "2027-09-09T00:00:00.000Z",
-   "ends": "2027-09-12T23:59:59.000Z",
-   "deadline": null,
-   "host": "asprs.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "RSCy2027 Eleventh International Conference on Remote Sensing and Geoinformation of Environment",
@@ -316,7 +298,25 @@
    "ends": "2027-04-14T23:59:59.000Z",
    "deadline": null,
    "host": "eratosthenes.org.cy",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
+  },
+  {
+   "title": "Geo Week 2027 Register Now",
+   "url": "http://www.asprs.org/Main/News---Resources/ASPRS-News/Geo_Week_2027_Register_Now.aspx",
+   "starts": "2027-02-23T00:00:00.000Z",
+   "ends": "2027-02-25T23:59:59.000Z",
+   "deadline": null,
+   "host": "asprs.org",
+   "discovered_at": "2026-12-03T04:02:02.008Z"
+  },
+  {
+   "title": "Save the Date - 2027 ASPRS Fall Symposium",
+   "url": "http://www.asprs.org/Main/News---Resources/ASPRS-News/Save_the_Date_2027_International_Technical_Symposium.aspx",
+   "starts": "2027-09-09T00:00:00.000Z",
+   "ends": "2027-09-12T23:59:59.000Z",
+   "deadline": null,
+   "host": "asprs.org",
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "EuroSDR Webinar – Securing Critical Geo and Geodetic Expertise in Europe",
@@ -325,7 +325,7 @@
    "ends": "2026-12-03T23:59:59.000Z",
    "deadline": null,
    "host": "eurosdr.net",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "EuroSDR Workshop | Addressing Key Challenges for NMCAs and 3D: From Wish List to Practice",
@@ -334,7 +334,7 @@
    "ends": "2027-01-21T23:59:59.000Z",
    "deadline": "2026-12-04T23:59:59.000Z",
    "host": "eurosdr.net",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "5th International Workshop on Point Cloud Processing",
@@ -343,7 +343,7 @@
    "ends": "2027-02-05T23:59:59.000Z",
    "deadline": null,
    "host": "eurosdr.net",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "EuroSDR workshop | Towards a Digital Commons for Education about Location, Land and Its Transformation",
@@ -352,7 +352,7 @@
    "ends": "2027-02-15T23:59:59.000Z",
    "deadline": "2026-12-04T23:59:59.000Z",
    "host": "eurosdr.net",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "46th EARSeL Symposium and 50th General Assembly",
@@ -361,7 +361,7 @@
    "ends": "2027-06-04T23:59:59.000Z",
    "deadline": "2026-12-08T23:59:59.000Z",
    "host": "earsel.org",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "Geo Week 2027",
@@ -370,7 +370,7 @@
    "ends": "2027-02-23T23:59:59.000Z",
    "deadline": null,
    "host": "gim-international.com",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   },
   {
    "title": "FIG WORKING WEEK 2027",
@@ -379,7 +379,7 @@
    "ends": "2027-05-23T23:59:59.000Z",
    "deadline": null,
    "host": "gim-international.com",
-   "discovered_at": "2026-12-02T04:06:07.500Z"
+   "discovered_at": "2026-12-03T04:02:02.008Z"
   }
  ]
 }
