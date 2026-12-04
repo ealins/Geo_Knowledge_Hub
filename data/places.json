@@ -19,6 +19,10 @@
   "miss": true,
   "t": "2026-12-02T00:01:11.859Z"
  },
+ "city|12ème arrondissement|FR": {
+  "miss": true,
+  "t": "2026-12-04T05:12:29.220Z"
+ },
  "city|1er arrondissement|FR": {
   "miss": true,
   "t": "2026-12-02T07:06:55.971Z"
@@ -687,6 +691,14 @@
   "src": "city",
   "t": "2026-11-25T05:11:18.704Z"
  },
+ "city|benton harbor|US": {
+  "lat": 42.11671,
+  "lon": -86.45419,
+  "city": "Benton Harbor",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-04T05:12:29.520Z"
+ },
  "city|berczy park|CA": {
   "miss": true,
   "t": "2026-11-18T06:06:47.230Z"
@@ -1326,6 +1338,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-05T00:35:48.785Z"
+ },
+ "city|carlantino|IT": {
+  "lat": 41.59388,
+  "lon": 14.97681,
+  "city": "Carlantino",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-04T05:12:29.220Z"
  },
  "city|cartagena|ES": {
   "lat": 37.60197,
@@ -2651,6 +2671,14 @@
   "src": "city",
   "t": "2026-11-11T17:55:32.295Z"
  },
+ "city|gdańsk|PL": {
+  "lat": 54.35227,
+  "lon": 18.64912,
+  "city": "Gdansk",
+  "cc": "PL",
+  "src": "city",
+  "t": "2026-12-04T05:12:29.242Z"
+ },
  "city|geelong region|AU": {
   "miss": true,
   "t": "2026-11-13T09:36:10.809Z"
@@ -3499,6 +3527,14 @@
   "src": "city",
   "t": "2026-12-01T05:11:27.438Z"
  },
+ "city|katowice|PL": {
+  "lat": 50.2597,
+  "lon": 19.02173,
+  "city": "Katowice",
+  "cc": "PL",
+  "src": "city",
+  "t": "2026-12-04T05:12:29.219Z"
+ },
  "city|kensington|AU": {
   "lat": -33.92019,
   "lon": 151.22241,
@@ -3526,6 +3562,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-12T14:02:32.045Z"
+ },
+ "city|klagenfurt|AT": {
+  "lat": 46.62472,
+  "lon": 14.30528,
+  "city": "Klagenfurt",
+  "cc": "AT",
+  "src": "city",
+  "t": "2026-12-04T05:12:30.243Z"
  },
  "city|klosterneuburg|AT": {
   "lat": 48.30521,
@@ -3866,6 +3910,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-06T13:13:56.202Z"
+ },
+ "city|leicester|GB": {
+  "lat": 52.6386,
+  "lon": -1.13169,
+  "city": "Leicester",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-04T05:12:30.242Z"
  },
  "city|leigh creek|AU": {
   "lat": -30.59308,
@@ -6755,6 +6807,14 @@
   "miss": true,
   "t": "2026-12-02T03:07:20.380Z"
  },
+ "city|tuxedo|CA": {
+  "lat": 49.86021,
+  "lon": -97.21897,
+  "city": "Tuxedo",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-04T05:12:29.520Z"
+ },
  "city|ulm|DE": {
   "lat": 48.39841,
   "lon": 9.99155,
@@ -6926,6 +6986,10 @@
   "cc": "CA",
   "src": "city",
   "t": "2026-11-10T21:45:11.839Z"
+ },
+ "city|val-de-marne|FR": {
+  "miss": true,
+  "t": "2026-12-04T05:12:30.241Z"
  },
  "city|valencia|ES": {
   "lat": 39.47391,
@@ -7779,9 +7843,21 @@
   "miss": true,
   "t": "2026-12-02T00:20:02.525Z"
  },
+ "ror|global institute of sport|AU": {
+  "miss": true,
+  "t": "2026-12-04T05:12:29.840Z"
+ },
  "ror|global land surveying|US": {
   "miss": true,
   "t": "2026-11-29T07:06:38.856Z"
+ },
+ "ror|gsi helmholtzzentrum für schwerionenforschung gmbh|DE": {
+  "lat": 49.87167,
+  "lon": 8.65027,
+  "city": "Darmstadt",
+  "cc": "DE",
+  "src": "ror",
+  "t": "2026-12-04T05:12:29.966Z"
  },
  "ror|heriot-watt university|": {
   "lat": 55.95206,
@@ -8306,6 +8382,14 @@
   "cc": "GB",
   "src": "ror",
   "t": "2026-11-06T13:13:56.152Z"
+ },
+ "ror|university of leicester|GB": {
+  "lat": 52.6386,
+  "lon": -1.13169,
+  "city": "Leicester",
+  "cc": "GB",
+  "src": "ror",
+  "t": "2026-12-04T05:12:30.296Z"
  },
  "ror|university of limerick|": {
   "lat": 52.66472,
