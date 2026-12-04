@@ -2511,6 +2511,14 @@
   "src": "city",
   "t": "2026-11-06T13:14:04.160Z"
  },
+ "city|fort wayne|US": {
+  "lat": 41.1306,
+  "lon": -85.12886,
+  "city": "Fort Wayne",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-04T06:06:55.923Z"
+ },
  "city|fort worth|US": {
   "lat": 32.72541,
   "lon": -97.32085,
