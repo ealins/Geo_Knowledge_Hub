@@ -6419,6 +6419,14 @@
   "miss": true,
   "t": "2026-12-03T16:07:03.739Z"
  },
+ "city|stenungsund|": {
+  "lat": 58.07046,
+  "lon": 11.8181,
+  "city": "Stenungsund",
+  "cc": "SE",
+  "src": "city",
+  "t": "2026-12-04T14:06:49.863Z"
+ },
  "city|sterling|US": {
   "lat": 40.62554,
   "lon": -103.20771,
