@@ -945,7 +945,7 @@
  },
  "city|boswells tavern|US": {
   "miss": true,
-  "t": "2026-11-28T05:11:31.598Z"
+  "t": "2026-12-05T06:07:11.411Z"
  },
  "city|bothfeld|DE": {
   "lat": 52.41732,
@@ -4137,7 +4137,7 @@
  },
  "city|loire-atlantique|FR": {
   "miss": true,
-  "t": "2026-11-28T06:06:53.133Z"
+  "t": "2026-12-05T06:07:11.686Z"
  },
  "city|loiret|FR": {
   "miss": true,
@@ -5803,6 +5803,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:52.740Z"
  },
+ "city|riviera beach|US": {
+  "lat": 26.77534,
+  "lon": -80.0581,
+  "city": "Riviera Beach",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-05T06:07:11.418Z"
+ },
  "city|rochester|US": {
   "lat": 43.15478,
   "lon": -77.61556,
@@ -7071,6 +7079,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:49.348Z"
  },
+ "city|ustick|US": {
+  "lat": 41.88392,
+  "lon": -89.99207,
+  "city": "Ustick",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-05T06:07:11.420Z"
+ },
  "city|utrecht|NL": {
   "lat": 52.09083,
   "lon": 5.12222,
@@ -7482,6 +7498,14 @@
  "city|west indianapolis|US": {
   "miss": true,
   "t": "2026-11-29T07:06:38.840Z"
+ },
+ "city|west kempsey|AU": {
+  "lat": -31.05757,
+  "lon": 152.82794,
+  "city": "West Kempsey",
+  "cc": "AU",
+  "src": "city",
+  "t": "2026-12-05T06:07:11.416Z"
  },
  "city|west melbourne|AU": {
   "lat": -37.81014,
