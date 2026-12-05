@@ -259,6 +259,14 @@
   "src": "city",
   "t": "2026-11-19T05:11:27.125Z"
  },
+ "city|altrincham|GB": {
+  "lat": 53.38752,
+  "lon": -2.34848,
+  "city": "Altrincham",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-05T05:12:41.982Z"
+ },
  "city|altstadt-lehel|DE": {
   "miss": true,
   "t": "2026-11-29T06:06:44.610Z"
@@ -1077,7 +1085,7 @@
  },
  "city|british columbia|CA": {
   "miss": true,
-  "t": "2026-11-15T05:11:15.178Z"
+  "t": "2026-12-05T05:12:40.981Z"
  },
  "city|brive-la-gaillarde-sud-ouest|FR": {
   "miss": true,
@@ -1695,6 +1703,14 @@
   "src": "city",
   "t": "2026-12-02T00:20:01.611Z"
  },
+ "city|connaught|CA": {
+  "lat": 45.14556,
+  "lon": -75.21333,
+  "city": "Connaught",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-05T05:12:40.675Z"
+ },
  "city|conthey|CH": {
   "lat": 46.2237,
   "lon": 7.30283,
@@ -1755,6 +1771,14 @@
   "src": "city",
   "t": "2026-12-03T05:11:35.464Z"
  },
+ "city|créteil|FR": {
+  "lat": 48.79266,
+  "lon": 2.46569,
+  "city": "Créteil",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-05T05:12:41.982Z"
+ },
  "city|creve coeur|US": {
   "lat": 40.64726,
   "lon": -89.59121,
@@ -1806,6 +1830,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-15T05:11:16.950Z"
+ },
+ "city|dallinghoo|GB": {
+  "lat": 52.14601,
+  "lon": 1.31211,
+  "city": "Dallinghoo",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-05T05:12:41.679Z"
  },
  "city|darmstadt|": {
   "lat": 49.87167,
@@ -2046,6 +2078,14 @@
   "cc": "IE",
   "src": "city",
   "t": "2026-11-05T00:55:34.188Z"
+ },
+ "city|duisburg|DE": {
+  "lat": 51.43247,
+  "lon": 6.76516,
+  "city": "Duisburg",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-05T05:12:41.678Z"
  },
  "city|dulles town center|US": {
   "lat": 39.03761,
@@ -2687,9 +2727,17 @@
   "src": "city",
   "t": "2026-12-04T05:12:29.242Z"
  },
+ "city|geebung|AU": {
+  "lat": -27.37246,
+  "lon": 153.04712,
+  "city": "Geebung",
+  "cc": "AU",
+  "src": "city",
+  "t": "2026-12-05T05:12:40.985Z"
+ },
  "city|geelong region|AU": {
   "miss": true,
-  "t": "2026-11-13T09:36:10.809Z"
+  "t": "2026-12-05T05:12:42.289Z"
  },
  "city|genova|IT": {
   "lat": 45.21604,
@@ -2793,7 +2841,7 @@
  },
  "city|gold coast region|AU": {
   "miss": true,
-  "t": "2026-11-28T05:11:32.133Z"
+  "t": "2026-12-05T05:12:40.986Z"
  },
  "city|goldlauter|DE": {
   "lat": 50.62855,
@@ -3010,6 +3058,14 @@
   "cc": "DE",
   "src": "city",
   "t": "2026-11-05T00:35:46.076Z"
+ },
+ "city|happy valley|US": {
+  "lat": 45.44679,
+  "lon": -122.53037,
+  "city": "Happy Valley",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-05T05:12:40.666Z"
  },
  "city|hardenberg|NL": {
   "lat": 52.57583,
@@ -5605,7 +5661,7 @@
  },
  "city|red deer county|CA": {
   "miss": true,
-  "t": "2026-11-27T05:11:24.976Z"
+  "t": "2026-12-05T05:12:40.664Z"
  },
  "city|redcliffe|GB": {
   "lat": 51.48688,
@@ -6003,6 +6059,14 @@
   "src": "city",
   "t": "2026-11-06T13:14:00.548Z"
  },
+ "city|san giovanni la punta|IT": {
+  "lat": 37.5769,
+  "lon": 15.09371,
+  "city": "San Giovanni la Punta",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-05T05:12:41.984Z"
+ },
  "city|san jose|US": {
   "lat": 37.33939,
   "lon": -121.89496,
@@ -6118,6 +6182,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-06T15:57:59.739Z"
+ },
+ "city|schiltigheim|FR": {
+  "lat": 48.60749,
+  "lon": 7.74931,
+  "city": "Schiltigheim",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-05T05:12:41.983Z"
  },
  "city|schiphol|NL": {
   "lat": 52.29843,
@@ -6611,6 +6683,14 @@
   "src": "city",
   "t": "2026-11-25T05:11:18.003Z"
  },
+ "city|temple terrace|US": {
+  "lat": 28.0353,
+  "lon": -82.38926,
+  "city": "Temple Terrace",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-05T05:12:40.667Z"
+ },
  "city|teufen|CH": {
   "lat": 47.3908,
   "lon": 9.38644,
@@ -6970,6 +7050,10 @@
  "city|unsw sydney|AU": {
   "miss": true,
   "t": "2026-11-30T04:10:55.261Z"
+ },
+ "city|unterallgäu (kreis)|DE": {
+  "miss": true,
+  "t": "2026-12-05T05:12:41.677Z"
  },
  "city|uppsala|": {
   "lat": 59.85882,
@@ -7619,6 +7703,22 @@
   "src": "city",
   "t": "2026-11-08T12:11:03.771Z"
  },
+ "city|yarravel|AU": {
+  "lat": -31.04295,
+  "lon": 152.76192,
+  "city": "Yarravel",
+  "cc": "AU",
+  "src": "city",
+  "t": "2026-12-05T05:12:42.290Z"
+ },
+ "city|ypenburg|NL": {
+  "lat": 52.04098,
+  "lon": 4.36981,
+  "city": "Ypenburg",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-12-05T05:12:41.677Z"
+ },
  "city|yvelines|FR": {
   "miss": true,
   "t": "2026-12-01T07:07:00.991Z"
@@ -7906,6 +8006,10 @@
   "cc": "FR",
   "src": "ror",
   "t": "2026-11-10T21:45:13.289Z"
+ },
+ "ror|iris - institut für raumbezogene infrastruktur und raumforschung ggmbh|DE": {
+  "miss": true,
+  "t": "2026-12-05T05:12:41.372Z"
  },
  "ror|johann heinrich von thünen-institut|DE": {
   "lat": 52.26594,
