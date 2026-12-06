@@ -287,6 +287,10 @@
   "src": "city",
   "t": "2026-11-05T00:35:53.923Z"
  },
+ "city|amiens 4e (est)|FR": {
+  "miss": true,
+  "t": "2026-12-06T05:11:47.159Z"
+ },
  "city|amsterdam|NL": {
   "lat": 52.37403,
   "lon": 4.88969,
@@ -373,7 +377,7 @@
  },
  "city|armidale region|AU": {
   "miss": true,
-  "t": "2026-11-29T05:11:35.025Z"
+  "t": "2026-12-06T05:11:47.785Z"
  },
  "city|armilla|ES": {
   "lat": 37.14386,
@@ -642,6 +646,14 @@
   "cc": "BE",
   "src": "city",
   "t": "2026-11-11T13:01:12.494Z"
+ },
+ "city|belgrade|US": {
+  "lat": 45.77604,
+  "lon": -111.1769,
+  "city": "Belgrade",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-06T05:11:48.513Z"
  },
  "city|belle isle|GB": {
   "lat": 53.76475,
@@ -957,7 +969,7 @@
  },
  "city|bouches-du-rhône|FR": {
   "miss": true,
-  "t": "2026-11-29T05:11:35.336Z"
+  "t": "2026-12-06T05:11:48.865Z"
  },
  "city|bourg-en-bresse|FR": {
   "lat": 46.20574,
@@ -986,6 +998,14 @@
  "city|braunschweig germany|": {
   "miss": true,
   "t": "2026-11-19T01:07:42.998Z"
+ },
+ "city|braunschweig|DE": {
+  "lat": 52.26594,
+  "lon": 10.52673,
+  "city": "Braunschweig",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-06T05:11:48.862Z"
  },
  "city|bregenz|AT": {
   "lat": 47.50311,
@@ -1487,6 +1507,14 @@
   "src": "city",
   "t": "2026-11-10T21:45:13.545Z"
  },
+ "city|chatham|CA": {
+  "lat": 42.41224,
+  "lon": -82.18494,
+  "city": "Chatham",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-06T05:11:48.514Z"
+ },
  "city|chelles|FR": {
   "lat": 48.88109,
   "lon": 2.59295,
@@ -1794,6 +1822,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-11T13:01:16.823Z"
+ },
+ "city|cuarte de huerva|ES": {
+  "lat": 41.59466,
+  "lon": -0.93268,
+  "city": "Cuarte de Huerva",
+  "cc": "ES",
+  "src": "city",
+  "t": "2026-12-06T05:11:47.474Z"
  },
  "city|cupertino|US": {
   "lat": 37.323,
@@ -2387,6 +2423,14 @@
   "src": "city",
   "t": "2026-11-06T13:13:58.356Z"
  },
+ "city|fairburn|US": {
+  "lat": 33.56706,
+  "lon": -84.58104,
+  "city": "Fairburn",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-06T05:11:48.512Z"
+ },
  "city|fairfax|US": {
   "lat": 38.84622,
   "lon": -77.30637,
@@ -2550,6 +2594,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-06T13:14:04.160Z"
+ },
+ "city|fort st. john|CA": {
+  "lat": 56.24988,
+  "lon": -120.85292,
+  "city": "Fort St. John",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-06T05:11:48.864Z"
  },
  "city|fort wayne|US": {
   "lat": 41.1306,
@@ -2719,6 +2771,10 @@
   "src": "city",
   "t": "2026-11-11T17:55:32.295Z"
  },
+ "city|galicia|ES": {
+  "miss": true,
+  "t": "2026-12-06T05:11:47.475Z"
+ },
  "city|gdańsk|PL": {
   "lat": 54.35227,
   "lon": 18.64912,
@@ -2842,6 +2898,14 @@
  "city|gold coast region|AU": {
   "miss": true,
   "t": "2026-12-05T05:12:40.986Z"
+ },
+ "city|golden|US": {
+  "lat": 39.75554,
+  "lon": -105.2211,
+  "city": "Golden",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-06T05:11:47.788Z"
  },
  "city|goldlauter|DE": {
   "lat": 50.62855,
@@ -3258,6 +3322,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-06T13:14:02.643Z"
+ },
+ "city|hochdorf|CH": {
+  "lat": 47.16841,
+  "lon": 8.29179,
+  "city": "Hochdorf",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-06T05:11:47.155Z"
  },
  "city|horgen|CH": {
   "lat": 47.25983,
@@ -3915,6 +3987,22 @@
   "src": "city",
   "t": "2026-11-06T13:13:57.184Z"
  },
+ "city|le petit-quevilly|FR": {
+  "lat": 49.41338,
+  "lon": 1.06155,
+  "city": "Le Petit-Quevilly",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-06T05:11:47.159Z"
+ },
+ "city|le plessis-robinson|FR": {
+  "lat": 48.78889,
+  "lon": 2.27078,
+  "city": "Le Plessis-Robinson",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-06T05:11:47.471Z"
+ },
  "city|le-poinçonnet|FR": {
   "lat": 46.7641,
   "lon": 1.7179,
@@ -4346,6 +4434,14 @@
   "cc": "CA",
   "src": "city",
   "t": "2026-11-05T13:30:37.570Z"
+ },
+ "city|marcoussis|FR": {
+  "lat": 48.64026,
+  "lon": 2.23858,
+  "city": "Marcoussis",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-06T05:11:47.156Z"
  },
  "city|marienberg|DE": {
   "lat": 50.65051,
@@ -5150,6 +5246,14 @@
   "cc": "FR",
   "src": "city",
   "t": "2026-11-16T05:12:33.319Z"
+ },
+ "city|ortona|IT": {
+  "lat": 42.35087,
+  "lon": 14.40342,
+  "city": "Ortona",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-06T05:11:47.787Z"
  },
  "city|oskemen/ust-kamenogorsk kazakhstan|": {
   "miss": true,
@@ -6006,6 +6110,14 @@
   "cc": "CA",
   "src": "city",
   "t": "2026-11-12T14:02:31.192Z"
+ },
+ "city|salamanca|ES": {
+  "lat": 40.96882,
+  "lon": -5.66388,
+  "city": "Salamanca",
+  "cc": "ES",
+  "src": "city",
+  "t": "2026-12-06T05:11:47.469Z"
  },
  "city|salinas|US": {
   "lat": 36.67774,
@@ -7833,7 +7945,7 @@
  },
  "ror|american university|US": {
   "miss": true,
-  "t": "2026-11-29T05:11:35.663Z"
+  "t": "2026-12-06T05:11:48.885Z"
  },
  "ror|apex geomatics construction surveyors ltd|CA": {
   "miss": true,
@@ -7870,6 +7982,10 @@
  "ror|callon dietz inc ontario land surveyors|CA": {
   "miss": true,
   "t": "2026-12-03T15:07:15.129Z"
+ },
+ "ror|caltech bc land surveying inc.|CA": {
+  "miss": true,
+  "t": "2026-12-06T05:11:48.554Z"
  },
  "ror|cansel survey equipment inc.|CA": {
   "miss": true,
@@ -8126,6 +8242,14 @@
   "cc": "SG",
   "src": "ror",
   "t": "2026-11-25T00:08:03.979Z"
+ },
+ "ror|national laboratory of the rockies|US": {
+  "lat": 39.75554,
+  "lon": -105.2211,
+  "city": "Golden",
+  "cc": "US",
+  "src": "ror",
+  "t": "2026-12-06T05:11:48.205Z"
  },
  "ror|nbc universal|US": {
   "miss": true,
