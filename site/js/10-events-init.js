@@ -64,20 +64,25 @@ drawCloud();
 let cloudT = 0; addEventListener("resize", () => { clearTimeout(cloudT); cloudT = setTimeout(drawCloud, 150); });
 try { if (matchMedia("(max-width:860px)").matches) $("filters").open = false; } catch {}
 
+// Draw as soon as the feed is here. The AI tags and programme facts are slower, so they load afterwards and refine the view.
+const slowJson = (url) => fetch(url).then(r => r.ok ? r.json() : {}).catch(() => ({}));
 Promise.all([
   fetch("data/feed.json", { cache: "no-store" }).then(r => r.json()),
   fetch("data/status.json", { cache: "no-store" }).then(r => r.json()).catch(() => ({})),
-  fetch("/api/ai").then(r => r.ok ? r.json() : {}).catch(() => ({})),
-  fetch("/api/prog").then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch("data/researchers.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null),
-]).then(([f, s, ai, prog, ppl]) => {
+]).then(([f, s, ppl]) => {
   PEOPLE = ppl && Array.isArray(ppl.researchers) && ppl.researchers.length ? ppl : null;
-  feed = f; status = s; AI = ai && typeof ai === "object" ? ai : {}; PROG = prog && typeof prog === "object" ? prog : {};
-  feed.items.forEach(it => { const a = AI[it.id]; if (a && a.summary && !it.summary) it.summary = a.summary; });
+  feed = f; status = s;
   feed.items.forEach(classify);
   try { const m = location.hash.match(/d=([a-z]+)(?:&s=([^&]+))?/); if (m && DOM[m[1]]) { st.domain = m[1]; st.sub = m[2] ? decodeURIComponent(m[2]) : ""; } } catch {}
   const names = [...new Set(feed.items.map(i => i.source_name))].sort();
   $("source").innerHTML += names.map(n => `<option>${esc(n)}</option>`).join("");
   $("meta").textContent = `${feed.items.length} live items, last updated ${new Date(feed.generated_at).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })}. The radar refreshes every hour.`;
   renderHero(); render(); motionInit();
+  Promise.all([slowJson("/api/ai"), slowJson("/api/prog")]).then(([ai, prog]) => {
+    AI = ai && typeof ai === "object" ? ai : {}; PROG = prog && typeof prog === "object" ? prog : {};
+    feed.items.forEach(it => { const a = AI[it.id]; if (a && a.summary && !it.summary) it.summary = a.summary; delete it._t; });
+    feed.items.forEach(classify);
+    renderHero(); render();
+  });
 }).catch(() => { $("count").textContent = "Feed not available yet."; });
