@@ -165,6 +165,20 @@ async function aiMap(env, prefix = "ai:") {
   return out;
 }
 
+// /api/ai and /api/prog used to list and read every KV key on each request (thousands of reads, 14-20 s).
+// Now the hourly cron stores one snapshot key per map and the endpoints read that single key.
+const SNAP = { "ai:": "snap:ai", "prog:": "snap:prog" };
+async function buildSnapshot(env, prefix) {
+  const body = JSON.stringify(await aiMap(env, prefix));
+  await env.KV.put(SNAP[prefix], body);
+  return body;
+}
+async function snapshotResponse(env, ctx, prefix) {
+  let body = await env.KV.get(SNAP[prefix]);
+  if (!body) body = await buildSnapshot(env, prefix); // first request after deploy only
+  return new Response(body, { headers: { "content-type": "application/json", "cache-control": "public, max-age=900" } });
+}
+
 // Start a GitHub Actions workflow on time. Needs the Worker secret GH_TOKEN
 // (fine-grained token, this repository only, permission "Actions: read and write").
 const REPO = "ealins/Geo_Knowledge_Hub"; // the repository was renamed; a POST to the old name is not redirected
@@ -181,14 +195,14 @@ async function dispatch(env, workflow) {
 }
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const u = new URL(req.url);
     if (u.pathname === "/api/collected") {
       const body = (await env.KV.get(KEY)) || JSON.stringify({ fetched_at: null, pages: [] });
       return new Response(body, { headers: { "content-type": "application/json", "cache-control": "public, max-age=900", "access-control-allow-origin": "*" } });
     }
     if (u.pathname === "/api/ai") {
-      return new Response(JSON.stringify(await aiMap(env)), { headers: { "content-type": "application/json", "cache-control": "public, max-age=900" } });
+      return snapshotResponse(env, ctx, "ai:");
     }
     if (u.pathname === "/api/pulse" && req.method === "POST") {
       // "Put your lab on the map": stores a pending claim (name, city, optional link) under a short code. No payment data ever touches this site.
@@ -210,7 +224,7 @@ export default {
       return new Response((await env.KV.get("diag:last")) || "{}", { headers: { "content-type": "application/json", "cache-control": "no-store" } });
     }
     if (u.pathname === "/api/prog") {
-      return new Response(JSON.stringify(await aiMap(env, "prog:")), { headers: { "content-type": "application/json", "cache-control": "public, max-age=900" } });
+      return snapshotResponse(env, ctx, "prog:");
     }
     return new Response("Not found", { status: 404 });
   },
@@ -225,6 +239,7 @@ export default {
       if (h === 3 && dow === 1) await dispatch(env, "discover.yml");
       await tagItems(env).catch((e) => { diag.tagFatal = String(e?.message || e).slice(0, 200); console.log("tagging failed", e?.message); }); // new items only, capped per run
       await enrichProgrammes(env).catch((e) => { diag.progFatal = String(e?.message || e).slice(0, 200); console.log("programme facts failed", e?.message); }); // new programmes only, capped per run
+      for (const pre of Object.keys(SNAP)) await buildSnapshot(env, pre).catch((e) => { (diag.snapErr ||= []).push(String(e?.message || e).slice(0, 120)); });
       diag.at = new Date().toISOString();
       await env.KV.put("diag:last", JSON.stringify(diag)).catch(() => {});
     })());
