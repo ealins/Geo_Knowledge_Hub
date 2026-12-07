@@ -2995,6 +2995,14 @@
   "src": "city",
   "t": "2026-11-18T05:11:54.041Z"
  },
+ "city|grandview heights|US": {
+  "lat": 39.97979,
+  "lon": -83.04074,
+  "city": "Grandview Heights",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-07T18:06:55.619Z"
+ },
  "city|grasleben|DE": {
   "lat": 52.30638,
   "lon": 11.01465,
@@ -5130,6 +5138,10 @@
   "cc": "DE",
   "src": "city",
   "t": "2026-11-20T06:07:55.185Z"
+ },
+ "city|ny state campus|US": {
+  "miss": true,
+  "t": "2026-12-07T18:06:55.609Z"
  },
  "city|nyköping|": {
   "lat": 58.753,
