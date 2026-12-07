@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T14:31:23.026Z",
+ "generated_at": "2026-12-07T14:15:37.737Z",
  "since": 2016,
  "fields": [
   {
@@ -50,9 +50,9 @@
    "orcid": "https://orcid.org/0000-0001-8057-2292",
    "institution": "Peking University",
    "country": "CN",
-   "h_index": 179,
-   "cited_by": 139470,
-   "works": 904,
+   "h_index": 180,
+   "cited_by": 140190,
+   "works": 903,
    "expertise": [
     "Plant Water Relations and Carbon Dynamics",
     "Climate variability and models",
@@ -67,7 +67,7 @@
     "remote-sensing": 7
    },
    "recent": {
-    "remote-sensing": 363
+    "remote-sensing": 359
    },
    "collab": [
     {
@@ -78,7 +78,7 @@
     {
      "id": "A5016893899",
      "name": "Josep Peñuelas",
-     "n": 121
+     "n": 122
     },
     {
      "id": "A5100743067",
@@ -148,9 +148,9 @@
    "orcid": "https://orcid.org/0000-0001-9461-7981",
    "institution": "Barcelona Biomedical Research Park",
    "country": "ES",
-   "h_index": 166,
-   "cited_by": 106355,
-   "works": 1352,
+   "h_index": 167,
+   "cited_by": 107038,
+   "works": 1326,
    "expertise": [
     "Air Quality and Health Impacts",
     "Urban Green Space and Health",
@@ -165,18 +165,18 @@
     "geoinformatics": 1
    },
    "recent": {
-    "geoinformatics": 578
+    "geoinformatics": 587
    },
    "collab": [
     {
      "id": "A5052350019",
      "name": "Marta Cirach",
-     "n": 155
+     "n": 156
     },
     {
      "id": "A5025394086",
      "name": "Xavier Basagaña",
-     "n": 124
+     "n": 123
     },
     {
      "id": "A5075679536",
@@ -191,12 +191,12 @@
     {
      "id": "A5002894473",
      "name": "Payam Dadvand",
-     "n": 91
+     "n": 92
     },
     {
      "id": "A5089795664",
      "name": "David Rojas‐Rueda",
-     "n": 91
+     "n": 92
     },
     {
      "id": "A5022922658",
@@ -221,7 +221,7 @@
     {
      "id": "A5006914725",
      "name": "Haneen Khreis",
-     "n": 71
+     "n": 72
     },
     {
      "id": "A5037338303",
@@ -249,14 +249,14 @@
    "institution": "Arizona State University",
    "country": "US",
    "h_index": 161,
-   "cited_by": 113367,
-   "works": 1150,
+   "cited_by": 114004,
+   "works": 1138,
    "expertise": [
     "Remote Sensing in Agriculture",
     "Remote Sensing and LiDAR Applications",
     "Remote-Sensing Image Classification",
-    "Ecology and Vegetation Dynamics Studies",
-    "Forest ecology and management"
+    "Forest ecology and management",
+    "Ecology and Vegetation Dynamics Studies"
    ],
    "fields": [
     "remote-sensing",
@@ -264,11 +264,11 @@
    ],
    "rank": {
     "remote-sensing": 8,
-    "lidar": 17
+    "lidar": 18
    },
    "recent": {
-    "remote-sensing": 346,
-    "lidar": 116
+    "remote-sensing": 336,
+    "lidar": 115
    },
    "collab": [
     {
@@ -357,9 +357,9 @@
    "orcid": "https://orcid.org/0000-0001-9863-2054",
    "institution": "University of Technology Sydney",
    "country": "AU",
-   "h_index": 153,
-   "cited_by": 85565,
-   "works": 1066,
+   "h_index": 154,
+   "cited_by": 86332,
+   "works": 1064,
    "expertise": [
     "Landslides and related hazards",
     "Soil erosion and sediment transport",
@@ -374,15 +374,15 @@
     "city-bim"
    ],
    "rank": {
-    "remote-sensing": 3,
-    "lidar": 11,
+    "remote-sensing": 4,
+    "lidar": 14,
     "geoai": 2,
-    "city-bim": 8
+    "city-bim": 11
    },
    "recent": {
-    "remote-sensing": 506,
-    "lidar": 144,
-    "geoai": 263,
+    "remote-sensing": 495,
+    "lidar": 140,
+    "geoai": 257,
     "city-bim": 54
    },
    "collab": [
@@ -419,7 +419,7 @@
     {
      "id": "A5033894707",
      "name": "Subrata Chakraborty",
-     "n": 27
+     "n": 28
     },
     {
      "id": "A5063208791",
@@ -466,9 +466,9 @@
    "orcid": "https://orcid.org/0000-0001-6890-3650",
    "institution": "Wuhan University",
    "country": "CN",
-   "h_index": 152,
-   "cited_by": 87524,
-   "works": 1095,
+   "h_index": 153,
+   "cited_by": 88719,
+   "works": 1098,
    "expertise": [
     "Remote-Sensing Image Classification",
     "Remote Sensing and Land Use",
@@ -485,8 +485,8 @@
     "geoai": 3
    },
    "recent": {
-    "remote-sensing": 584,
-    "geoai": 180
+    "remote-sensing": 591,
+    "geoai": 182
    },
    "collab": [
     {
@@ -497,7 +497,7 @@
     {
      "id": "A5060042752",
      "name": "Bo Du",
-     "n": 166
+     "n": 167
     },
     {
      "id": "A5047576305",
@@ -520,13 +520,13 @@
      "n": 60
     },
     {
-     "id": "A5024278302",
-     "name": "Lefei Zhang",
-     "n": 45
-    },
-    {
      "id": "A5073032922",
      "name": "Gui-Song Xia",
+     "n": 46
+    },
+    {
+     "id": "A5024278302",
+     "name": "Lefei Zhang",
      "n": 45
     },
     {
@@ -568,8 +568,8 @@
    "institution": "Max Planck Institute for Biogeochemistry",
    "country": "DE",
    "h_index": 148,
-   "cited_by": 116504,
-   "works": 930,
+   "cited_by": 117092,
+   "works": 925,
    "expertise": [
     "Plant Water Relations and Carbon Dynamics",
     "Soil Carbon and Nitrogen Dynamics",
@@ -584,7 +584,7 @@
     "remote-sensing": 10
    },
    "recent": {
-    "remote-sensing": 325
+    "remote-sensing": 324
    },
    "collab": [
     {
@@ -595,7 +595,7 @@
     {
      "id": "A5048012435",
      "name": "Nuno Carvalhais",
-     "n": 105
+     "n": 104
     },
     {
      "id": "A5035702282",
@@ -665,9 +665,9 @@
    "orcid": "https://orcid.org/0000-0002-6977-7104",
    "institution": "Vrije Universiteit Amsterdam",
    "country": "NL",
-   "h_index": 145,
-   "cited_by": 72266,
-   "works": 733,
+   "h_index": 146,
+   "cited_by": 72803,
+   "works": 734,
    "expertise": [
     "Land Use and Ecosystem Services",
     "Agriculture, Land Use, Rural Development",
@@ -682,7 +682,7 @@
     "geoinformatics": 2
    },
    "recent": {
-    "geoinformatics": 400
+    "geoinformatics": 402
    },
    "collab": [
     {
@@ -771,8 +771,8 @@
    "orcid": "https://orcid.org/0000-0003-1821-8561",
    "institution": "University of Exeter",
    "country": "GB",
-   "h_index": 136,
-   "cited_by": 116278,
+   "h_index": 137,
+   "cited_by": 117033,
    "works": 657,
    "expertise": [
     "Plant Water Relations and Carbon Dynamics",
@@ -788,7 +788,7 @@
     "remote-sensing": 9
    },
    "recent": {
-    "remote-sensing": 355
+    "remote-sensing": 356
    },
    "collab": [
     {
@@ -817,23 +817,23 @@
      "n": 89
     },
     {
+     "id": "A5056668241",
+     "name": "Michael O’Sullivan",
+     "n": 87
+    },
+    {
      "id": "A5037913161",
      "name": "Atul Kumar Jain",
      "n": 86
     },
     {
-     "id": "A5056668241",
-     "name": "Michael O’Sullivan",
-     "n": 85
+     "id": "A5052018420",
+     "name": "Ana Bastos",
+     "n": 81
     },
     {
      "id": "A5061518589",
      "name": "Almut Arneth",
-     "n": 82
-    },
-    {
-     "id": "A5052018420",
-     "name": "Ana Bastos",
      "n": 81
     },
     {
@@ -844,7 +844,7 @@
     {
      "id": "A5088787051",
      "name": "Etsushi Kato",
-     "n": 74
+     "n": 75
     },
     {
      "id": "A5052087758",
@@ -869,9 +869,9 @@
    "orcid": "https://orcid.org/0000-0003-4817-2875",
    "institution": "Institut polytechnique de Grenoble",
    "country": "FR",
-   "h_index": 127,
-   "cited_by": 73715,
-   "works": 1022,
+   "h_index": 125,
+   "cited_by": 71546,
+   "works": 1008,
    "expertise": [
     "Remote-Sensing Image Classification",
     "Advanced Image Fusion Techniques",
@@ -888,7 +888,7 @@
     "geoai": 5
    },
    "recent": {
-    "remote-sensing": 481,
+    "remote-sensing": 480,
     "geoai": 152
    },
    "collab": [
@@ -925,7 +925,7 @@
     {
      "id": "A5034435383",
      "name": "Naoto Yokoya",
-     "n": 31
+     "n": 32
     },
     {
      "id": "A5054292278",
@@ -987,8 +987,8 @@
    "institution": "Universidad de Extremadura",
    "country": "ES",
    "h_index": 116,
-   "cited_by": 68181,
-   "works": 919,
+   "cited_by": 68889,
+   "works": 920,
    "expertise": [
     "Remote-Sensing Image Classification",
     "Advanced Image Fusion Techniques",
@@ -1002,17 +1002,17 @@
    ],
    "rank": {
     "remote-sensing": 5,
-    "geoai": 11
+    "geoai": 9
    },
    "recent": {
-    "remote-sensing": 573,
-    "geoai": 132
+    "remote-sensing": 592,
+    "geoai": 141
    },
    "collab": [
     {
      "id": "A5100362041",
      "name": "Jun Li",
-     "n": 145
+     "n": 146
     },
     {
      "id": "A5010624980",
@@ -1089,9 +1089,9 @@
    "orcid": "https://orcid.org/0000-0003-2708-9183",
    "institution": "University of Hong Kong",
    "country": "HK",
-   "h_index": 113,
-   "cited_by": 50506,
-   "works": 915,
+   "h_index": 114,
+   "cited_by": 50646,
+   "works": 903,
    "expertise": [
     "Remote Sensing in Agriculture",
     "Atmospheric aerosols and clouds",
@@ -1103,10 +1103,10 @@
     "remote-sensing"
    ],
    "rank": {
-    "remote-sensing": 17
+    "remote-sensing": 16
    },
    "recent": {
-    "remote-sensing": 320
+    "remote-sensing": 322
    },
    "collab": [
     {
@@ -1167,7 +1167,7 @@
     {
      "id": "A5020032935",
      "name": "Xiang H. Zhao",
-     "n": 22
+     "n": 23
     },
     {
      "id": "A5063976189",
@@ -1184,14 +1184,118 @@
    "department": "Geographical Sciences"
   },
   {
+   "id": "A5006095323",
+   "name": "Lorenzo Bruzzone",
+   "orcid": "https://orcid.org/0000-0002-6036-459X",
+   "institution": "University of Trento",
+   "country": "IT",
+   "h_index": 112,
+   "cited_by": 58399,
+   "works": 985,
+   "expertise": [
+    "Remote-Sensing Image Classification",
+    "Remote Sensing and Land Use",
+    "Synthetic Aperture Radar (SAR) Applications and Techniques",
+    "Remote Sensing in Agriculture",
+    "Advanced Image Fusion Techniques"
+   ],
+   "fields": [
+    "remote-sensing",
+    "sar",
+    "geoai"
+   ],
+   "rank": {
+    "remote-sensing": 12,
+    "sar": 17,
+    "geoai": 12
+   },
+   "recent": {
+    "remote-sensing": 370,
+    "sar": 157,
+    "geoai": 135
+   },
+   "collab": [
+    {
+     "id": "A5087668203",
+     "name": "Francesca Bovolo",
+     "n": 132
+    },
+    {
+     "id": "A5008344573",
+     "name": "Claudia Paris",
+     "n": 41
+    },
+    {
+     "id": "A5044918784",
+     "name": "Leonardo Carrer",
+     "n": 36
+    },
+    {
+     "id": "A5007028167",
+     "name": "Sanchari Thakur",
+     "n": 31
+    },
+    {
+     "id": "A5087126293",
+     "name": "Begüm Demir",
+     "n": 25
+    },
+    {
+     "id": "A5100684827",
+     "name": "Sicong Liu",
+     "n": 23
+    },
+    {
+     "id": "A5018193287",
+     "name": "Daniele Marinelli",
+     "n": 22
+    },
+    {
+     "id": "A5024342243",
+     "name": "Yady Tatiana Solano‐Correa",
+     "n": 19
+    },
+    {
+     "id": "A5059205128",
+     "name": "Elena Donini",
+     "n": 18
+    },
+    {
+     "id": "A5083424027",
+     "name": "Sudipan Saha",
+     "n": 17
+    },
+    {
+     "id": "A5014002590",
+     "name": "Claudia Notarnicola",
+     "n": 16
+    },
+    {
+     "id": "A5037405899",
+     "name": "Massimo Santoni",
+     "n": 16
+    },
+    {
+     "id": "A5088242752",
+     "name": "Lei Ding",
+     "n": 16
+    },
+    {
+     "id": "A5028965348",
+     "name": "Christopher Gerekos",
+     "n": 15
+    }
+   ]
+  },
+  {
    "id": "A5073807486",
    "name": "Andrew K. Skidmore",
    "orcid": "https://orcid.org/0000-0002-7446-8429",
    "institution": "International Institute for Geo-Information Science and Earth Observation",
    "country": "NL",
    "h_index": 111,
-   "cited_by": 55851,
-   "works": 813,
+   "cited_by": 56192,
+   "works": 811,
    "expertise": [
     "Remote Sensing in Agriculture",
     "Remote-Sensing Image Classification",
@@ -1203,10 +1307,10 @@
     "remote-sensing"
    ],
    "rank": {
-    "remote-sensing": 16
+    "remote-sensing": 17
    },
    "recent": {
-    "remote-sensing": 329
+    "remote-sensing": 320
    },
    "collab": [
     {
@@ -1290,7 +1394,7 @@
    "institution": "TU Wien",
    "country": "AT",
    "h_index": 111,
-   "cited_by": 55370,
+   "cited_by": 55638,
    "works": 828,
    "expertise": [
     "Soil Moisture and Remote Sensing",
@@ -1303,10 +1407,10 @@
     "sar"
    ],
    "rank": {
-    "sar": 15
+    "sar": 14
    },
    "recent": {
-    "sar": 165
+    "sar": 164
    },
    "collab": [
     {
@@ -1400,7 +1504,7 @@
    "institution": "Canadian Forest Service",
    "country": "CA",
    "h_index": 111,
-   "cited_by": 57845,
+   "cited_by": 58280,
    "works": 610,
    "expertise": [
     "Remote Sensing in Agriculture",
@@ -1413,10 +1517,10 @@
     "lidar"
    ],
    "rank": {
-    "lidar": 14
+    "lidar": 10
    },
    "recent": {
-    "lidar": 174
+    "lidar": 184
    },
    "collab": [
     {
@@ -1500,216 +1604,14 @@
    ]
   },
   {
-   "id": "A5006095323",
-   "name": "Lorenzo Bruzzone",
-   "orcid": "https://orcid.org/0000-0002-6036-459X",
-   "institution": "University of Trento",
-   "country": "IT",
-   "h_index": 110,
-   "cited_by": 57459,
-   "works": 981,
-   "expertise": [
-    "Remote-Sensing Image Classification",
-    "Remote Sensing and Land Use",
-    "Synthetic Aperture Radar (SAR) Applications and Techniques",
-    "Remote Sensing in Agriculture",
-    "Advanced Image Fusion Techniques"
-   ],
-   "fields": [
-    "remote-sensing",
-    "geoai"
-   ],
-   "rank": {
-    "remote-sensing": 12,
-    "geoai": 13
-   },
-   "recent": {
-    "remote-sensing": 364,
-    "geoai": 132
-   },
-   "collab": [
-    {
-     "id": "A5087668203",
-     "name": "Francesca Bovolo",
-     "n": 129
-    },
-    {
-     "id": "A5008344573",
-     "name": "Claudia Paris",
-     "n": 41
-    },
-    {
-     "id": "A5044918784",
-     "name": "Leonardo Carrer",
-     "n": 36
-    },
-    {
-     "id": "A5007028167",
-     "name": "Sanchari Thakur",
-     "n": 31
-    },
-    {
-     "id": "A5087126293",
-     "name": "Begüm Demir",
-     "n": 25
-    },
-    {
-     "id": "A5100684827",
-     "name": "Sicong Liu",
-     "n": 22
-    },
-    {
-     "id": "A5018193287",
-     "name": "Daniele Marinelli",
-     "n": 20
-    },
-    {
-     "id": "A5024342243",
-     "name": "Yady Tatiana Solano‐Correa",
-     "n": 19
-    },
-    {
-     "id": "A5059205128",
-     "name": "Elena Donini",
-     "n": 18
-    },
-    {
-     "id": "A5083424027",
-     "name": "Sudipan Saha",
-     "n": 17
-    },
-    {
-     "id": "A5014002590",
-     "name": "Claudia Notarnicola",
-     "n": 16
-    },
-    {
-     "id": "A5037405899",
-     "name": "Massimo Santoni",
-     "n": 16
-    },
-    {
-     "id": "A5088242752",
-     "name": "Lei Ding",
-     "n": 16
-    },
-    {
-     "id": "A5028965348",
-     "name": "Christopher Gerekos",
-     "n": 15
-    }
-   ]
-  },
-  {
-   "id": "A5060042752",
-   "name": "Bo Du",
-   "orcid": "https://orcid.org/0000-0002-0059-8458",
-   "institution": "Wuhan University",
-   "country": "CN",
-   "h_index": 110,
-   "cited_by": 48574,
-   "works": 1070,
-   "expertise": [
-    "Advanced Neural Network Applications",
-    "Remote-Sensing Image Classification",
-    "Domain Adaptation and Few-Shot Learning",
-    "Multimodal Machine Learning Applications",
-    "Advanced Image Fusion Techniques"
-   ],
-   "fields": [
-    "remote-sensing",
-    "geoai"
-   ],
-   "rank": {
-    "remote-sensing": 18,
-    "geoai": 10
-   },
-   "recent": {
-    "remote-sensing": 320,
-    "geoai": 139
-   },
-   "collab": [
-    {
-     "id": "A5100673818",
-     "name": "Liangpei Zhang",
-     "n": 166
-    },
-    {
-     "id": "A5074103823",
-     "name": "Dacheng Tao",
-     "n": 129
-    },
-    {
-     "id": "A5024278302",
-     "name": "Lefei Zhang",
-     "n": 103
-    },
-    {
-     "id": "A5008999954",
-     "name": "Mang Ye",
-     "n": 62
-    },
-    {
-     "id": "A5100705638",
-     "name": "Chen Wu",
-     "n": 58
-    },
-    {
-     "id": "A5026501335",
-     "name": "Juhua Liu",
-     "n": 53
-    },
-    {
-     "id": "A5086625735",
-     "name": "Zengmao Wang",
-     "n": 46
-    },
-    {
-     "id": "A5082564408",
-     "name": "Yongchao Xu",
-     "n": 40
-    },
-    {
-     "id": "A5039158745",
-     "name": "Yong Luo",
-     "n": 37
-    },
-    {
-     "id": "A5084097095",
-     "name": "Yanni Dong",
-     "n": 37
-    },
-    {
-     "id": "A5007475662",
-     "name": "Jia Xin Wu",
-     "n": 35
-    },
-    {
-     "id": "A5054256790",
-     "name": "Yuxiang Zhang",
-     "n": 30
-    },
-    {
-     "id": "A5074672983",
-     "name": "Yibing Zhan",
-     "n": 30
-    },
-    {
-     "id": "A5018298375",
-     "name": "Wenke Huang",
-     "n": 29
-    }
-   ]
-  },
-  {
    "id": "A5033017179",
    "name": "Qian Du",
    "orcid": "https://orcid.org/0000-0001-8354-7500",
    "institution": "Mississippi State University",
    "country": "US",
-   "h_index": 109,
-   "cited_by": 49356,
-   "works": 885,
+   "h_index": 110,
+   "cited_by": 50059,
+   "works": 884,
    "expertise": [
     "Remote-Sensing Image Classification",
     "Spectroscopy and Chemometric Analyses",
@@ -1722,12 +1624,12 @@
     "geoai"
    ],
    "rank": {
-    "remote-sensing": 4,
-    "geoai": 8
+    "remote-sensing": 3,
+    "geoai": 6
    },
    "recent": {
-    "remote-sensing": 647,
-    "geoai": 145
+    "remote-sensing": 661,
+    "geoai": 152
    },
    "collab": [
     {
@@ -1768,7 +1670,7 @@
     {
      "id": "A5057594828",
      "name": "Rui Song",
-     "n": 40
+     "n": 41
     },
     {
      "id": "A5029633264",
@@ -1805,14 +1707,115 @@
    "department": "Electrical and Computer Engineering"
   },
   {
+   "id": "A5060042752",
+   "name": "Bo Du",
+   "orcid": "https://orcid.org/0000-0002-0059-8458",
+   "institution": "Wuhan University",
+   "country": "CN",
+   "h_index": 110,
+   "cited_by": 49422,
+   "works": 1069,
+   "expertise": [
+    "Advanced Neural Network Applications",
+    "Remote-Sensing Image Classification",
+    "Domain Adaptation and Few-Shot Learning",
+    "Multimodal Machine Learning Applications",
+    "Advanced Image Fusion Techniques"
+   ],
+   "fields": [
+    "remote-sensing",
+    "geoai"
+   ],
+   "rank": {
+    "remote-sensing": 18,
+    "geoai": 11
+   },
+   "recent": {
+    "remote-sensing": 321,
+    "geoai": 140
+   },
+   "collab": [
+    {
+     "id": "A5100673818",
+     "name": "Liangpei Zhang",
+     "n": 167
+    },
+    {
+     "id": "A5074103823",
+     "name": "Dacheng Tao",
+     "n": 129
+    },
+    {
+     "id": "A5024278302",
+     "name": "Lefei Zhang",
+     "n": 103
+    },
+    {
+     "id": "A5008999954",
+     "name": "Mang Ye",
+     "n": 62
+    },
+    {
+     "id": "A5100705638",
+     "name": "Chen Wu",
+     "n": 58
+    },
+    {
+     "id": "A5026501335",
+     "name": "Juhua Liu",
+     "n": 53
+    },
+    {
+     "id": "A5086625735",
+     "name": "Zengmao Wang",
+     "n": 46
+    },
+    {
+     "id": "A5082564408",
+     "name": "Yongchao Xu",
+     "n": 40
+    },
+    {
+     "id": "A5039158745",
+     "name": "Yong Luo",
+     "n": 38
+    },
+    {
+     "id": "A5084097095",
+     "name": "Yanni Dong",
+     "n": 38
+    },
+    {
+     "id": "A5007475662",
+     "name": "Jia Xin Wu",
+     "n": 35
+    },
+    {
+     "id": "A5054256790",
+     "name": "Yuxiang Zhang",
+     "n": 30
+    },
+    {
+     "id": "A5074672983",
+     "name": "Yibing Zhan",
+     "n": 30
+    },
+    {
+     "id": "A5018298375",
+     "name": "Wenke Huang",
+     "n": 29
+    }
+   ]
+  },
+  {
    "id": "A5051124265",
    "name": "Martin G. Herold",
    "orcid": "https://orcid.org/0000-0003-0246-6886",
    "institution": "Wageningen University & Research",
    "country": "NL",
-   "h_index": 108,
-   "cited_by": 53331,
-   "works": 688,
+   "h_index": 109,
+   "cited_by": 53897,
+   "works": 687,
    "expertise": [
     "Remote Sensing in Agriculture",
     "Remote Sensing and LiDAR Applications",
@@ -1827,7 +1830,7 @@
     "remote-sensing": 14
    },
    "recent": {
-    "remote-sensing": 345
+    "remote-sensing": 349
    },
    "collab": [
     {
@@ -1925,8 +1928,8 @@
    "institution": "University of British Columbia",
    "country": "CA",
    "h_index": 107,
-   "cited_by": 48980,
-   "works": 813,
+   "cited_by": 49246,
+   "works": 812,
    "expertise": [
     "Remote Sensing and LiDAR Applications",
     "Remote Sensing in Agriculture",
@@ -1943,8 +1946,8 @@
     "lidar": 2
    },
    "recent": {
-    "photogrammetry": 159,
-    "lidar": 373
+    "photogrammetry": 166,
+    "lidar": 386
    },
    "collab": [
     {
@@ -2028,8 +2031,8 @@
    "institution": "Universitat de València",
    "country": "ES",
    "h_index": 104,
-   "cited_by": 53235,
-   "works": 739,
+   "cited_by": 53690,
+   "works": 733,
    "expertise": [
     "Remote-Sensing Image Classification",
     "Remote Sensing in Agriculture",
@@ -2044,7 +2047,7 @@
     "remote-sensing": 13
    },
    "recent": {
-    "remote-sensing": 364
+    "remote-sensing": 363
    },
    "collab": [
     {
@@ -2055,7 +2058,7 @@
     {
      "id": "A5032528806",
      "name": "María Piles",
-     "n": 54
+     "n": 56
     },
     {
      "id": "A5071721504",
@@ -2075,12 +2078,12 @@
     {
      "id": "A5065281659",
      "name": "Valero Laparra",
-     "n": 38
+     "n": 39
     },
     {
      "id": "A5016290792",
      "name": "Luca Martino",
-     "n": 35
+     "n": 36
     },
     {
      "id": "A5035702282",
@@ -2126,8 +2129,8 @@
    "institution": "University of Cambridge",
    "country": "GB",
    "h_index": 104,
-   "cited_by": 53763,
-   "works": 579,
+   "cited_by": 53259,
+   "works": 565,
    "expertise": [
     "Ecology and Vegetation Dynamics Studies",
     "Forest ecology and management",
@@ -2142,27 +2145,27 @@
     "lidar": 13
    },
    "recent": {
-    "lidar": 188
+    "lidar": 191
    },
    "collab": [
     {
      "id": "A5031032521",
      "name": "Tommaso Jucker",
-     "n": 76
+     "n": 77
     },
     {
      "id": "A5018160834",
      "name": "Yadvinder Singh Malhi",
-     "n": 44
+     "n": 45
     },
     {
      "id": "A5081692824",
      "name": "Toby Jackson",
-     "n": 42
+     "n": 43
     },
     {
      "id": "A5032473063",
-     "name": "Oliver L. Phillips",
+     "name": "Oliver Lawrence Phillips",
      "n": 38
     },
     {
@@ -2181,6 +2184,16 @@
      "n": 36
     },
     {
+     "id": "A5055675691",
+     "name": "Michele Dalponte",
+     "n": 26
+    },
+    {
+     "id": "A5059282890",
+     "name": "Frans Bongers",
+     "n": 26
+    },
+    {
      "id": "A5004447568",
      "name": "Anil Madhavapeddy",
      "n": 25
@@ -2196,23 +2209,13 @@
      "n": 25
     },
     {
-     "id": "A5055675691",
-     "name": "Michele Dalponte",
-     "n": 25
-    },
-    {
-     "id": "A5059282890",
-     "name": "Frans Bongers",
-     "n": 25
-    },
-    {
      "id": "A5076767121",
      "name": "James Ball",
      "n": 25
     },
     {
-     "id": "A5054611811",
-     "name": "Fernando Valladares",
+     "id": "A5009824835",
+     "name": "Ted R. Feldpausch",
      "n": 24
     }
    ],
@@ -2226,8 +2229,8 @@
    "institution": "Technical University of Munich",
    "country": "DE",
    "h_index": 101,
-   "cited_by": 48395,
-   "works": 1059,
+   "cited_by": 49094,
+   "works": 1054,
    "expertise": [
     "Remote-Sensing Image Classification",
     "Advanced Neural Network Applications",
@@ -2247,20 +2250,20 @@
     "remote-sensing": 2,
     "sar": 1,
     "geoai": 1,
-    "city-bim": 6
+    "city-bim": 7
    },
    "recent": {
-    "photogrammetry": 244,
-    "remote-sensing": 790,
-    "sar": 397,
-    "geoai": 399,
+    "photogrammetry": 248,
+    "remote-sensing": 798,
+    "sar": 404,
+    "geoai": 403,
     "city-bim": 102
    },
    "collab": [
     {
      "id": "A5024379450",
      "name": "Lichao Mou",
-     "n": 158
+     "n": 165
     },
     {
      "id": "A5061007704",
@@ -2283,13 +2286,13 @@
      "n": 56
     },
     {
-     "id": "A5083424027",
-     "name": "Sudipan Saha",
-     "n": 43
-    },
-    {
      "id": "A5090543058",
      "name": "Yuansheng Hua",
+     "n": 44
+    },
+    {
+     "id": "A5083424027",
+     "name": "Sudipan Saha",
      "n": 43
     },
     {
@@ -2344,8 +2347,8 @@
    "institution": "Chinese University of Hong Kong",
    "country": "HK",
    "h_index": 99,
-   "cited_by": 37924,
-   "works": 697,
+   "cited_by": 38114,
+   "works": 693,
    "expertise": [
     "Urban Transport and Accessibility",
     "Human Mobility and Location-Based Analysis",
@@ -2360,7 +2363,7 @@
     "geoinformatics": 3
    },
    "recent": {
-    "geoinformatics": 498
+    "geoinformatics": 525
    },
    "collab": [
     {
@@ -2376,7 +2379,7 @@
     {
      "id": "A5082751210",
      "name": "Yang Liu",
-     "n": 32
+     "n": 34
     },
     {
      "id": "A5018658406",
@@ -2438,14 +2441,112 @@
    "department": "Department of Geography and Resource Management"
   },
   {
+   "id": "A5102847857",
+   "name": "Luca Salvati",
+   "orcid": "https://orcid.org/0000-0001-9322-9987",
+   "institution": "Sapienza University of Rome",
+   "country": "IT",
+   "h_index": 97,
+   "cited_by": 26279,
+   "works": 814,
+   "expertise": [
+    "Land Use and Ecosystem Services",
+    "Agglomeration and Urban Systems",
+    "Soil erosion and sediment transport",
+    "Urban Development and Societal Issues",
+    "Soil Science and Environmental Management"
+   ],
+   "fields": [
+    "geoinformatics"
+   ],
+   "rank": {
+    "geoinformatics": 5
+   },
+   "recent": {
+    "geoinformatics": 386
+   },
+   "collab": [
+    {
+     "id": "A5012654911",
+     "name": "Giovanni Quaranta",
+     "n": 57
+    },
+    {
+     "id": "A5035251152",
+     "name": "Ilaria Zambon",
+     "n": 55
+    },
+    {
+     "id": "A5045684684",
+     "name": "Gianluca Egidi",
+     "n": 46
+    },
+    {
+     "id": "A5075607757",
+     "name": "Rosanna Salvia",
+     "n": 45
+    },
+    {
+     "id": "A5060111652",
+     "name": "Margherita Carlucci",
+     "n": 41
+    },
+    {
+     "id": "A5072379277",
+     "name": "Adele Sateriano",
+     "n": 41
+    },
+    {
+     "id": "A5019277818",
+     "name": "Κώστας Ρόντος",
+     "n": 38
+    },
+    {
+     "id": "A5106346082",
+     "name": "Marco Maialetti",
+     "n": 36
+    },
+    {
+     "id": "A5071504777",
+     "name": "Pavel Cudlín",
+     "n": 33
+    },
+    {
+     "id": "A5076150601",
+     "name": "Ioannis Konaxis",
+     "n": 33
+    },
+    {
+     "id": "A5085621997",
+     "name": "Andrea Colantoni",
+     "n": 32
+    },
+    {
+     "id": "A5006016107",
+     "name": "Pere Serra",
+     "n": 28
+    },
+    {
+     "id": "A5018838185",
+     "name": "Clio Ciaschini",
+     "n": 28
+    },
+    {
+     "id": "A5013840736",
+     "name": "Rosanna Salvia",
+     "n": 26
+    }
+   ]
+  },
+  {
    "id": "A5051538825",
    "name": "Roland Bürgmann",
    "orcid": "https://orcid.org/0000-0002-3560-044X",
    "institution": "University of California, Berkeley",
    "country": "US",
    "h_index": 96,
-   "cited_by": 30842,
-   "works": 802,
+   "cited_by": 31056,
+   "works": 801,
    "expertise": [
     "earthquake and tectonic studies",
     "Earthquake and Disaster Impact Studies",
@@ -2462,8 +2563,8 @@
     "geodesy": 14
    },
    "recent": {
-    "sar": 214,
-    "geodesy": 116
+    "sar": 215,
+    "geodesy": 119
    },
    "collab": [
     {
@@ -2541,112 +2642,14 @@
    "department": "Earth and Planetary Science"
   },
   {
-   "id": "A5102847857",
-   "name": "Luca Salvati",
-   "orcid": "https://orcid.org/0000-0001-9322-9987",
-   "institution": "Sapienza University of Rome",
-   "country": "IT",
-   "h_index": 96,
-   "cited_by": 26224,
-   "works": 818,
-   "expertise": [
-    "Land Use and Ecosystem Services",
-    "Agglomeration and Urban Systems",
-    "Soil erosion and sediment transport",
-    "Urban Development and Societal Issues",
-    "Soil Science and Environmental Management"
-   ],
-   "fields": [
-    "geoinformatics"
-   ],
-   "rank": {
-    "geoinformatics": 5
-   },
-   "recent": {
-    "geoinformatics": 388
-   },
-   "collab": [
-    {
-     "id": "A5012654911",
-     "name": "Giovanni Quaranta",
-     "n": 57
-    },
-    {
-     "id": "A5035251152",
-     "name": "Ilaria Zambon",
-     "n": 55
-    },
-    {
-     "id": "A5045684684",
-     "name": "Gianluca Egidi",
-     "n": 46
-    },
-    {
-     "id": "A5075607757",
-     "name": "Rosanna Salvia",
-     "n": 45
-    },
-    {
-     "id": "A5060111652",
-     "name": "Margherita Carlucci",
-     "n": 41
-    },
-    {
-     "id": "A5072379277",
-     "name": "Adele Sateriano",
-     "n": 41
-    },
-    {
-     "id": "A5019277818",
-     "name": "Κώστας Ρόντος",
-     "n": 38
-    },
-    {
-     "id": "A5106346082",
-     "name": "Marco Maialetti",
-     "n": 36
-    },
-    {
-     "id": "A5071504777",
-     "name": "Pavel Cudlín",
-     "n": 33
-    },
-    {
-     "id": "A5076150601",
-     "name": "Ioannis Konaxis",
-     "n": 33
-    },
-    {
-     "id": "A5085621997",
-     "name": "Andrea Colantoni",
-     "n": 32
-    },
-    {
-     "id": "A5006016107",
-     "name": "Pere Serra",
-     "n": 28
-    },
-    {
-     "id": "A5018838185",
-     "name": "Clio Ciaschini",
-     "n": 28
-    },
-    {
-     "id": "A5013840736",
-     "name": "Rosanna Salvia",
-     "n": 26
-    }
-   ]
-  },
-  {
    "id": "A5000622487",
    "name": "Peter M. Atkinson",
    "orcid": "https://orcid.org/0000-0002-5489-6880",
    "institution": "University of Southampton",
    "country": "GB",
    "h_index": 95,
-   "cited_by": 37518,
-   "works": 854,
+   "cited_by": 37821,
+   "works": 802,
    "expertise": [
     "Remote-Sensing Image Classification",
     "Remote Sensing in Agriculture",
@@ -2661,19 +2664,24 @@
    ],
    "rank": {
     "remote-sensing": 11,
-    "geoai": 7,
+    "geoai": 8,
     "geoinformatics": 4
    },
    "recent": {
-    "remote-sensing": 413,
-    "geoai": 165,
-    "geoinformatics": 404
+    "remote-sensing": 420,
+    "geoai": 167,
+    "geoinformatics": 409
    },
    "collab": [
     {
      "id": "A5005729523",
      "name": "Qunming Wang",
      "n": 73
+    },
+    {
+     "id": "A5137557598",
+     "name": "Ce Zhang",
+     "n": 55
     },
     {
      "id": "A5039348214",
@@ -2734,11 +2742,6 @@
      "id": "A5101517889",
      "name": "Huapeng Li",
      "n": 12
-    },
-    {
-     "id": "A5026395399",
-     "name": "Andrew J. Tatem",
-     "n": 11
     }
    ],
    "links": [
@@ -2755,8 +2758,8 @@
    "institution": "Lawrence Berkeley National Laboratory",
    "country": "US",
    "h_index": 95,
-   "cited_by": 29433,
-   "works": 377,
+   "cited_by": 29825,
+   "works": 378,
    "expertise": [
     "Building Energy and Comfort Optimization",
     "Building energy efficiency and sustainability",
@@ -2768,10 +2771,10 @@
     "city-bim"
    ],
    "rank": {
-    "city-bim": 10
+    "city-bim": 13
    },
    "recent": {
-    "city-bim": 75
+    "city-bim": 73
    },
    "collab": [
     {
@@ -2861,8 +2864,8 @@
    "institution": "Beijing Institute of Technology",
    "country": "CN",
    "h_index": 94,
-   "cited_by": 35676,
-   "works": 950,
+   "cited_by": 36038,
+   "works": 952,
    "expertise": [
     "Remote-Sensing Image Classification",
     "Advanced Neural Network Applications",
@@ -2883,7 +2886,7 @@
     {
      "id": "A5067803447",
      "name": "Ran Tao",
-     "n": 151
+     "n": 152
     },
     {
      "id": "A5033017179",
@@ -2893,12 +2896,12 @@
     {
      "id": "A5100442192",
      "name": "Mengmeng Zhang",
-     "n": 89
+     "n": 90
     },
     {
      "id": "A5033234889",
      "name": "Yunhao Gao",
-     "n": 28
+     "n": 29
     },
     {
      "id": "A5072245508",
@@ -2961,8 +2964,8 @@
    "institution": "Finnish Geospatial Research Institute",
    "country": "FI",
    "h_index": 91,
-   "cited_by": 33138,
-   "works": 800,
+   "cited_by": 33345,
+   "works": 802,
    "expertise": [
     "Remote Sensing and LiDAR Applications",
     "3D Surveying and Cultural Heritage",
@@ -2972,18 +2975,15 @@
    ],
    "fields": [
     "photogrammetry",
-    "lidar",
-    "geodesy"
+    "lidar"
    ],
    "rank": {
     "photogrammetry": 2,
-    "lidar": 1,
-    "geodesy": 18
+    "lidar": 1
    },
    "recent": {
-    "photogrammetry": 295,
-    "lidar": 620,
-    "geodesy": 108
+    "photogrammetry": 304,
+    "lidar": 628
    },
    "collab": [
     {
@@ -3067,8 +3067,8 @@
    "institution": "University of Iceland",
    "country": "IS",
    "h_index": 90,
-   "cited_by": 34754,
-   "works": 413,
+   "cited_by": 35222,
+   "works": 412,
    "expertise": [
     "Remote-Sensing Image Classification",
     "Advanced Neural Network Applications",
@@ -3082,17 +3082,17 @@
    ],
    "rank": {
     "remote-sensing": 15,
-    "geoai": 6
+    "geoai": 7
    },
    "recent": {
     "remote-sensing": 384,
-    "geoai": 174
+    "geoai": 175
    },
    "collab": [
     {
      "id": "A5067490750",
      "name": "Richard Gloaguen",
-     "n": 68
+     "n": 70
     },
     {
      "id": "A5042657950",
@@ -3168,8 +3168,8 @@
    "institution": "University of Waterloo",
    "country": "CA",
    "h_index": 90,
-   "cited_by": 31573,
-   "works": 738,
+   "cited_by": 31800,
+   "works": 739,
    "expertise": [
     "3D Surveying and Cultural Heritage",
     "Advanced Neural Network Applications",
@@ -3182,12 +3182,12 @@
     "geoai"
    ],
    "rank": {
-    "lidar": 4,
+    "lidar": 5,
     "geoai": 15
    },
    "recent": {
-    "lidar": 279,
-    "geoai": 142
+    "lidar": 270,
+    "geoai": 140
    },
    "collab": [
     {
@@ -3198,7 +3198,7 @@
     {
      "id": "A5071340024",
      "name": "José Marcato",
-     "n": 61
+     "n": 62
     },
     {
      "id": "A5100374691",
@@ -3277,7 +3277,7 @@
    "institution": "Norwegian University of Life Sciences",
    "country": "NO",
    "h_index": 88,
-   "cited_by": 28708,
+   "cited_by": 28848,
    "works": 425,
    "expertise": [
     "Remote Sensing and LiDAR Applications",
@@ -3290,10 +3290,10 @@
     "lidar"
    ],
    "rank": {
-    "lidar": 12
+    "lidar": 11
    },
    "recent": {
-    "lidar": 213
+    "lidar": 217
    },
    "collab": [
     {
@@ -3371,114 +3371,14 @@
    "department": "Faculty of Environmental Sciences and Natural Resource Management"
   },
   {
-   "id": "A5012274844",
-   "name": "Nicola Casagli",
-   "orcid": "https://orcid.org/0000-0002-8684-7848",
-   "institution": "University of Florence",
-   "country": "IT",
-   "h_index": 87,
-   "cited_by": 26023,
-   "works": 806,
-   "expertise": [
-    "Landslides and related hazards",
-    "Synthetic Aperture Radar (SAR) Applications and Techniques",
-    "Flood Risk Assessment and Management",
-    "Tree Root and Stability Studies",
-    "Geotechnical Engineering and Analysis"
-   ],
-   "fields": [
-    "sar"
-   ],
-   "rank": {
-    "sar": 2
-   },
-   "recent": {
-    "sar": 400
-   },
-   "collab": [
-    {
-     "id": "A5034046477",
-     "name": "Federico Raspini",
-     "n": 69
-    },
-    {
-     "id": "A5051939305",
-     "name": "Giovanni Gigli",
-     "n": 66
-    },
-    {
-     "id": "A5006599950",
-     "name": "Veronica Tofani",
-     "n": 65
-    },
-    {
-     "id": "A5033431329",
-     "name": "Matteo Del Soldato",
-     "n": 51
-    },
-    {
-     "id": "A5048233148",
-     "name": "Silvia Bianchini",
-     "n": 51
-    },
-    {
-     "id": "A5009471635",
-     "name": "Samuele Segoni",
-     "n": 47
-    },
-    {
-     "id": "A5071000390",
-     "name": "Ascanio Rosi",
-     "n": 47
-    },
-    {
-     "id": "A5009145626",
-     "name": "Luca Lombardi",
-     "n": 45
-    },
-    {
-     "id": "A5026730159",
-     "name": "Filippo Catani",
-     "n": 43
-    },
-    {
-     "id": "A5032252268",
-     "name": "Emanuele Intrieri",
-     "n": 43
-    },
-    {
-     "id": "A5046156580",
-     "name": "Federico Di Traglia",
-     "n": 41
-    },
-    {
-     "id": "A5046647871",
-     "name": "Teresa Nolesini",
-     "n": 41
-    },
-    {
-     "id": "A5012599592",
-     "name": "Massimiliano Nocentini",
-     "n": 39
-    },
-    {
-     "id": "A5022483035",
-     "name": "William Frodella",
-     "n": 38
-    }
-   ],
-   "position": "Professor",
-   "department": "Earth Sciences"
-  },
-  {
    "id": "A5075013625",
    "name": "Danfeng Hong",
    "orcid": "https://orcid.org/0000-0002-3212-9584",
    "institution": "Chinese Academy of Sciences",
    "country": "CN",
-   "h_index": 87,
-   "cited_by": 33302,
-   "works": 332,
+   "h_index": 88,
+   "cited_by": 33747,
+   "works": 331,
    "expertise": [
     "Remote-Sensing Image Classification",
     "Advanced Image Fusion Techniques",
@@ -3490,10 +3390,10 @@
     "geoai"
    ],
    "rank": {
-    "geoai": 9
+    "geoai": 10
    },
    "recent": {
-    "geoai": 166
+    "geoai": 170
    },
    "collab": [
     {
@@ -3577,14 +3477,114 @@
    ]
   },
   {
+   "id": "A5012274844",
+   "name": "Nicola Casagli",
+   "orcid": "https://orcid.org/0000-0002-8684-7848",
+   "institution": "University of Florence",
+   "country": "IT",
+   "h_index": 87,
+   "cited_by": 26185,
+   "works": 804,
+   "expertise": [
+    "Landslides and related hazards",
+    "Synthetic Aperture Radar (SAR) Applications and Techniques",
+    "Flood Risk Assessment and Management",
+    "Tree Root and Stability Studies",
+    "Geotechnical Engineering and Analysis"
+   ],
+   "fields": [
+    "sar"
+   ],
+   "rank": {
+    "sar": 3
+   },
+   "recent": {
+    "sar": 400
+   },
+   "collab": [
+    {
+     "id": "A5034046477",
+     "name": "Federico Raspini",
+     "n": 69
+    },
+    {
+     "id": "A5051939305",
+     "name": "Giovanni Gigli",
+     "n": 66
+    },
+    {
+     "id": "A5006599950",
+     "name": "Veronica Tofani",
+     "n": 65
+    },
+    {
+     "id": "A5033431329",
+     "name": "Matteo Del Soldato",
+     "n": 51
+    },
+    {
+     "id": "A5048233148",
+     "name": "Silvia Bianchini",
+     "n": 51
+    },
+    {
+     "id": "A5009471635",
+     "name": "Samuele Segoni",
+     "n": 47
+    },
+    {
+     "id": "A5071000390",
+     "name": "Ascanio Rosi",
+     "n": 47
+    },
+    {
+     "id": "A5009145626",
+     "name": "Luca Lombardi",
+     "n": 45
+    },
+    {
+     "id": "A5026730159",
+     "name": "Filippo Catani",
+     "n": 43
+    },
+    {
+     "id": "A5032252268",
+     "name": "Emanuele Intrieri",
+     "n": 43
+    },
+    {
+     "id": "A5046156580",
+     "name": "Federico Di Traglia",
+     "n": 41
+    },
+    {
+     "id": "A5046647871",
+     "name": "Teresa Nolesini",
+     "n": 41
+    },
+    {
+     "id": "A5012599592",
+     "name": "Massimiliano Nocentini",
+     "n": 39
+    },
+    {
+     "id": "A5022483035",
+     "name": "William Frodella",
+     "n": 38
+    }
+   ],
+   "position": "Professor",
+   "department": "Earth Sciences"
+  },
+  {
    "id": "A5009116003",
    "name": "Lizhe Wang",
    "orcid": "https://orcid.org/0000-0003-2766-0845",
    "institution": "China University of Geosciences",
    "country": "CN",
    "h_index": 86,
-   "cited_by": 29142,
-   "works": 770,
+   "cited_by": 29377,
+   "works": 769,
    "expertise": [
     "Remote-Sensing Image Classification",
     "Cloud Computing and Resource Management",
@@ -3599,7 +3599,7 @@
     "geoai": 14
    },
    "recent": {
-    "geoai": 154
+    "geoai": 156
    },
    "collab": [
     {
@@ -3635,7 +3635,7 @@
     {
      "id": "A5100362041",
      "name": "Jun Li",
-     "n": 31
+     "n": 32
     },
     {
      "id": "A5072670483",
@@ -3653,6 +3653,11 @@
      "n": 23
     },
     {
+     "id": "A5083980544",
+     "name": "Lunche Wang",
+     "n": 23
+    },
+    {
      "id": "A5023118644",
      "name": "Xiaodao Chen",
      "n": 22
@@ -3666,15 +3671,206 @@
      "id": "A5024921706",
      "name": "Lin Mu",
      "n": 22
-    },
-    {
-     "id": "A5083980544",
-     "name": "Lunche Wang",
-     "n": 22
     }
    ],
    "position": "Professor, Tsinghua Shenzhen International Graduate School",
    "department": ""
+  },
+  {
+   "id": "A5005192117",
+   "name": "Devis Tuia",
+   "orcid": "https://orcid.org/0000-0003-0374-2459",
+   "institution": "École Polytechnique Fédérale de Lausanne",
+   "country": "CH",
+   "h_index": 80,
+   "cited_by": 29812,
+   "works": 537,
+   "expertise": [
+    "Remote-Sensing Image Classification",
+    "Remote Sensing and Land Use",
+    "Advanced Neural Network Applications",
+    "Satellite Image Processing and Photogrammetry",
+    "Domain Adaptation and Few-Shot Learning"
+   ],
+   "fields": [
+    "geoai"
+   ],
+   "rank": {
+    "geoai": 17
+   },
+   "recent": {
+    "geoai": 124
+   },
+   "collab": [
+    {
+     "id": "A5071561639",
+     "name": "Diego Marcos",
+     "n": 52
+    },
+    {
+     "id": "A5055174808",
+     "name": "Benjamin Kellenberger",
+     "n": 51
+    },
+    {
+     "id": "A5012237329",
+     "name": "Marc Rußwurm",
+     "n": 30
+    },
+    {
+     "id": "A5087677326",
+     "name": "Sylvain Lobry",
+     "n": 29
+    },
+    {
+     "id": "A5035995921",
+     "name": "Robin Zbinden",
+     "n": 23
+    },
+    {
+     "id": "A5093446591",
+     "name": "Nina van Tiel",
+     "n": 22
+    },
+    {
+     "id": "A5015927801",
+     "name": "Gencer Sümbül",
+     "n": 20
+    },
+    {
+     "id": "A5003998398",
+     "name": "Emanuele Dalsasso",
+     "n": 19
+    },
+    {
+     "id": "A5037775056",
+     "name": "Michele Volpi",
+     "n": 19
+    },
+    {
+     "id": "A5039052506",
+     "name": "Gustau Camps‐Valls",
+     "n": 18
+    },
+    {
+     "id": "A5071121905",
+     "name": "Jan Dirk Wegner",
+     "n": 17
+    },
+    {
+     "id": "A5068384981",
+     "name": "Xiao Xiang Zhu",
+     "n": 16
+    },
+    {
+     "id": "A5012936131",
+     "name": "Gabriele Moser",
+     "n": 14
+    },
+    {
+     "id": "A5059674545",
+     "name": "Javiera Castillo-Navarro",
+     "n": 14
+    }
+   ]
+  },
+  {
+   "id": "A5100754351",
+   "name": "Yanfei Zhong",
+   "orcid": "https://orcid.org/0000-0001-9446-5850",
+   "institution": "Wuhan University",
+   "country": "CN",
+   "h_index": 80,
+   "cited_by": 22841,
+   "works": 550,
+   "expertise": [
+    "Remote-Sensing Image Classification",
+    "Remote Sensing and Land Use",
+    "Advanced Neural Network Applications",
+    "Advanced Image Fusion Techniques",
+    "Automated Road and Building Extraction"
+   ],
+   "fields": [
+    "geoai"
+   ],
+   "rank": {
+    "geoai": 18
+   },
+   "recent": {
+    "geoai": 123
+   },
+   "collab": [
+    {
+     "id": "A5100673818",
+     "name": "Liangpei Zhang",
+     "n": 178
+    },
+    {
+     "id": "A5030713988",
+     "name": "Ailong Ma",
+     "n": 148
+    },
+    {
+     "id": "A5100352781",
+     "name": "Xinyu Wang",
+     "n": 75
+    },
+    {
+     "id": "A5000877601",
+     "name": "Zhuo Zheng",
+     "n": 55
+    },
+    {
+     "id": "A5101423693",
+     "name": "Yuting Wan",
+     "n": 51
+    },
+    {
+     "id": "A5025736828",
+     "name": "Yinhe Liu",
+     "n": 42
+    },
+    {
+     "id": "A5062779308",
+     "name": "Junjue Wang",
+     "n": 37
+    },
+    {
+     "id": "A5041081010",
+     "name": "Ji Jun Zhao",
+     "n": 32
+    },
+    {
+     "id": "A5005874022",
+     "name": "Liqin Cao",
+     "n": 29
+    },
+    {
+     "id": "A5101916473",
+     "name": "Xin Yu Hu",
+     "n": 29
+    },
+    {
+     "id": "A5053931437",
+     "name": "Ruyi Feng",
+     "n": 23
+    },
+    {
+     "id": "A5079862010",
+     "name": "Qiqi Zhu",
+     "n": 22
+    },
+    {
+     "id": "A5080236734",
+     "name": "Da He",
+     "n": 21
+    },
+    {
+     "id": "A5011042925",
+     "name": "Xiaoyan Lu",
+     "n": 20
+    }
+   ]
   },
   {
    "id": "A5073132582",
@@ -3683,7 +3879,7 @@
    "institution": "Ifremer",
    "country": "FR",
    "h_index": 79,
-   "cited_by": 23894,
+   "cited_by": 24012,
    "works": 953,
    "expertise": [
     "Ocean Waves and Remote Sensing",
@@ -3699,7 +3895,7 @@
     "sar": 13
    },
    "recent": {
-    "sar": 217
+    "sar": 214
    },
    "collab": [
     {
@@ -3753,11 +3949,6 @@
      "n": 25
     },
     {
-     "id": "A5056087611",
-     "name": "Justin Edward Stopa",
-     "n": 25
-    },
-    {
      "id": "A5060836056",
      "name": "Yves Quilfen",
      "n": 25
@@ -3770,6 +3961,11 @@
     {
      "id": "A5055769454",
      "name": "Craig James Donlon",
+     "n": 24
+    },
+    {
+     "id": "A5056087611",
+     "name": "Justin Edward Stopa",
      "n": 24
     }
    ],
@@ -3787,8 +3983,8 @@
    "institution": "Canadian Forest Service",
    "country": "CA",
    "h_index": 79,
-   "cited_by": 29479,
-   "works": 346,
+   "cited_by": 29672,
+   "works": 347,
    "expertise": [
     "Remote Sensing and LiDAR Applications",
     "Remote Sensing in Agriculture",
@@ -3803,7 +3999,7 @@
     "lidar": 7
    },
    "recent": {
-    "lidar": 246
+    "lidar": 251
    },
    "collab": [
     {
@@ -3887,314 +4083,20 @@
    ]
   },
   {
-   "id": "A5005192117",
-   "name": "Devis Tuia",
-   "orcid": "https://orcid.org/0000-0003-0374-2459",
-   "institution": "École Polytechnique Fédérale de Lausanne",
-   "country": "CH",
-   "h_index": 79,
-   "cited_by": 29493,
-   "works": 544,
-   "expertise": [
-    "Remote-Sensing Image Classification",
-    "Remote Sensing and Land Use",
-    "Advanced Neural Network Applications",
-    "Satellite Image Processing and Photogrammetry",
-    "Domain Adaptation and Few-Shot Learning"
-   ],
-   "fields": [
-    "geoai"
-   ],
-   "rank": {
-    "geoai": 17
-   },
-   "recent": {
-    "geoai": 126
-   },
-   "collab": [
-    {
-     "id": "A5071561639",
-     "name": "Diego Marcos",
-     "n": 52
-    },
-    {
-     "id": "A5055174808",
-     "name": "Benjamin Kellenberger",
-     "n": 51
-    },
-    {
-     "id": "A5012237329",
-     "name": "Marc Rußwurm",
-     "n": 30
-    },
-    {
-     "id": "A5087677326",
-     "name": "Sylvain Lobry",
-     "n": 29
-    },
-    {
-     "id": "A5035995921",
-     "name": "Robin Zbinden",
-     "n": 23
-    },
-    {
-     "id": "A5093446591",
-     "name": "Nina van Tiel",
-     "n": 22
-    },
-    {
-     "id": "A5015927801",
-     "name": "Gencer Sümbül",
-     "n": 20
-    },
-    {
-     "id": "A5003998398",
-     "name": "Emanuele Dalsasso",
-     "n": 19
-    },
-    {
-     "id": "A5037775056",
-     "name": "Michele Volpi",
-     "n": 19
-    },
-    {
-     "id": "A5039052506",
-     "name": "Gustau Camps‐Valls",
-     "n": 18
-    },
-    {
-     "id": "A5071121905",
-     "name": "Jan Dirk Wegner",
-     "n": 17
-    },
-    {
-     "id": "A5068384981",
-     "name": "Xiao Xiang Zhu",
-     "n": 16
-    },
-    {
-     "id": "A5012936131",
-     "name": "Gabriele Moser",
-     "n": 14
-    },
-    {
-     "id": "A5059674545",
-     "name": "Javiera Castillo-Navarro",
-     "n": 14
-    }
-   ]
-  },
-  {
-   "id": "A5100754351",
-   "name": "Yanfei Zhong",
-   "orcid": "https://orcid.org/0000-0001-9446-5850",
-   "institution": "Wuhan University",
-   "country": "CN",
-   "h_index": 78,
-   "cited_by": 22507,
-   "works": 549,
-   "expertise": [
-    "Remote-Sensing Image Classification",
-    "Remote Sensing and Land Use",
-    "Advanced Neural Network Applications",
-    "Advanced Image Fusion Techniques",
-    "Automated Road and Building Extraction"
-   ],
-   "fields": [
-    "geoai"
-   ],
-   "rank": {
-    "geoai": 18
-   },
-   "recent": {
-    "geoai": 123
-   },
-   "collab": [
-    {
-     "id": "A5100673818",
-     "name": "Liangpei Zhang",
-     "n": 178
-    },
-    {
-     "id": "A5030713988",
-     "name": "Ailong Ma",
-     "n": 146
-    },
-    {
-     "id": "A5100352781",
-     "name": "Xinyu Wang",
-     "n": 75
-    },
-    {
-     "id": "A5000877601",
-     "name": "Zhuo Zheng",
-     "n": 55
-    },
-    {
-     "id": "A5101423693",
-     "name": "Yuting Wan",
-     "n": 49
-    },
-    {
-     "id": "A5025736828",
-     "name": "Yinhe Liu",
-     "n": 42
-    },
-    {
-     "id": "A5062779308",
-     "name": "Junjue Wang",
-     "n": 37
-    },
-    {
-     "id": "A5041081010",
-     "name": "Ji Jun Zhao",
-     "n": 32
-    },
-    {
-     "id": "A5005874022",
-     "name": "Liqin Cao",
-     "n": 29
-    },
-    {
-     "id": "A5101916473",
-     "name": "Xin Yu Hu",
-     "n": 29
-    },
-    {
-     "id": "A5053931437",
-     "name": "Ruyi Feng",
-     "n": 23
-    },
-    {
-     "id": "A5079862010",
-     "name": "Qiqi Zhu",
-     "n": 22
-    },
-    {
-     "id": "A5080236734",
-     "name": "Da He",
-     "n": 21
-    },
-    {
-     "id": "A5011042925",
-     "name": "Xiaoyan Lu",
-     "n": 20
-    }
-   ]
-  },
-  {
-   "id": "A5059663096",
-   "name": "Peter J. G. Teunissen",
-   "orcid": "https://orcid.org/0000-0003-4143-6006",
-   "institution": "Delft University of Technology",
-   "country": "NL",
-   "h_index": 78,
-   "cited_by": 23696,
-   "works": 462,
-   "expertise": [
-    "Statistical and numerical algorithms",
-    "GNSS positioning and interference",
-    "Inertial Sensor and Navigation",
-    "Geodetic Measurements and Engineering Structures",
-    "Geophysics and Gravity Measurements"
-   ],
-   "fields": [
-    "geodesy"
-   ],
-   "rank": {
-    "geodesy": 4
-   },
-   "recent": {
-    "geodesy": 196
-   },
-   "collab": [
-    {
-     "id": "A5055754150",
-     "name": "Amir Khodabandeh",
-     "n": 35
-    },
-    {
-     "id": "A5036908411",
-     "name": "Safoora Zaminpardaz",
-     "n": 29
-    },
-    {
-     "id": "A5039086149",
-     "name": "Christian C. J. M. Tiberius",
-     "n": 21
-    },
-    {
-     "id": "A5004592099",
-     "name": "Nandakumaran Nadarajah",
-     "n": 11
-    },
-    {
-     "id": "A5100403704",
-     "name": "Kan Wang",
-     "n": 11
-    },
-    {
-     "id": "A5043632581",
-     "name": "Dimitrios Psychas",
-     "n": 9
-    },
-    {
-     "id": "A5048931735",
-     "name": "Robert Odolinski",
-     "n": 9
-    },
-    {
-     "id": "A5042373941",
-     "name": "Sandra Verhagen",
-     "n": 8
-    },
-    {
-     "id": "A5073411803",
-     "name": "Chengyu Yin",
-     "n": 8
-    },
-    {
-     "id": "A5056383666",
-     "name": "Lotfi Massarweh",
-     "n": 7
-    },
-    {
-     "id": "A5101653926",
-     "name": "Baocheng Zhang",
-     "n": 7
-    },
-    {
-     "id": "A5103320696",
-     "name": "Sebastian Ciuban",
-     "n": 7
-    },
-    {
-     "id": "A5021551478",
-     "name": "Pei Chen",
-     "n": 3
-    },
-    {
-     "id": "A5042179307",
-     "name": "Songfeng Yang",
-     "n": 3
-    }
-   ]
-  },
-  {
    "id": "A5006620203",
    "name": "Marco Heurich",
    "orcid": "https://orcid.org/0000-0003-0051-2930",
    "institution": "Bavarian Forest National Park",
    "country": "DE",
-   "h_index": 77,
-   "cited_by": 20781,
-   "works": 517,
+   "h_index": 78,
+   "cited_by": 20941,
+   "works": 510,
    "expertise": [
     "Wildlife Ecology and Conservation",
     "Animal Ecology and Behavior Studies",
     "Remote Sensing and LiDAR Applications",
     "Wildlife-Road Interactions and Conservation",
-    "Rangeland and Wildlife Management"
+    "Remote Sensing in Agriculture"
    ],
    "fields": [
     "lidar"
@@ -4203,7 +4105,7 @@
     "lidar": 16
    },
    "recent": {
-    "lidar": 206
+    "lidar": 210
    },
    "collab": [
     {
@@ -4287,13 +4189,111 @@
    ]
   },
   {
+   "id": "A5059663096",
+   "name": "Peter J. G. Teunissen",
+   "orcid": "https://orcid.org/0000-0003-4143-6006",
+   "institution": "Delft University of Technology",
+   "country": "NL",
+   "h_index": 78,
+   "cited_by": 23874,
+   "works": 462,
+   "expertise": [
+    "Statistical and numerical algorithms",
+    "GNSS positioning and interference",
+    "Inertial Sensor and Navigation",
+    "Geodetic Measurements and Engineering Structures",
+    "Geophysics and Gravity Measurements"
+   ],
+   "fields": [
+    "geodesy"
+   ],
+   "rank": {
+    "geodesy": 4
+   },
+   "recent": {
+    "geodesy": 199
+   },
+   "collab": [
+    {
+     "id": "A5055754150",
+     "name": "Amir Khodabandeh",
+     "n": 35
+    },
+    {
+     "id": "A5036908411",
+     "name": "Safoora Zaminpardaz",
+     "n": 30
+    },
+    {
+     "id": "A5039086149",
+     "name": "Christian C. J. M. Tiberius",
+     "n": 21
+    },
+    {
+     "id": "A5004592099",
+     "name": "Nandakumaran Nadarajah",
+     "n": 11
+    },
+    {
+     "id": "A5100403704",
+     "name": "Kan Wang",
+     "n": 11
+    },
+    {
+     "id": "A5043632581",
+     "name": "Dimitrios Psychas",
+     "n": 9
+    },
+    {
+     "id": "A5048931735",
+     "name": "Robert Odolinski",
+     "n": 9
+    },
+    {
+     "id": "A5042373941",
+     "name": "Sandra Verhagen",
+     "n": 8
+    },
+    {
+     "id": "A5073411803",
+     "name": "Chengyu Yin",
+     "n": 8
+    },
+    {
+     "id": "A5056383666",
+     "name": "Lotfi Massarweh",
+     "n": 7
+    },
+    {
+     "id": "A5101653926",
+     "name": "Baocheng Zhang",
+     "n": 7
+    },
+    {
+     "id": "A5103320696",
+     "name": "Sebastian Ciuban",
+     "n": 7
+    },
+    {
+     "id": "A5014632732",
+     "name": "Dennis Odijk",
+     "n": 3
+    },
+    {
+     "id": "A5021551478",
+     "name": "Pei Chen",
+     "n": 3
+    }
+   ]
+  },
+  {
    "id": "A5025841679",
    "name": "Fabio Remondino",
    "orcid": "https://orcid.org/0000-0001-6097-5342",
    "institution": "Fondazione Bruno Kessler",
    "country": "IT",
    "h_index": 75,
-   "cited_by": 26696,
+   "cited_by": 26934,
    "works": 729,
    "expertise": [
     "3D Surveying and Cultural Heritage",
@@ -4311,14 +4311,14 @@
    "rank": {
     "photogrammetry": 1,
     "lidar": 3,
-    "geoai": 12,
+    "geoai": 13,
     "city-bim": 4
    },
    "recent": {
-    "photogrammetry": 587,
-    "lidar": 449,
-    "geoai": 173,
-    "city-bim": 179
+    "photogrammetry": 597,
+    "lidar": 457,
+    "geoai": 176,
+    "city-bim": 182
    },
    "collab": [
     {
@@ -4396,14 +4396,112 @@
    "department": "3D Optical Metrology - 3DOM"
   },
   {
+   "id": "A5073032922",
+   "name": "Gui-Song Xia",
+   "orcid": "https://orcid.org/0000-0001-7660-6090",
+   "institution": "Wuhan University",
+   "country": "CN",
+   "h_index": 73,
+   "cited_by": 41883,
+   "works": 393,
+   "expertise": [
+    "Advanced Neural Network Applications",
+    "Remote-Sensing Image Classification",
+    "Advanced Image and Video Retrieval Techniques",
+    "Domain Adaptation and Few-Shot Learning",
+    "Image Retrieval and Classification Techniques"
+   ],
+   "fields": [
+    "photogrammetry"
+   ],
+   "rank": {
+    "photogrammetry": 17
+   },
+   "recent": {
+    "photogrammetry": 131
+   },
+   "collab": [
+    {
+     "id": "A5069540177",
+     "name": "Wen Tao Yang",
+     "n": 66
+    },
+    {
+     "id": "A5100673818",
+     "name": "Liangpei Zhang",
+     "n": 46
+    },
+    {
+     "id": "A5048981711",
+     "name": "Nan Xue",
+     "n": 38
+    },
+    {
+     "id": "A5076179689",
+     "name": "Huai Yu",
+     "n": 27
+    },
+    {
+     "id": "A5070798635",
+     "name": "Jian Ding",
+     "n": 22
+    },
+    {
+     "id": "A5100736935",
+     "name": "Lei Yu",
+     "n": 18
+    },
+    {
+     "id": "A5065162054",
+     "name": "Fang Xu",
+     "n": 16
+    },
+    {
+     "id": "A5101849661",
+     "name": "Chang Xu",
+     "n": 16
+    },
+    {
+     "id": "A5039363991",
+     "name": "Xiang Bai",
+     "n": 13
+    },
+    {
+     "id": "A5057164374",
+     "name": "Jinwang Wang",
+     "n": 12
+    },
+    {
+     "id": "A5063038804",
+     "name": "Qikai Lu",
+     "n": 12
+    },
+    {
+     "id": "A5068384981",
+     "name": "Xiao Xiang Zhu",
+     "n": 12
+    },
+    {
+     "id": "A5071887817",
+     "name": "Xingxing Weng",
+     "n": 12
+    },
+    {
+     "id": "A5003692319",
+     "name": "Haijian Zhang",
+     "n": 11
+    }
+   ]
+  },
+  {
    "id": "A5005595654",
    "name": "Nicolas N. Baghdadi",
    "orcid": "https://orcid.org/0000-0002-9461-4120",
    "institution": "Territoires, Environnement, Télédétection et Information Spatiale",
    "country": "FR",
-   "h_index": 74,
-   "cited_by": 16241,
-   "works": 690,
+   "h_index": 73,
+   "cited_by": 16254,
+   "works": 656,
    "expertise": [
     "Synthetic Aperture Radar (SAR) Applications and Techniques",
     "Soil Moisture and Remote Sensing",
@@ -4494,112 +4592,14 @@
    ]
   },
   {
-   "id": "A5073032922",
-   "name": "Gui-Song Xia",
-   "orcid": "https://orcid.org/0000-0001-7660-6090",
-   "institution": "Wuhan University",
-   "country": "CN",
-   "h_index": 72,
-   "cited_by": 41248,
-   "works": 394,
-   "expertise": [
-    "Advanced Neural Network Applications",
-    "Remote-Sensing Image Classification",
-    "Advanced Image and Video Retrieval Techniques",
-    "Domain Adaptation and Few-Shot Learning",
-    "Image Retrieval and Classification Techniques"
-   ],
-   "fields": [
-    "photogrammetry"
-   ],
-   "rank": {
-    "photogrammetry": 11
-   },
-   "recent": {
-    "photogrammetry": 158
-   },
-   "collab": [
-    {
-     "id": "A5069540177",
-     "name": "Wen Tao Yang",
-     "n": 66
-    },
-    {
-     "id": "A5100673818",
-     "name": "Liangpei Zhang",
-     "n": 45
-    },
-    {
-     "id": "A5048981711",
-     "name": "Nan Xue",
-     "n": 34
-    },
-    {
-     "id": "A5076179689",
-     "name": "Huai Yu",
-     "n": 27
-    },
-    {
-     "id": "A5070798635",
-     "name": "Jian Ding",
-     "n": 21
-    },
-    {
-     "id": "A5100736935",
-     "name": "Lei Yu",
-     "n": 18
-    },
-    {
-     "id": "A5065162054",
-     "name": "Fang Xu",
-     "n": 16
-    },
-    {
-     "id": "A5101849661",
-     "name": "Chang Xu",
-     "n": 16
-    },
-    {
-     "id": "A5039363991",
-     "name": "Xiang Bai",
-     "n": 13
-    },
-    {
-     "id": "A5057164374",
-     "name": "Jinwang Wang",
-     "n": 12
-    },
-    {
-     "id": "A5063038804",
-     "name": "Qikai Lu",
-     "n": 12
-    },
-    {
-     "id": "A5068384981",
-     "name": "Xiao Xiang Zhu",
-     "n": 12
-    },
-    {
-     "id": "A5071887817",
-     "name": "Xingxing Weng",
-     "n": 12
-    },
-    {
-     "id": "A5003692319",
-     "name": "Haijian Zhang",
-     "n": 11
-    }
-   ]
-  },
-  {
    "id": "A5021408538",
    "name": "Mengdao Xing",
    "orcid": "https://orcid.org/0000-0002-4084-0915",
    "institution": "Xidian University",
    "country": "CN",
-   "h_index": 70,
-   "cited_by": 17976,
-   "works": 897,
+   "h_index": 71,
+   "cited_by": 18225,
+   "works": 898,
    "expertise": [
     "Advanced SAR Imaging Techniques",
     "Synthetic Aperture Radar (SAR) Applications and Techniques",
@@ -4611,10 +4611,10 @@
     "sar"
    ],
    "rank": {
-    "sar": 4
+    "sar": 2
    },
    "recent": {
-    "sar": 446
+    "sar": 461
    },
    "collab": [
     {
@@ -4692,113 +4692,13 @@
    "department": "National Laboratory of Radar Signal Processing"
   },
   {
-   "id": "A5080685651",
-   "name": "Frédéric Frappart",
-   "orcid": "https://orcid.org/0000-0002-4661-8274",
-   "institution": "Interaction Sol Plante Atmosphère",
-   "country": "FR",
-   "h_index": 70,
-   "cited_by": 16323,
-   "works": 491,
-   "expertise": [
-    "Soil Moisture and Remote Sensing",
-    "Geophysics and Gravity Measurements",
-    "Hydrology and Watershed Management Studies",
-    "Synthetic Aperture Radar (SAR) Applications and Techniques",
-    "Ocean Waves and Remote Sensing"
-   ],
-   "fields": [
-    "sar"
-   ],
-   "rank": {
-    "sar": 10
-   },
-   "recent": {
-    "sar": 242
-   },
-   "collab": [
-    {
-     "id": "A5043940512",
-     "name": "Jean‐Pierre Wigneron",
-     "n": 110
-    },
-    {
-     "id": "A5111316078",
-     "name": "Luc Bourrel",
-     "n": 57
-    },
-    {
-     "id": "A5100335647",
-     "name": "Xiaojun Li",
-     "n": 54
-    },
-    {
-     "id": "A5030042823",
-     "name": "Xiangzhuo Liu",
-     "n": 53
-    },
-    {
-     "id": "A5086413296",
-     "name": "Lei Fan",
-     "n": 53
-    },
-    {
-     "id": "A5036762656",
-     "name": "Fabien Blarel",
-     "n": 50
-    },
-    {
-     "id": "A5070378593",
-     "name": "Philippe Ciais",
-     "n": 44
-    },
-    {
-     "id": "A5107539831",
-     "name": "José Darrozes",
-     "n": 44
-    },
-    {
-     "id": "A5041407349",
-     "name": "Fabrice Papa",
-     "n": 42
-    },
-    {
-     "id": "A5005595654",
-     "name": "Nicolas N. Baghdadi",
-     "n": 33
-    },
-    {
-     "id": "A5070547487",
-     "name": "Mengjia Wang",
-     "n": 33
-    },
-    {
-     "id": "A5070096210",
-     "name": "Bertrand Ygorra",
-     "n": 32
-    },
-    {
-     "id": "A5082519092",
-     "name": "Guillaume Ramillien",
-     "n": 31
-    },
-    {
-     "id": "A5072310177",
-     "name": "Cassandra Normandin",
-     "n": 30
-    }
-   ],
-   "position": "Directeur de recherche, Institut National de Recherche pour l'Agriculture l'Alimentation e",
-   "department": "ISPA"
-  },
-  {
    "id": "A5005905514",
    "name": "Xian Sun",
    "orcid": "https://orcid.org/0000-0002-0038-9816",
    "institution": "Chinese Academy of Sciences",
    "country": "CN",
-   "h_index": 70,
-   "cited_by": 21201,
+   "h_index": 71,
+   "cited_by": 21364,
    "works": 465,
    "expertise": [
     "Advanced Neural Network Applications",
@@ -4814,7 +4714,7 @@
     "geoai": 4
    },
    "recent": {
-    "geoai": 234
+    "geoai": 242
    },
    "collab": [
     {
@@ -4898,7 +4798,7 @@
    "institution": "Chang'an University",
    "country": "CN",
    "h_index": 67,
-   "cited_by": 18109,
+   "cited_by": 18185,
    "works": 540,
    "expertise": [
     "Synthetic Aperture Radar (SAR) Applications and Techniques",
@@ -4908,13 +4808,16 @@
     "GNSS positioning and interference"
    ],
    "fields": [
-    "sar"
+    "sar",
+    "geodesy"
    ],
    "rank": {
-    "sar": 3
+    "sar": 4,
+    "geodesy": 15
    },
    "recent": {
-    "sar": 468
+    "sar": 473,
+    "geodesy": 146
    },
    "collab": [
     {
@@ -4998,8 +4901,8 @@
    "institution": "GFZ Helmholtz Centre for Geosciences",
    "country": "DE",
    "h_index": 67,
-   "cited_by": 14910,
-   "works": 712,
+   "cited_by": 14996,
+   "works": 716,
    "expertise": [
     "GNSS positioning and interference",
     "Ionosphere and magnetosphere dynamics",
@@ -5014,23 +4917,23 @@
     "geodesy": 3
    },
    "recent": {
-    "geodesy": 219
+    "geodesy": 226
    },
    "collab": [
     {
-     "id": "A5040896620",
-     "name": "Maximilian Semmling",
-     "n": 76
-    },
-    {
      "id": "A5112190765",
      "name": "Galina Dick",
-     "n": 76
+     "n": 79
     },
     {
      "id": "A5032894162",
      "name": "Florian Zus",
-     "n": 75
+     "n": 78
+    },
+    {
+     "id": "A5040896620",
+     "name": "Maximilian Semmling",
+     "n": 76
     },
     {
      "id": "A5014145696",
@@ -5078,13 +4981,13 @@
      "n": 21
     },
     {
-     "id": "A5021587155",
-     "name": "Yuan Chun Hu",
-     "n": 20
+     "id": "A5065758639",
+     "name": "Kyriakos Balidakis",
+     "n": 21
     },
     {
-     "id": "A5061833277",
-     "name": "Maorong Ge",
+     "id": "A5021587155",
+     "name": "Yuan Chun Hu",
      "n": 20
     }
    ]
@@ -5096,7 +4999,7 @@
    "institution": "International Institute for Geo-Information Science and Earth Observation",
    "country": "NL",
    "h_index": 66,
-   "cited_by": 17021,
+   "cited_by": 17205,
    "works": 346,
    "expertise": [
     "3D Surveying and Cultural Heritage",
@@ -5106,16 +5009,13 @@
     "Advanced Neural Network Applications"
    ],
    "fields": [
-    "photogrammetry",
-    "lidar"
+    "photogrammetry"
    ],
    "rank": {
-    "photogrammetry": 9,
-    "lidar": 18
+    "photogrammetry": 9
    },
    "recent": {
-    "photogrammetry": 168,
-    "lidar": 217
+    "photogrammetry": 168
    },
    "collab": [
     {
@@ -5205,8 +5105,8 @@
    "institution": "Southern Methodist University",
    "country": "US",
    "h_index": 64,
-   "cited_by": 15332,
-   "works": 440,
+   "cited_by": 15419,
+   "works": 441,
    "expertise": [
     "Synthetic Aperture Radar (SAR) Applications and Techniques",
     "earthquake and tectonic studies",
@@ -5221,18 +5121,18 @@
     "sar": 5
    },
    "recent": {
-    "sar": 402
+    "sar": 403
    },
    "collab": [
+    {
+     "id": "A5068130970",
+     "name": "Jin‐Woo Kim",
+     "n": 50
+    },
     {
      "id": "A5067826216",
      "name": "Chaoying Zhao",
      "n": 48
-    },
-    {
-     "id": "A5068130970",
-     "name": "Jin‐Woo Kim",
-     "n": 47
     },
     {
      "id": "A5100609819",
@@ -5267,7 +5167,7 @@
     {
      "id": "A5055090796",
      "name": "Jinqi Zhao",
-     "n": 12
+     "n": 13
     },
     {
      "id": "A5011484422",
@@ -5309,8 +5209,8 @@
    "institution": "National University of Singapore",
    "country": "SG",
    "h_index": 64,
-   "cited_by": 14283,
-   "works": 298,
+   "cited_by": 14492,
+   "works": 301,
    "expertise": [
     "3D Modeling in Geospatial Applications",
     "Geographic Information Systems Studies",
@@ -5325,7 +5225,7 @@
     "city-bim": 3
    },
    "recent": {
-    "city-bim": 229
+    "city-bim": 225
    },
    "collab": [
     {
@@ -5413,8 +5313,8 @@
    "institution": "Chinese Academy of Sciences",
    "country": "CN",
    "h_index": 64,
-   "cited_by": 13767,
-   "works": 674,
+   "cited_by": 13834,
+   "works": 675,
    "expertise": [
     "GNSS positioning and interference",
     "Geophysics and Gravity Measurements",
@@ -5429,7 +5329,7 @@
     "geodesy": 2
    },
    "recent": {
-    "geodesy": 248
+    "geodesy": 254
    },
    "collab": [
     {
@@ -5507,14 +5407,123 @@
    "department": ""
   },
   {
+   "id": "A5081275712",
+   "name": "Norbert Pfeifer",
+   "orcid": "https://orcid.org/0000-0002-2348-7929",
+   "institution": "TU Wien",
+   "country": "AT",
+   "h_index": 63,
+   "cited_by": 14871,
+   "works": 507,
+   "expertise": [
+    "3D Surveying and Cultural Heritage",
+    "Remote Sensing and LiDAR Applications",
+    "Satellite Image Processing and Photogrammetry",
+    "Forest ecology and management",
+    "Remote-Sensing Image Classification"
+   ],
+   "fields": [
+    "photogrammetry",
+    "lidar"
+   ],
+   "rank": {
+    "photogrammetry": 4,
+    "lidar": 4
+   },
+   "recent": {
+    "photogrammetry": 264,
+    "lidar": 353
+   },
+   "collab": [
+    {
+     "id": "A5024904329",
+     "name": "Markus Hollaus",
+     "n": 66
+    },
+    {
+     "id": "A5017645389",
+     "name": "Camillo Ressl",
+     "n": 39
+    },
+    {
+     "id": "A5058420677",
+     "name": "Gottfried Mandlburger",
+     "n": 27
+    },
+    {
+     "id": "A5000789500",
+     "name": "Wilfried Karel",
+     "n": 20
+    },
+    {
+     "id": "A5006891946",
+     "name": "Livia Piermattei",
+     "n": 19
+    },
+    {
+     "id": "A5028336106",
+     "name": "Martin Wieser",
+     "n": 15
+    },
+    {
+     "id": "A5046424341",
+     "name": "Johannes Otepka",
+     "n": 15
+    },
+    {
+     "id": "A5103186281",
+     "name": "Sebastian Mikolka-Flöry",
+     "n": 15
+    },
+    {
+     "id": "A5036571552",
+     "name": "Milutin Milenković",
+     "n": 13
+    },
+    {
+     "id": "A5049056840",
+     "name": "Michael Becht",
+     "n": 13
+    },
+    {
+     "id": "A5067742366",
+     "name": "Benjamin Wild",
+     "n": 13
+    },
+    {
+     "id": "A5053320484",
+     "name": "Tobias Heckmann",
+     "n": 12
+    },
+    {
+     "id": "A5013645315",
+     "name": "Florian Pöppl",
+     "n": 11
+    },
+    {
+     "id": "A5003870232",
+     "name": "Di Wang",
+     "n": 10
+    }
+   ],
+   "position": "Professor of Photogrammetry",
+   "department": "Department of Geodesy and Geoinformation",
+   "links": [
+    {
+     "name": "Google scholar citations",
+     "url": "https://scholar.google.at/citations?user=-HuwYEMAAAAJ"
+    }
+   ]
+  },
+  {
    "id": "A5009407093",
    "name": "Ioannis K. Brilakis",
    "orcid": "https://orcid.org/0000-0003-1829-2083",
    "institution": "University of Cambridge",
    "country": "GB",
    "h_index": 63,
-   "cited_by": 17182,
-   "works": 569,
+   "cited_by": 17307,
+   "works": 564,
    "expertise": [
     "BIM and Construction Integration",
     "Infrastructure Maintenance and Monitoring",
@@ -5526,10 +5535,10 @@
     "city-bim"
    ],
    "rank": {
-    "city-bim": 18
+    "city-bim": 8
    },
    "recent": {
-    "city-bim": 74
+    "city-bim": 106
    },
    "collab": [
     {
@@ -5607,122 +5616,13 @@
    "department": "Department of Engineering"
   },
   {
-   "id": "A5081275712",
-   "name": "Norbert Pfeifer",
-   "orcid": "https://orcid.org/0000-0002-2348-7929",
-   "institution": "TU Wien",
-   "country": "AT",
-   "h_index": 62,
-   "cited_by": 14764,
-   "works": 507,
-   "expertise": [
-    "3D Surveying and Cultural Heritage",
-    "Remote Sensing and LiDAR Applications",
-    "Satellite Image Processing and Photogrammetry",
-    "Forest ecology and management",
-    "Remote-Sensing Image Classification"
-   ],
-   "fields": [
-    "photogrammetry",
-    "lidar"
-   ],
-   "rank": {
-    "photogrammetry": 4,
-    "lidar": 5
-   },
-   "recent": {
-    "photogrammetry": 262,
-    "lidar": 352
-   },
-   "collab": [
-    {
-     "id": "A5024904329",
-     "name": "Markus Hollaus",
-     "n": 66
-    },
-    {
-     "id": "A5017645389",
-     "name": "Camillo Ressl",
-     "n": 39
-    },
-    {
-     "id": "A5058420677",
-     "name": "Gottfried Mandlburger",
-     "n": 27
-    },
-    {
-     "id": "A5000789500",
-     "name": "Wilfried Karel",
-     "n": 20
-    },
-    {
-     "id": "A5006891946",
-     "name": "Livia Piermattei",
-     "n": 19
-    },
-    {
-     "id": "A5028336106",
-     "name": "Martin Wieser",
-     "n": 15
-    },
-    {
-     "id": "A5046424341",
-     "name": "Johannes Otepka",
-     "n": 15
-    },
-    {
-     "id": "A5103186281",
-     "name": "Sebastian Mikolka-Flöry",
-     "n": 14
-    },
-    {
-     "id": "A5036571552",
-     "name": "Milutin Milenković",
-     "n": 13
-    },
-    {
-     "id": "A5049056840",
-     "name": "Michael Becht",
-     "n": 13
-    },
-    {
-     "id": "A5067742366",
-     "name": "Benjamin Wild",
-     "n": 13
-    },
-    {
-     "id": "A5053320484",
-     "name": "Tobias Heckmann",
-     "n": 12
-    },
-    {
-     "id": "A5013645315",
-     "name": "Florian Pöppl",
-     "n": 11
-    },
-    {
-     "id": "A5003870232",
-     "name": "Di Wang",
-     "n": 10
-    }
-   ],
-   "position": "Professor of Photogrammetry",
-   "department": "Department of Geodesy and Geoinformation",
-   "links": [
-    {
-     "name": "Google scholar citations",
-     "url": "https://scholar.google.at/citations?user=-HuwYEMAAAAJ"
-    }
-   ]
-  },
-  {
    "id": "A5043014786",
    "name": "Harri Kaartinen",
    "orcid": "https://orcid.org/0000-0002-4796-3942",
    "institution": "Finnish Geospatial Research Institute",
    "country": "FI",
    "h_index": 62,
-   "cited_by": 15191,
+   "cited_by": 15276,
    "works": 335,
    "expertise": [
     "Remote Sensing and LiDAR Applications",
@@ -5738,7 +5638,7 @@
     "lidar": 9
    },
    "recent": {
-    "lidar": 273
+    "lidar": 275
    },
    "collab": [
     {
@@ -5828,7 +5728,7 @@
    "institution": "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
    "country": "DE",
    "h_index": 61,
-   "cited_by": 17128,
+   "cited_by": 17280,
    "works": 622,
    "expertise": [
     "GNSS positioning and interference",
@@ -5841,7 +5741,7 @@
     "geodesy"
    ],
    "rank": {
-    "geodesy": 15
+    "geodesy": 16
    },
    "recent": {
     "geodesy": 147
@@ -5920,13 +5820,111 @@
    ]
   },
   {
+   "id": "A5039348214",
+   "name": "Xiaohua Tong",
+   "orcid": "https://orcid.org/0000-0002-1045-3797",
+   "institution": "Tongji University",
+   "country": "CN",
+   "h_index": 60,
+   "cited_by": 15535,
+   "works": 636,
+   "expertise": [
+    "Satellite Image Processing and Photogrammetry",
+    "Remote-Sensing Image Classification",
+    "Remote Sensing and Land Use",
+    "Planetary Science and Exploration",
+    "3D Surveying and Cultural Heritage"
+   ],
+   "fields": [
+    "photogrammetry"
+   ],
+   "rank": {
+    "photogrammetry": 14
+   },
+   "recent": {
+    "photogrammetry": 158
+   },
+   "collab": [
+    {
+     "id": "A5008163978",
+     "name": "Huan Xie",
+     "n": 188
+    },
+    {
+     "id": "A5013031996",
+     "name": "Yongjiu Feng",
+     "n": 131
+    },
+    {
+     "id": "A5100424831",
+     "name": "Shijie Liu",
+     "n": 109
+    },
+    {
+     "id": "A5100684827",
+     "name": "Sicong Liu",
+     "n": 99
+    },
+    {
+     "id": "A5103528790",
+     "name": "Yanmin Jin",
+     "n": 94
+    },
+    {
+     "id": "A5073808631",
+     "name": "Zhen Ye",
+     "n": 75
+    },
+    {
+     "id": "A5100419175",
+     "name": "Yusheng Xu",
+     "n": 74
+    },
+    {
+     "id": "A5032140742",
+     "name": "Rong Huang",
+     "n": 57
+    },
+    {
+     "id": "A5102953701",
+     "name": "Xiong Xu",
+     "n": 52
+    },
+    {
+     "id": "A5002046606",
+     "name": "Chao Wang",
+     "n": 42
+    },
+    {
+     "id": "A5029816082",
+     "name": "Zhonghua Hong",
+     "n": 41
+    },
+    {
+     "id": "A5005729523",
+     "name": "Qunming Wang",
+     "n": 34
+    },
+    {
+     "id": "A5036513765",
+     "name": "Shurui Chen",
+     "n": 34
+    },
+    {
+     "id": "A5103234449",
+     "name": "Zhenkun Lei",
+     "n": 28
+    }
+   ]
+  },
+  {
    "id": "A5075301188",
    "name": "Abbas Rajabifard",
    "orcid": "https://orcid.org/0000-0002-4256-3173",
    "institution": "The University of Melbourne",
    "country": "AU",
    "h_index": 60,
-   "cited_by": 14388,
+   "cited_by": 14640,
    "works": 614,
    "expertise": [
     "3D Modeling in Geospatial Applications",
@@ -5939,10 +5937,10 @@
     "city-bim"
    ],
    "rank": {
-    "city-bim": 7
+    "city-bim": 6
    },
    "recent": {
-    "city-bim": 141
+    "city-bim": 155
    },
    "collab": [
     {
@@ -6024,7 +6022,7 @@
    "institution": "Ghent University",
    "country": "BE",
    "h_index": 60,
-   "cited_by": 14586,
+   "cited_by": 14682,
    "works": 506,
    "expertise": [
     "Agricultural Innovations and Practices",
@@ -6040,7 +6038,7 @@
     "geoinformatics": 7
    },
    "recent": {
-    "geoinformatics": 383
+    "geoinformatics": 380
    },
    "collab": [
     {
@@ -6054,14 +6052,14 @@
      "n": 41
     },
     {
-     "id": "A5102717420",
-     "name": "Philippe Lebailly",
-     "n": 35
-    },
-    {
      "id": "A5028972991",
      "name": "Alishir Kurban",
-     "n": 33
+     "n": 34
+    },
+    {
+     "id": "A5102717420",
+     "name": "Philippe Lebailly",
+     "n": 34
     },
     {
      "id": "A5073639729",
@@ -6106,7 +6104,7 @@
     {
      "id": "A5087270608",
      "name": "Anwar Eziz",
-     "n": 19
+     "n": 20
     },
     {
      "id": "A5044386556",
@@ -6136,8 +6134,8 @@
    "institution": "GFZ Helmholtz Centre for Geosciences",
    "country": "DE",
    "h_index": 59,
-   "cited_by": 17030,
-   "works": 1210,
+   "cited_by": 17209,
+   "works": 1208,
    "expertise": [
     "GNSS positioning and interference",
     "Geophysics and Gravity Measurements",
@@ -6152,7 +6150,7 @@
     "geodesy": 1
    },
    "recent": {
-    "geodesy": 463
+    "geodesy": 460
    },
    "collab": [
     {
@@ -6230,13 +6228,113 @@
    "department": "Institute of Geodesy and Geoinformation Science"
   },
   {
+   "id": "A5045584015",
+   "name": "Antero Kukko",
+   "orcid": "https://orcid.org/0000-0002-3841-6533",
+   "institution": "Finnish Geospatial Research Institute",
+   "country": "FI",
+   "h_index": 58,
+   "cited_by": 13954,
+   "works": 309,
+   "expertise": [
+    "3D Surveying and Cultural Heritage",
+    "Remote Sensing and LiDAR Applications",
+    "Forest ecology and management",
+    "Robotics and Sensor-Based Localization",
+    "3D Modeling in Geospatial Applications"
+   ],
+   "fields": [
+    "lidar"
+   ],
+   "rank": {
+    "lidar": 6
+   },
+   "recent": {
+    "lidar": 327
+   },
+   "collab": [
+    {
+     "id": "A5033042071",
+     "name": "Juha M. Hyyppa",
+     "n": 147
+    },
+    {
+     "id": "A5043014786",
+     "name": "Harri Kaartinen",
+     "n": 123
+    },
+    {
+     "id": "A5011450440",
+     "name": "Teemu Hakala",
+     "n": 38
+    },
+    {
+     "id": "A5061693398",
+     "name": "Matti Lehtomäki",
+     "n": 36
+    },
+    {
+     "id": "A5018804090",
+     "name": "Xiaowei Yu",
+     "n": 34
+    },
+    {
+     "id": "A5020136472",
+     "name": "Hannu Hyyppä",
+     "n": 33
+    },
+    {
+     "id": "A5030143006",
+     "name": "Juho‐Pekka Virtanen",
+     "n": 32
+    },
+    {
+     "id": "A5060546924",
+     "name": "Anttoni Jaakkola",
+     "n": 30
+    },
+    {
+     "id": "A5070189190",
+     "name": "Xinlian Liang",
+     "n": 29
+    },
+    {
+     "id": "A5061837252",
+     "name": "Markus Holopainen",
+     "n": 28
+    },
+    {
+     "id": "A5023732621",
+     "name": "Matti Tapio Vaaja",
+     "n": 27
+    },
+    {
+     "id": "A5047838080",
+     "name": "Mikko Vastaranta",
+     "n": 27
+    },
+    {
+     "id": "A5079762209",
+     "name": "Josef Taher",
+     "n": 27
+    },
+    {
+     "id": "A5009027520",
+     "name": "Eric Hyyppä",
+     "n": 26
+    }
+   ],
+   "position": "Research Professor",
+   "department": "Remote Sensing and Photogrammetry"
+  },
+  {
    "id": "A5100772177",
    "name": "Bisheng Yang",
    "orcid": "https://orcid.org/0000-0001-7736-0803",
    "institution": "Wuhan University",
    "country": "CN",
    "h_index": 58,
-   "cited_by": 10538,
+   "cited_by": 10626,
    "works": 295,
    "expertise": [
     "3D Surveying and Cultural Heritage",
@@ -6330,203 +6428,100 @@
    "department": "State Key Laboratory of Information Engineering in  Surveying, Mapping and Remote Sensing"
   },
   {
-   "id": "A5045584015",
-   "name": "Antero Kukko",
-   "orcid": "https://orcid.org/0000-0002-3841-6533",
-   "institution": "Finnish Geospatial Research Institute",
-   "country": "FI",
+   "id": "A5004682321",
+   "name": "Kim Calders",
+   "orcid": "https://orcid.org/0000-0002-4562-2538",
+   "institution": "Ghent University",
+   "country": "BE",
    "h_index": 57,
-   "cited_by": 13848,
-   "works": 309,
+   "cited_by": 12201,
+   "works": 312,
    "expertise": [
-    "3D Surveying and Cultural Heritage",
     "Remote Sensing and LiDAR Applications",
     "Forest ecology and management",
-    "Robotics and Sensor-Based Localization",
-    "3D Modeling in Geospatial Applications"
+    "3D Surveying and Cultural Heritage",
+    "Remote Sensing in Agriculture",
+    "Ecology and Vegetation Dynamics Studies"
    ],
    "fields": [
-    "photogrammetry",
     "lidar"
    ],
    "rank": {
-    "photogrammetry": 12,
-    "lidar": 6
+    "lidar": 12
    },
    "recent": {
-    "photogrammetry": 181,
-    "lidar": 324
+    "lidar": 285
    },
    "collab": [
     {
-     "id": "A5033042071",
-     "name": "Juha M. Hyyppa",
-     "n": 147
+     "id": "A5084516273",
+     "name": "Hans Verbeeck",
+     "n": 80
     },
     {
-     "id": "A5043014786",
-     "name": "Harri Kaartinen",
-     "n": 123
+     "id": "A5044033108",
+     "name": "Mathias I. Disney",
+     "n": 74
     },
     {
-     "id": "A5011450440",
-     "name": "Teemu Hakala",
-     "n": 38
+     "id": "A5002444514",
+     "name": "Louise Terryn",
+     "n": 50
     },
     {
-     "id": "A5061693398",
-     "name": "Matti Lehtomäki",
-     "n": 36
+     "id": "A5064434837",
+     "name": "Niall Origo",
+     "n": 43
     },
     {
-     "id": "A5018804090",
-     "name": "Xiaowei Yu",
-     "n": 34
-    },
-    {
-     "id": "A5020136472",
-     "name": "Hannu Hyyppä",
+     "id": "A5060327845",
+     "name": "Andrew Burt",
      "n": 33
     },
     {
-     "id": "A5030143006",
-     "name": "Juho‐Pekka Virtanen",
-     "n": 32
-    },
-    {
-     "id": "A5060546924",
-     "name": "Anttoni Jaakkola",
+     "id": "A5000715083",
+     "name": "Pieter DE FRENNE",
      "n": 30
     },
     {
-     "id": "A5070189190",
-     "name": "Xinlian Liang",
-     "n": 29
-    },
-    {
-     "id": "A5061837252",
-     "name": "Markus Holopainen",
+     "id": "A5059612864",
+     "name": "Pasi Raumonen",
      "n": 28
     },
     {
-     "id": "A5023732621",
-     "name": "Matti Tapio Vaaja",
-     "n": 27
-    },
-    {
-     "id": "A5047838080",
-     "name": "Mikko Vastaranta",
-     "n": 27
-    },
-    {
-     "id": "A5079762209",
-     "name": "Josef Taher",
-     "n": 27
-    },
-    {
-     "id": "A5009027520",
-     "name": "Eric Hyyppä",
+     "id": "A5086582240",
+     "name": "Joanne M. Nightingale",
      "n": 26
-    }
-   ],
-   "position": "Research Professor",
-   "department": "Remote Sensing and Photogrammetry"
-  },
-  {
-   "id": "A5065119769",
-   "name": "Samad M. E. Sepasgozar",
-   "orcid": "https://orcid.org/0000-0003-2568-3111",
-   "institution": "UNSW Sydney",
-   "country": "AU",
-   "h_index": 57,
-   "cited_by": 11377,
-   "works": 240,
-   "expertise": [
-    "BIM and Construction Integration",
-    "Construction Project Management and Performance",
-    "Technology Adoption and User Behaviour",
-    "3D Modeling in Geospatial Applications",
-    "Digital Transformation in Industry"
-   ],
-   "fields": [
-    "city-bim"
-   ],
-   "rank": {
-    "city-bim": 15
-   },
-   "recent": {
-    "city-bim": 86
-   },
-   "collab": [
-    {
-     "id": "A5018983498",
-     "name": "Sara Shirowzhan",
-     "n": 75
     },
     {
-     "id": "A5049348625",
-     "name": "Faham Tahmasebinia",
-     "n": 33
+     "id": "A5005897108",
+     "name": "John David Armston",
+     "n": 25
     },
     {
-     "id": "A5083637324",
-     "name": "Fahim Ullah",
-     "n": 15
+     "id": "A5020876339",
+     "name": "Sruthi M. Krishna Moorthy",
+     "n": 25
     },
     {
-     "id": "A5030590704",
-     "name": "Juan Sebastian Garzon Romero",
-     "n": 14
+     "id": "A5077589198",
+     "name": "Phil Wilkes",
+     "n": 24
     },
     {
-     "id": "A5135428919",
-     "name": "Kai Smith",
-     "n": 12
+     "id": "A5025403876",
+     "name": "Kris Verheyen",
+     "n": 22
     },
     {
-     "id": "A5068641652",
-     "name": "Fernando Alonso-Marroquín",
-     "n": 11
+     "id": "A5029433840",
+     "name": "Harm M. Bartholomeus",
+     "n": 22
     },
     {
-     "id": "A5075348477",
-     "name": "Steven Davis",
-     "n": 11
-    },
-    {
-     "id": "A5100338802",
-     "name": "Heng Li",
-     "n": 11
-    },
-    {
-     "id": "A5019433999",
-     "name": "Cynthia Wang",
-     "n": 10
-    },
-    {
-     "id": "A5019599231",
-     "name": "Chang Liu",
-     "n": 8
-    },
-    {
-     "id": "A5014080291",
-     "name": "Sisi Zlatanova",
-     "n": 7
-    },
-    {
-     "id": "A5029144226",
-     "name": "Michael J. Ostwald",
-     "n": 7
-    },
-    {
-     "id": "A5034441883",
-     "name": "Mudan Wang",
-     "n": 7
-    },
-    {
-     "id": "A5045344228",
-     "name": "Fathima Nishara Abdeen",
-     "n": 7
+     "id": "A5084380857",
+     "name": "Félicien Meunier",
+     "n": 21
     }
    ]
   },
@@ -6537,7 +6532,7 @@
    "institution": "Technische Universität Berlin",
    "country": "DE",
    "h_index": 57,
-   "cited_by": 11563,
+   "cited_by": 11614,
    "works": 318,
    "expertise": [
     "GNSS positioning and interference",
@@ -6629,100 +6624,204 @@
    ]
   },
   {
-   "id": "A5004682321",
-   "name": "Kim Calders",
-   "orcid": "https://orcid.org/0000-0002-4562-2538",
-   "institution": "Ghent University",
-   "country": "BE",
-   "h_index": 56,
-   "cited_by": 12088,
-   "works": 312,
+   "id": "A5029039359",
+   "name": "Zhiwei Li",
+   "orcid": "https://orcid.org/0000-0003-4575-5258",
+   "institution": "Central South University",
+   "country": "CN",
+   "h_index": 55,
+   "cited_by": 13375,
+   "works": 534,
    "expertise": [
-    "Remote Sensing and LiDAR Applications",
-    "Forest ecology and management",
-    "3D Surveying and Cultural Heritage",
-    "Ecology and Vegetation Dynamics Studies",
-    "Remote Sensing in Agriculture"
+    "Synthetic Aperture Radar (SAR) Applications and Techniques",
+    "Advanced SAR Imaging Techniques",
+    "Soil Moisture and Remote Sensing",
+    "earthquake and tectonic studies",
+    "Satellite Image Processing and Photogrammetry"
    ],
    "fields": [
-    "lidar"
+    "sar"
    ],
    "rank": {
-    "lidar": 10
+    "sar": 16
    },
    "recent": {
-    "lidar": 290
+    "sar": 253
    },
    "collab": [
     {
-     "id": "A5084516273",
-     "name": "Hans Verbeeck",
-     "n": 80
+     "id": "A5071442799",
+     "name": "Jun Hu",
+     "n": 54
     },
     {
-     "id": "A5044033108",
-     "name": "Mathias I. Disney",
-     "n": 74
+     "id": "A5017058983",
+     "name": "Jianjun Zhu",
+     "n": 52
     },
     {
-     "id": "A5002444514",
-     "name": "Louise Terryn",
-     "n": 50
-    },
-    {
-     "id": "A5064434837",
-     "name": "Niall Origo",
+     "id": "A5059188698",
+     "name": "Guangcai Feng",
      "n": 42
     },
     {
-     "id": "A5060327845",
-     "name": "Andrew Burt",
-     "n": 33
+     "id": "A5019950421",
+     "name": "Bing Xu",
+     "n": 24
     },
     {
-     "id": "A5000715083",
-     "name": "Pieter DE FRENNE",
-     "n": 30
+     "id": "A5061008079",
+     "name": "Jihong Liu",
+     "n": 22
     },
     {
-     "id": "A5059612864",
-     "name": "Pasi Raumonen",
-     "n": 28
+     "id": "A5090637514",
+     "name": "Lixin Wu",
+     "n": 18
     },
     {
-     "id": "A5086582240",
-     "name": "Joanne M. Nightingale",
+     "id": "A5088356096",
+     "name": "Wenbin Xu",
+     "n": 16
+    },
+    {
+     "id": "A5074072878",
+     "name": "Zefa Yang",
+     "n": 15
+    },
+    {
+     "id": "A5065299099",
+     "name": "Yunmeng Cao",
+     "n": 14
+    },
+    {
+     "id": "A5101500434",
+     "name": "Qian Sun",
+     "n": 14
+    },
+    {
+     "id": "A5008517057",
+     "name": "Xiaoli Ding",
+     "n": 11
+    },
+    {
+     "id": "A5030026085",
+     "name": "Meng Duan",
+     "n": 11
+    },
+    {
+     "id": "A5100743178",
+     "name": "Jia Li",
+     "n": 11
+    },
+    {
+     "id": "A5029527420",
+     "name": "Haiqiang Fu",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "A5012278795",
+   "name": "Jantien Stoter",
+   "orcid": "https://orcid.org/0000-0002-1393-7279",
+   "institution": "Delft University of Technology",
+   "country": "NL",
+   "h_index": 55,
+   "cited_by": 12611,
+   "works": 536,
+   "expertise": [
+    "3D Modeling in Geospatial Applications",
+    "Geographic Information Systems Studies",
+    "3D Surveying and Cultural Heritage",
+    "Underground infrastructure and sustainability",
+    "Geological Modeling and Analysis"
+   ],
+   "fields": [
+    "city-bim"
+   ],
+   "rank": {
+    "city-bim": 1
+   },
+   "recent": {
+    "city-bim": 276
+   },
+   "collab": [
+    {
+     "id": "A5070342940",
+     "name": "Ken Arroyo Ohori",
+     "n": 59
+    },
+    {
+     "id": "A5047673695",
+     "name": "Hugo Ledoux",
+     "n": 49
+    },
+    {
+     "id": "A5010235735",
+     "name": "Filip Biljecki",
+     "n": 36
+    },
+    {
+     "id": "A5004741098",
+     "name": "Francesca Noardo",
+     "n": 31
+    },
+    {
+     "id": "A5073620727",
+     "name": "Claire Ellul",
      "n": 26
     },
     {
-     "id": "A5005897108",
-     "name": "John David Armston",
-     "n": 25
-    },
-    {
-     "id": "A5020876339",
-     "name": "Sruthi M. Krishna Moorthy",
+     "id": "A5007673795",
+     "name": "Thomas Krijnen",
      "n": 24
     },
     {
-     "id": "A5077589198",
-     "name": "Phil Wilkes",
-     "n": 24
+     "id": "A5027616562",
+     "name": "Liangliang Nan",
+     "n": 23
     },
     {
-     "id": "A5025403876",
-     "name": "Kris Verheyen",
+     "id": "A5043913530",
+     "name": "Lars Harrie",
      "n": 22
     },
     {
-     "id": "A5029433840",
-     "name": "Harm M. Bartholomeus",
-     "n": 22
+     "id": "A5000298644",
+     "name": "Giorgio Agugiaro",
+     "n": 18
     },
     {
-     "id": "A5084380857",
-     "name": "Félicien Meunier",
-     "n": 21
+     "id": "A5016572093",
+     "name": "Kavisha Kumar",
+     "n": 16
+    },
+    {
+     "id": "A5053347927",
+     "name": "Ravi Peters",
+     "n": 16
+    },
+    {
+     "id": "A5068427631",
+     "name": "Stelios Vitalis",
+     "n": 15
+    },
+    {
+     "id": "A5070887627",
+     "name": "Balázs Dukai",
+     "n": 15
+    },
+    {
+     "id": "A5026844810",
+     "name": "Anna Labetski",
+     "n": 14
+    }
+   ],
+   "links": [
+    {
+     "name": "Delft University of Technology profile p",
+     "url": "https://research.tudelft.nl/en/persons/1f6b45c5-44ba-4745-a730-d5d3e627e3db"
     }
    ]
   },
@@ -6733,7 +6832,7 @@
    "institution": "Technical University of Munich",
    "country": "DE",
    "h_index": 54,
-   "cited_by": 13584,
+   "cited_by": 13676,
    "works": 502,
    "expertise": [
     "3D Surveying and Cultural Heritage",
@@ -6827,112 +6926,14 @@
    "department": "Photogrammetry & Remote Sensing"
   },
   {
-   "id": "A5029039359",
-   "name": "Zhiwei Li",
-   "orcid": "https://orcid.org/0000-0003-4575-5258",
-   "institution": "Central South University",
-   "country": "CN",
-   "h_index": 54,
-   "cited_by": 13287,
-   "works": 534,
-   "expertise": [
-    "Synthetic Aperture Radar (SAR) Applications and Techniques",
-    "Advanced SAR Imaging Techniques",
-    "Soil Moisture and Remote Sensing",
-    "earthquake and tectonic studies",
-    "Satellite Image Processing and Photogrammetry"
-   ],
-   "fields": [
-    "sar"
-   ],
-   "rank": {
-    "sar": 17
-   },
-   "recent": {
-    "sar": 253
-   },
-   "collab": [
-    {
-     "id": "A5071442799",
-     "name": "Jun Hu",
-     "n": 54
-    },
-    {
-     "id": "A5017058983",
-     "name": "Jianjun Zhu",
-     "n": 52
-    },
-    {
-     "id": "A5059188698",
-     "name": "Guangcai Feng",
-     "n": 42
-    },
-    {
-     "id": "A5019950421",
-     "name": "Bing Xu",
-     "n": 24
-    },
-    {
-     "id": "A5061008079",
-     "name": "Jihong Liu",
-     "n": 22
-    },
-    {
-     "id": "A5090637514",
-     "name": "Lixin Wu",
-     "n": 18
-    },
-    {
-     "id": "A5088356096",
-     "name": "Wenbin Xu",
-     "n": 16
-    },
-    {
-     "id": "A5074072878",
-     "name": "Zefa Yang",
-     "n": 15
-    },
-    {
-     "id": "A5065299099",
-     "name": "Yunmeng Cao",
-     "n": 14
-    },
-    {
-     "id": "A5101500434",
-     "name": "Qian Sun",
-     "n": 14
-    },
-    {
-     "id": "A5008517057",
-     "name": "Xiaoli Ding",
-     "n": 11
-    },
-    {
-     "id": "A5030026085",
-     "name": "Meng Duan",
-     "n": 11
-    },
-    {
-     "id": "A5100743178",
-     "name": "Jia Li",
-     "n": 11
-    },
-    {
-     "id": "A5029527420",
-     "name": "Haiqiang Fu",
-     "n": 10
-    }
-   ]
-  },
-  {
    "id": "A5047838080",
    "name": "Mikko Vastaranta",
    "orcid": "https://orcid.org/0000-0001-6552-9122",
    "institution": "University of Eastern Finland",
    "country": "FI",
    "h_index": 54,
-   "cited_by": 13571,
-   "works": 291,
+   "cited_by": 13665,
+   "works": 290,
    "expertise": [
     "Remote Sensing and LiDAR Applications",
     "Forest ecology and management",
@@ -6947,13 +6948,18 @@
     "lidar": 8
    },
    "recent": {
-    "lidar": 311
+    "lidar": 312
    },
    "collab": [
     {
      "id": "A5033042071",
      "name": "Juha M. Hyyppa",
      "n": 94
+    },
+    {
+     "id": "A5061837252",
+     "name": "Markus Holopainen",
+     "n": 75
     },
     {
      "id": "A5078441718",
@@ -6963,11 +6969,6 @@
     {
      "id": "A5012127436",
      "name": "Tuomas Yrttimaa",
-     "n": 74
-    },
-    {
-     "id": "A5061837252",
-     "name": "Markus Holopainen",
      "n": 74
     },
     {
@@ -7035,118 +7036,14 @@
    ]
   },
   {
-   "id": "A5012278795",
-   "name": "Jantien Stoter",
-   "orcid": "https://orcid.org/0000-0002-1393-7279",
-   "institution": "Delft University of Technology",
-   "country": "NL",
-   "h_index": 54,
-   "cited_by": 12403,
-   "works": 533,
-   "expertise": [
-    "3D Modeling in Geospatial Applications",
-    "Geographic Information Systems Studies",
-    "3D Surveying and Cultural Heritage",
-    "Underground infrastructure and sustainability",
-    "Geological Modeling and Analysis"
-   ],
-   "fields": [
-    "city-bim"
-   ],
-   "rank": {
-    "city-bim": 2
-   },
-   "recent": {
-    "city-bim": 264
-   },
-   "collab": [
-    {
-     "id": "A5070342940",
-     "name": "Ken Arroyo Ohori",
-     "n": 59
-    },
-    {
-     "id": "A5047673695",
-     "name": "Hugo Ledoux",
-     "n": 49
-    },
-    {
-     "id": "A5010235735",
-     "name": "Filip Biljecki",
-     "n": 36
-    },
-    {
-     "id": "A5004741098",
-     "name": "Francesca Noardo",
-     "n": 30
-    },
-    {
-     "id": "A5073620727",
-     "name": "Claire Ellul",
-     "n": 26
-    },
-    {
-     "id": "A5007673795",
-     "name": "Thomas Krijnen",
-     "n": 24
-    },
-    {
-     "id": "A5027616562",
-     "name": "Liangliang Nan",
-     "n": 23
-    },
-    {
-     "id": "A5043913530",
-     "name": "Lars Harrie",
-     "n": 22
-    },
-    {
-     "id": "A5000298644",
-     "name": "Giorgio Agugiaro",
-     "n": 18
-    },
-    {
-     "id": "A5016572093",
-     "name": "Kavisha Kumar",
-     "n": 16
-    },
-    {
-     "id": "A5053347927",
-     "name": "Ravi Peters",
-     "n": 15
-    },
-    {
-     "id": "A5068427631",
-     "name": "Stelios Vitalis",
-     "n": 15
-    },
-    {
-     "id": "A5026844810",
-     "name": "Anna Labetski",
-     "n": 14
-    },
-    {
-     "id": "A5070887627",
-     "name": "Balázs Dukai",
-     "n": 14
-    }
-   ],
-   "links": [
-    {
-     "name": "Delft University of Technology profile p",
-     "url": "https://research.tudelft.nl/en/persons/1f6b45c5-44ba-4745-a730-d5d3e627e3db"
-    }
-   ]
-  },
-  {
    "id": "A5086407273",
    "name": "Diego González‐Aguilera",
    "orcid": "https://orcid.org/0000-0002-8949-4216",
    "institution": "Universidad de Salamanca",
    "country": "ES",
    "h_index": 53,
-   "cited_by": 9777,
-   "works": 378,
+   "cited_by": 9847,
+   "works": 375,
    "expertise": [
     "3D Surveying and Cultural Heritage",
     "3D Modeling in Geospatial Applications",
@@ -7158,10 +7055,10 @@
     "photogrammetry"
    ],
    "rank": {
-    "photogrammetry": 18
+    "photogrammetry": 16
    },
    "recent": {
-    "photogrammetry": 159
+    "photogrammetry": 161
    },
    "collab": [
     {
@@ -7242,8 +7139,8 @@
    "orcid": "https://orcid.org/0000-0002-4726-8384",
    "institution": "University of Electronic Science and Technology of China",
    "country": "CN",
-   "h_index": 52,
-   "cited_by": 11781,
+   "h_index": 53,
+   "cited_by": 11838,
    "works": 1014,
    "expertise": [
     "Advanced SAR Imaging Techniques",
@@ -7256,10 +7153,10 @@
     "sar"
    ],
    "rank": {
-    "sar": 14
+    "sar": 11
    },
    "recent": {
-    "sar": 276
+    "sar": 284
    },
    "collab": [
     {
@@ -7270,7 +7167,7 @@
     {
      "id": "A5030746978",
      "name": "Junjie Wu",
-     "n": 307
+     "n": 308
     },
     {
      "id": "A5100343725",
@@ -7280,7 +7177,7 @@
     {
      "id": "A5100735598",
      "name": "Zhongyu Li",
-     "n": 175
+     "n": 176
     },
     {
      "id": "A5100736674",
@@ -7330,7 +7227,7 @@
     {
      "id": "A5016297588",
      "name": "Qing Hui Yang",
-     "n": 31
+     "n": 32
     }
    ]
   },
@@ -7340,8 +7237,8 @@
    "orcid": "https://orcid.org/0000-0002-1787-5191",
    "institution": "Hong Kong Polytechnic University",
    "country": "HK",
-   "h_index": 52,
-   "cited_by": 11226,
+   "h_index": 53,
+   "cited_by": 11351,
    "works": 728,
    "expertise": [
     "GNSS positioning and interference",
@@ -7357,7 +7254,7 @@
     "geodesy": 10
    },
    "recent": {
-    "geodesy": 197
+    "geodesy": 203
    },
    "collab": [
     {
@@ -7439,8 +7336,8 @@
    "institution": "UNSW Sydney",
    "country": "AU",
    "h_index": 51,
-   "cited_by": 12062,
-   "works": 629,
+   "cited_by": 12232,
+   "works": 593,
    "expertise": [
     "3D Modeling in Geospatial Applications",
     "Geographic Information Systems Studies",
@@ -7449,16 +7346,13 @@
     "Disaster Management and Resilience"
    ],
    "fields": [
-    "photogrammetry",
     "city-bim"
    ],
    "rank": {
-    "photogrammetry": 17,
-    "city-bim": 1
+    "city-bim": 2
    },
    "recent": {
-    "photogrammetry": 170,
-    "city-bim": 291
+    "city-bim": 278
    },
    "collab": [
     {
@@ -7536,13 +7430,111 @@
    "department": "GRID, School of Built Environment"
   },
   {
+   "id": "A5109972324",
+   "name": "Peter J. M. van Oosterom",
+   "orcid": "https://orcid.org/0000-0003-3874-4737",
+   "institution": "Delft University of Technology",
+   "country": "NL",
+   "h_index": 50,
+   "cited_by": 11258,
+   "works": 659,
+   "expertise": [
+    "3D Modeling in Geospatial Applications",
+    "Geographic Information Systems Studies",
+    "Data Management and Algorithms",
+    "3D Surveying and Cultural Heritage",
+    "Land Use and Management"
+   ],
+   "fields": [
+    "city-bim"
+   ],
+   "rank": {
+    "city-bim": 10
+   },
+   "recent": {
+    "city-bim": 117
+   },
+   "collab": [
+    {
+     "id": "A5003492819",
+     "name": "C. Lemmen",
+     "n": 54
+    },
+    {
+     "id": "A5061535662",
+     "name": "Eftychia Kalogianni",
+     "n": 35
+    },
+    {
+     "id": "A5010192424",
+     "name": "Martijn Meijers",
+     "n": 34
+    },
+    {
+     "id": "A5002486470",
+     "name": "Abdullah Kara",
+     "n": 30
+    },
+    {
+     "id": "A5073180350",
+     "name": "Efi Dimopoulou",
+     "n": 28
+    },
+    {
+     "id": "A5031875443",
+     "name": "E. Verbree",
+     "n": 27
+    },
+    {
+     "id": "A5111927328",
+     "name": "R. J. Thompson",
+     "n": 22
+    },
+    {
+     "id": "A5014080291",
+     "name": "Sisi Zlatanova",
+     "n": 21
+    },
+    {
+     "id": "A5108708396",
+     "name": "Abdullah Alattas",
+     "n": 16
+    },
+    {
+     "id": "A5008945180",
+     "name": "Agung Indrajit",
+     "n": 15
+    },
+    {
+     "id": "A5032313309",
+     "name": "Volkan Çağdaş",
+     "n": 14
+    },
+    {
+     "id": "A5024423181",
+     "name": "Erik Stubkjær",
+     "n": 12
+    },
+    {
+     "id": "A5026584377",
+     "name": "Haicheng Liu",
+     "n": 11
+    },
+    {
+     "id": "A5044865118",
+     "name": "Ümit Işıkdağ",
+     "n": 11
+    }
+   ]
+  },
+  {
    "id": "A5010833142",
    "name": "Eija Honkavaara",
    "orcid": "https://orcid.org/0000-0002-7236-2145",
    "institution": "Finnish Geospatial Research Institute",
    "country": "FI",
    "h_index": 49,
-   "cited_by": 10357,
+   "cited_by": 10437,
    "works": 285,
    "expertise": [
     "Remote Sensing and LiDAR Applications",
@@ -7555,10 +7547,10 @@
     "photogrammetry"
    ],
    "rank": {
-    "photogrammetry": 6
+    "photogrammetry": 7
    },
    "recent": {
-    "photogrammetry": 261
+    "photogrammetry": 211
    },
    "collab": [
     {
@@ -7624,7 +7616,7 @@
     {
      "id": "A5061837252",
      "name": "Markus Holopainen",
-     "n": 20
+     "n": 21
     },
     {
      "id": "A5013945451",
@@ -7642,8 +7634,8 @@
    "institution": "GFZ Helmholtz Centre for Geosciences",
    "country": "DE",
    "h_index": 49,
-   "cited_by": 7849,
-   "works": 459,
+   "cited_by": 7917,
+   "works": 458,
    "expertise": [
     "Synthetic Aperture Radar (SAR) Applications and Techniques",
     "earthquake and tectonic studies",
@@ -7655,10 +7647,10 @@
     "sar"
    ],
    "rank": {
-    "sar": 6
+    "sar": 7
    },
    "recent": {
-    "sar": 338
+    "sar": 337
    },
    "collab": [
     {
@@ -7722,13 +7714,13 @@
      "n": 12
     },
     {
-     "id": "A5031879118",
-     "name": "Bahman Akbari",
+     "id": "A5041177917",
+     "name": "Andreas Piter",
      "n": 11
     },
     {
-     "id": "A5041177917",
-     "name": "Andreas Piter",
+     "id": "A5081444990",
+     "name": "Simon Plank",
      "n": 11
     }
    ],
@@ -7749,9 +7741,9 @@
    "orcid": "https://orcid.org/0000-0002-5624-3410",
    "institution": "University of Bern",
    "country": "CH",
-   "h_index": 48,
-   "cited_by": 7968,
-   "works": 595,
+   "h_index": 49,
+   "cited_by": 8014,
+   "works": 599,
    "expertise": [
     "GNSS positioning and interference",
     "Geophysics and Gravity Measurements",
@@ -7766,7 +7758,7 @@
     "geodesy": 9
    },
    "recent": {
-    "geodesy": 219
+    "geodesy": 215
    },
    "collab": [
     {
@@ -7777,17 +7769,17 @@
     {
      "id": "A5012265681",
      "name": "Rolf Dach",
-     "n": 87
+     "n": 89
     },
     {
      "id": "A5051337374",
      "name": "Daniel Arnold",
-     "n": 54
+     "n": 56
     },
     {
      "id": "A5001000638",
      "name": "Martin Lasser",
-     "n": 48
+     "n": 50
     },
     {
      "id": "A5087463864",
@@ -7848,7 +7840,7 @@
    "institution": "Wuhan University",
    "country": "CN",
    "h_index": 47,
-   "cited_by": 8122,
+   "cited_by": 8166,
    "works": 328,
    "expertise": [
     "GNSS positioning and interference",
@@ -7861,10 +7853,10 @@
     "geodesy"
    ],
    "rank": {
-    "geodesy": 16
+    "geodesy": 17
    },
    "recent": {
-    "geodesy": 165
+    "geodesy": 168
    },
    "collab": [
     {
@@ -7898,13 +7890,13 @@
      "n": 19
     },
     {
-     "id": "A5015880880",
-     "name": "Mohamed Freeshah",
-     "n": 16
-    },
-    {
      "id": "A5100338949",
      "name": "Hang Liu",
+     "n": 17
+    },
+    {
+     "id": "A5015880880",
+     "name": "Mohamed Freeshah",
      "n": 16
     },
     {
@@ -7946,7 +7938,7 @@
    "institution": "Central South University",
    "country": "CN",
    "h_index": 46,
-   "cited_by": 8184,
+   "cited_by": 8220,
    "works": 620,
    "expertise": [
     "Synthetic Aperture Radar (SAR) Applications and Techniques",
@@ -7959,10 +7951,10 @@
     "sar"
    ],
    "rank": {
-    "sar": 7
+    "sar": 6
    },
    "recent": {
-    "sar": 347
+    "sar": 354
    },
    "collab": [
     {
@@ -8038,13 +8030,117 @@
    ]
   },
   {
+   "id": "A5059928575",
+   "name": "Roderik Lindenbergh",
+   "orcid": "https://orcid.org/0000-0001-8655-5266",
+   "institution": "Delft University of Technology",
+   "country": "NL",
+   "h_index": 45,
+   "cited_by": 6234,
+   "works": 321,
+   "expertise": [
+    "3D Surveying and Cultural Heritage",
+    "Remote Sensing and LiDAR Applications",
+    "Coastal and Marine Dynamics",
+    "Geodetic Measurements and Engineering Structures",
+    "Cryospheric studies and observations"
+   ],
+   "fields": [
+    "lidar"
+   ],
+   "rank": {
+    "lidar": 17
+   },
+   "recent": {
+    "lidar": 276
+   },
+   "collab": [
+    {
+     "id": "A5013825187",
+     "name": "Sander E. Vos",
+     "n": 26
+    },
+    {
+     "id": "A5055284896",
+     "name": "Katharina Anders",
+     "n": 18
+    },
+    {
+     "id": "A5073592854",
+     "name": "Bernhard Höfle",
+     "n": 18
+    },
+    {
+     "id": "A5071467252",
+     "name": "Linh Truong‐Hong",
+     "n": 16
+    },
+    {
+     "id": "A5055238227",
+     "name": "Mieke Kuschnerus",
+     "n": 15
+    },
+    {
+     "id": "A5056146313",
+     "name": "Adriaan van Natijne",
+     "n": 15
+    },
+    {
+     "id": "A5071094661",
+     "name": "Massimo Menenti",
+     "n": 15
+    },
+    {
+     "id": "A5024638941",
+     "name": "Daan Cornelis Hulskemper",
+     "n": 14
+    },
+    {
+     "id": "A5073109128",
+     "name": "Thomas Zieher",
+     "n": 12
+    },
+    {
+     "id": "A5091080773",
+     "name": "Martin Rutzinger",
+     "n": 12
+    },
+    {
+     "id": "A5047838903",
+     "name": "Sierd de Vries",
+     "n": 11
+    },
+    {
+     "id": "A5017869669",
+     "name": "Felix Dahle",
+     "n": 10
+    },
+    {
+     "id": "A5035230077",
+     "name": "Bert Wouters",
+     "n": 10
+    },
+    {
+     "id": "A5043706379",
+     "name": "José A. Á. Antolínez",
+     "n": 10
+    }
+   ],
+   "links": [
+    {
+     "name": "Delft University of Technology profile p",
+     "url": "https://research.tudelft.nl/en/persons/273ddb1b-3fcd-4235-a68f-580645bb9252"
+    }
+   ]
+  },
+  {
    "id": "A5072289333",
    "name": "Yibin Yao",
    "orcid": "https://orcid.org/0000-0002-7723-4601",
    "institution": "Wuhan University",
    "country": "CN",
    "h_index": 45,
-   "cited_by": 7528,
+   "cited_by": 7595,
    "works": 419,
    "expertise": [
     "GNSS positioning and interference",
@@ -8060,7 +8156,7 @@
     "geodesy": 6
    },
    "recent": {
-    "geodesy": 244
+    "geodesy": 258
    },
    "collab": [
     {
@@ -8136,14 +8232,120 @@
    ]
   },
   {
+   "id": "A5013877845",
+   "name": "Manuel Hernández Pajares",
+   "orcid": "https://orcid.org/0000-0002-9687-5850",
+   "institution": "Universitat Politècnica de Catalunya",
+   "country": "ES",
+   "h_index": 45,
+   "cited_by": 9216,
+   "works": 486,
+   "expertise": [
+    "GNSS positioning and interference",
+    "Ionosphere and magnetosphere dynamics",
+    "Earthquake Detection and Analysis",
+    "Statistical and numerical algorithms",
+    "Solar and Space Plasma Dynamics"
+   ],
+   "fields": [
+    "geodesy"
+   ],
+   "rank": {
+    "geodesy": 11
+   },
+   "recent": {
+    "geodesy": 207
+   },
+   "collab": [
+    {
+     "id": "A5075167104",
+     "name": "Alberto Garcıa Rigo",
+     "n": 61
+    },
+    {
+     "id": "A5100763889",
+     "name": "Heng Yang",
+     "n": 37
+    },
+    {
+     "id": "A5073570252",
+     "name": "Andrzej Krankowski",
+     "n": 35
+    },
+    {
+     "id": "A5012706591",
+     "name": "Enric Monte",
+     "n": 33
+    },
+    {
+     "id": "A5042065508",
+     "name": "Germán Olivares",
+     "n": 30
+    },
+    {
+     "id": "A5064723557",
+     "name": "David Roma-Dollase",
+     "n": 30
+    },
+    {
+     "id": "A5004881373",
+     "name": "Haixia Lyu",
+     "n": 24
+    },
+    {
+     "id": "A5077415248",
+     "name": "Victoria Graffigna",
+     "n": 24
+    },
+    {
+     "id": "A5027543111",
+     "name": "Fabricio S. Prol",
+     "n": 22
+    },
+    {
+     "id": "A5007297267",
+     "name": "Raül Orús Pérez",
+     "n": 21
+    },
+    {
+     "id": "A5045434933",
+     "name": "Mainul Hoque",
+     "n": 19
+    },
+    {
+     "id": "A5058104485",
+     "name": "Adam Froń",
+     "n": 19
+    },
+    {
+     "id": "A5026743856",
+     "name": "Ivan Galkin",
+     "n": 18
+    },
+    {
+     "id": "A5004619366",
+     "name": "Zishen Li",
+     "n": 17
+    }
+   ],
+   "position": "Full Tenured Professor",
+   "department": "Mathematics",
+   "links": [
+    {
+     "name": "Scholar Google personal web site",
+     "url": "https://scholar.google.com/citations?user=Tm-DcsMAAAAJ&hl=en"
+    }
+   ]
+  },
+  {
    "id": "A5100631497",
    "name": "Mingsheng Liao",
    "orcid": "https://orcid.org/0000-0001-9556-4287",
    "institution": "Wuhan University",
    "country": "CN",
    "h_index": 44,
-   "cited_by": 6235,
-   "works": 375,
+   "cited_by": 6262,
+   "works": 376,
    "expertise": [
     "Synthetic Aperture Radar (SAR) Applications and Techniques",
     "Advanced SAR Imaging Techniques",
@@ -8155,10 +8357,10 @@
     "sar"
    ],
    "rank": {
-    "sar": 9
+    "sar": 10
    },
    "recent": {
-    "sar": 324
+    "sar": 328
    },
    "collab": [
     {
@@ -8169,7 +8371,7 @@
     {
      "id": "A5006999481",
      "name": "Jie Dong",
-     "n": 44
+     "n": 45
     },
     {
      "id": "A5018350056",
@@ -8207,19 +8409,19 @@
      "n": 12
     },
     {
+     "id": "A5100618836",
+     "name": "Yian Wang",
+     "n": 12
+    },
+    {
      "id": "A5037163470",
      "name": "Yanghai Yu",
      "n": 11
     },
     {
-     "id": "A5100618836",
-     "name": "Yian Wang",
-     "n": 11
-    },
-    {
      "id": "A5059188698",
      "name": "Guangcai Feng",
-     "n": 10
+     "n": 11
     },
     {
      "id": "A5101711548",
@@ -8242,7 +8444,7 @@
    "institution": "Centre Tecnologic de Telecomunicacions de Catalunya",
    "country": "ES",
    "h_index": 44,
-   "cited_by": 8802,
+   "cited_by": 8841,
    "works": 331,
    "expertise": [
     "Synthetic Aperture Radar (SAR) Applications and Techniques",
@@ -8277,14 +8479,14 @@
      "n": 57
     },
     {
-     "id": "A5071188889",
-     "name": "Bruno Crippa",
+     "id": "A5030842929",
+     "name": "Guido Luzi",
      "n": 34
     },
     {
-     "id": "A5030842929",
-     "name": "Guido Luzi",
-     "n": 33
+     "id": "A5071188889",
+     "name": "Bruno Crippa",
+     "n": 34
     },
     {
      "id": "A5070700949",
@@ -8294,7 +8496,12 @@
     {
      "id": "A5020556097",
      "name": "José A. Navarro",
-     "n": 22
+     "n": 23
+    },
+    {
+     "id": "A5016509920",
+     "name": "Lorenzo Solari",
+     "n": 18
     },
     {
      "id": "A5109366762",
@@ -8325,11 +8532,6 @@
      "id": "A5010725046",
      "name": "Saeedeh Shahbazi",
      "n": 14
-    },
-    {
-     "id": "A5016509920",
-     "name": "L. Solari",
-     "n": 12
     }
    ],
    "position": "Head of Geomatics Division",
@@ -8342,8 +8544,8 @@
    "institution": "Wuhan University",
    "country": "CN",
    "h_index": 44,
-   "cited_by": 7548,
-   "works": 280,
+   "cited_by": 7583,
+   "works": 281,
    "expertise": [
     "GNSS positioning and interference",
     "Statistical and numerical algorithms",
@@ -8358,7 +8560,7 @@
     "geodesy": 8
    },
    "recent": {
-    "geodesy": 240
+    "geodesy": 243
    },
    "collab": [
     {
@@ -8412,6 +8614,11 @@
      "n": 15
     },
     {
+     "id": "A5025289069",
+     "name": "Min Li",
+     "n": 14
+    },
+    {
      "id": "A5101659974",
      "name": "Na Wei",
      "n": 14
@@ -8420,11 +8627,6 @@
      "id": "A5103168260",
      "name": "Xiang Guo",
      "n": 14
-    },
-    {
-     "id": "A5025289069",
-     "name": "Min Li",
-     "n": 13
     },
     {
      "id": "A5104268367",
@@ -8436,120 +8638,14 @@
    "department": "GNSS Research Center"
   },
   {
-   "id": "A5013877845",
-   "name": "Manuel Hernández Pajares",
-   "orcid": "https://orcid.org/0000-0002-9687-5850",
-   "institution": "Universitat Politècnica de Catalunya",
-   "country": "ES",
-   "h_index": 44,
-   "cited_by": 9152,
-   "works": 487,
-   "expertise": [
-    "GNSS positioning and interference",
-    "Ionosphere and magnetosphere dynamics",
-    "Earthquake Detection and Analysis",
-    "Statistical and numerical algorithms",
-    "Solar and Space Plasma Dynamics"
-   ],
-   "fields": [
-    "geodesy"
-   ],
-   "rank": {
-    "geodesy": 11
-   },
-   "recent": {
-    "geodesy": 202
-   },
-   "collab": [
-    {
-     "id": "A5075167104",
-     "name": "Alberto Garcıa Rigo",
-     "n": 61
-    },
-    {
-     "id": "A5100763889",
-     "name": "Heng Yang",
-     "n": 36
-    },
-    {
-     "id": "A5073570252",
-     "name": "Andrzej Krankowski",
-     "n": 34
-    },
-    {
-     "id": "A5012706591",
-     "name": "Enric Monte",
-     "n": 33
-    },
-    {
-     "id": "A5042065508",
-     "name": "Germán Olivares",
-     "n": 30
-    },
-    {
-     "id": "A5064723557",
-     "name": "David Roma-Dollase",
-     "n": 30
-    },
-    {
-     "id": "A5004881373",
-     "name": "Haixia Lyu",
-     "n": 24
-    },
-    {
-     "id": "A5077415248",
-     "name": "Victoria Graffigna",
-     "n": 24
-    },
-    {
-     "id": "A5027543111",
-     "name": "Fabricio S. Prol",
-     "n": 22
-    },
-    {
-     "id": "A5007297267",
-     "name": "Raül Orús Pérez",
-     "n": 21
-    },
-    {
-     "id": "A5045434933",
-     "name": "Mainul Hoque",
-     "n": 19
-    },
-    {
-     "id": "A5026743856",
-     "name": "Ivan Galkin",
-     "n": 18
-    },
-    {
-     "id": "A5058104485",
-     "name": "Adam Froń",
-     "n": 18
-    },
-    {
-     "id": "A5004619366",
-     "name": "Zishen Li",
-     "n": 17
-    }
-   ],
-   "position": "Full Tenured Professor",
-   "department": "Mathematics",
-   "links": [
-    {
-     "name": "Scholar Google personal web site",
-     "url": "https://scholar.google.com/citations?user=Tm-DcsMAAAAJ&hl=en"
-    }
-   ]
-  },
-  {
    "id": "A5013633154",
    "name": "Francesco Nex",
    "orcid": "https://orcid.org/0000-0002-5712-6902",
    "institution": "International Institute for Geo-Information Science and Earth Observation",
    "country": "NL",
-   "h_index": 42,
-   "cited_by": 11823,
-   "works": 198,
+   "h_index": 43,
+   "cited_by": 11942,
+   "works": 199,
    "expertise": [
     "3D Surveying and Cultural Heritage",
     "Satellite Image Processing and Photogrammetry",
@@ -8564,7 +8660,7 @@
     "photogrammetry": 10
    },
    "recent": {
-    "photogrammetry": 217
+    "photogrammetry": 211
    },
    "collab": [
     {
@@ -8652,7 +8748,7 @@
    "institution": "Institut National des Sciences Appliquées de Strasbourg",
    "country": "FR",
    "h_index": 42,
-   "cited_by": 7167,
+   "cited_by": 7244,
    "works": 369,
    "expertise": [
     "3D Surveying and Cultural Heritage",
@@ -8665,10 +8761,10 @@
     "photogrammetry"
    ],
    "rank": {
-    "photogrammetry": 14
+    "photogrammetry": 12
    },
    "recent": {
-    "photogrammetry": 200
+    "photogrammetry": 202
    },
    "collab": [
     {
@@ -8750,7 +8846,7 @@
    "institution": "Innovation Academy for Precision Measurement Science and Technology, CAS",
    "country": "CN",
    "h_index": 42,
-   "cited_by": 6402,
+   "cited_by": 6433,
    "works": 229,
    "expertise": [
     "GNSS positioning and interference",
@@ -8766,7 +8862,7 @@
     "geodesy": 12
    },
    "recent": {
-    "geodesy": 203
+    "geodesy": 207
    },
    "collab": [
     {
@@ -8848,7 +8944,7 @@
    "institution": "Centre Tecnologic de Telecomunicacions de Catalunya",
    "country": "ES",
    "h_index": 41,
-   "cited_by": 7473,
+   "cited_by": 7501,
    "works": 303,
    "expertise": [
     "Synthetic Aperture Radar (SAR) Applications and Techniques",
@@ -8861,7 +8957,7 @@
     "sar"
    ],
    "rank": {
-    "sar": 16
+    "sar": 15
    },
    "recent": {
     "sar": 302
@@ -8933,9 +9029,9 @@
      "n": 23
     },
     {
-     "id": "A5020556097",
-     "name": "José A. Navarro",
-     "n": 18
+     "id": "A5016509920",
+     "name": "Lorenzo Solari",
+     "n": 22
     }
    ],
    "position": "Senior Researcher",
@@ -8954,7 +9050,7 @@
    "institution": "Technical University of Munich",
    "country": "DE",
    "h_index": 41,
-   "cited_by": 6944,
+   "cited_by": 7009,
    "works": 257,
    "expertise": [
     "3D Modeling in Geospatial Applications",
@@ -8970,7 +9066,7 @@
     "city-bim": 5
    },
    "recent": {
-    "city-bim": 220
+    "city-bim": 216
    },
    "collab": [
     {
@@ -9068,7 +9164,7 @@
    "institution": "Delft University of Technology",
    "country": "NL",
    "h_index": 41,
-   "cited_by": 7417,
+   "cited_by": 7528,
    "works": 187,
    "expertise": [
     "3D Modeling in Geospatial Applications",
@@ -9084,7 +9180,7 @@
     "city-bim": 9
    },
    "recent": {
-    "city-bim": 128
+    "city-bim": 134
    },
    "collab": [
     {
@@ -9176,14 +9272,114 @@
    ]
   },
   {
+   "id": "A5067826216",
+   "name": "Chaoying Zhao",
+   "orcid": "https://orcid.org/0000-0002-5730-9602",
+   "institution": "Chang'an University",
+   "country": "CN",
+   "h_index": 38,
+   "cited_by": 5213,
+   "works": 199,
+   "expertise": [
+    "Synthetic Aperture Radar (SAR) Applications and Techniques",
+    "Landslides and related hazards",
+    "Soil Moisture and Remote Sensing",
+    "earthquake and tectonic studies",
+    "Earthquake Detection and Analysis"
+   ],
+   "fields": [
+    "sar"
+   ],
+   "rank": {
+    "sar": 9
+   },
+   "recent": {
+    "sar": 355
+   },
+   "collab": [
+    {
+     "id": "A5010436195",
+     "name": "Zhong Lu",
+     "n": 48
+    },
+    {
+     "id": "A5100609819",
+     "name": "Qin Zhang",
+     "n": 48
+    },
+    {
+     "id": "A5029123372",
+     "name": "Baohang Wang",
+     "n": 31
+    },
+    {
+     "id": "A5108690778",
+     "name": "Chengsheng Yang",
+     "n": 31
+    },
+    {
+     "id": "A5068274693",
+     "name": "Xiaojie Liu",
+     "n": 26
+    },
+    {
+     "id": "A5106406596",
+     "name": "Guang-Rong Li",
+     "n": 20
+    },
+    {
+     "id": "A5030223441",
+     "name": "Liquan Chen",
+     "n": 15
+    },
+    {
+     "id": "A5037778561",
+     "name": "Wu Zhu",
+     "n": 15
+    },
+    {
+     "id": "A5103166386",
+     "name": "Hengyi Chen",
+     "n": 15
+    },
+    {
+     "id": "A5047360636",
+     "name": "Jianqi Lou",
+     "n": 13
+    },
+    {
+     "id": "A5112151724",
+     "name": "Ya Kang",
+     "n": 13
+    },
+    {
+     "id": "A5051677194",
+     "name": "Liye Yang",
+     "n": 12
+    },
+    {
+     "id": "A5007427445",
+     "name": "Zhenhong Li",
+     "n": 11
+    },
+    {
+     "id": "A5055352931",
+     "name": "Roberto Tomás",
+     "n": 11
+    }
+   ],
+   "position": "Professor",
+   "department": "School of Geological Engineering and Geomatics"
+  },
+  {
    "id": "A5024347284",
    "name": "Fabio Menna",
    "orcid": "https://orcid.org/0000-0002-5365-8813",
    "institution": "Parthenope University of Naples",
    "country": "IT",
    "h_index": 37,
-   "cited_by": 5743,
-   "works": 150,
+   "cited_by": 5781,
+   "works": 149,
    "expertise": [
     "3D Surveying and Cultural Heritage",
     "Satellite Image Processing and Photogrammetry",
@@ -9195,7 +9391,7 @@
     "photogrammetry"
    ],
    "rank": {
-    "photogrammetry": 15
+    "photogrammetry": 13
    },
    "recent": {
     "photogrammetry": 207
@@ -9282,7 +9478,7 @@
    "institution": "The Ohio State University",
    "country": "US",
    "h_index": 37,
-   "cited_by": 5893,
+   "cited_by": 5975,
    "works": 195,
    "expertise": [
     "3D Surveying and Cultural Heritage",
@@ -9295,10 +9491,10 @@
     "photogrammetry"
    ],
    "rank": {
-    "photogrammetry": 16
+    "photogrammetry": 15
    },
    "recent": {
-    "photogrammetry": 207
+    "photogrammetry": 203
    },
    "collab": [
     {
@@ -9322,14 +9518,14 @@
      "n": 14
     },
     {
-     "id": "A5025841679",
-     "name": "Fabio Remondino",
+     "id": "A5001114751",
+     "name": "Changlin Xiao",
      "n": 13
     },
     {
-     "id": "A5001114751",
-     "name": "Changlin Xiao",
-     "n": 12
+     "id": "A5025841679",
+     "name": "Fabio Remondino",
+     "n": 13
     },
     {
      "id": "A5036203586",
@@ -9376,114 +9572,14 @@
    "department": ""
   },
   {
-   "id": "A5067826216",
-   "name": "Chaoying Zhao",
-   "orcid": "https://orcid.org/0000-0002-5730-9602",
-   "institution": "Chang'an University",
-   "country": "CN",
-   "h_index": 37,
-   "cited_by": 5180,
-   "works": 198,
-   "expertise": [
-    "Synthetic Aperture Radar (SAR) Applications and Techniques",
-    "Landslides and related hazards",
-    "Soil Moisture and Remote Sensing",
-    "earthquake and tectonic studies",
-    "Earthquake Detection and Analysis"
-   ],
-   "fields": [
-    "sar"
-   ],
-   "rank": {
-    "sar": 11
-   },
-   "recent": {
-    "sar": 345
-   },
-   "collab": [
-    {
-     "id": "A5010436195",
-     "name": "Zhong Lu",
-     "n": 48
-    },
-    {
-     "id": "A5100609819",
-     "name": "Qin Zhang",
-     "n": 48
-    },
-    {
-     "id": "A5029123372",
-     "name": "Baohang Wang",
-     "n": 31
-    },
-    {
-     "id": "A5108690778",
-     "name": "Chengsheng Yang",
-     "n": 31
-    },
-    {
-     "id": "A5068274693",
-     "name": "Xiaojie Liu",
-     "n": 26
-    },
-    {
-     "id": "A5106406596",
-     "name": "Guang-Rong Li",
-     "n": 20
-    },
-    {
-     "id": "A5030223441",
-     "name": "Liquan Chen",
-     "n": 15
-    },
-    {
-     "id": "A5037778561",
-     "name": "Wu Zhu",
-     "n": 15
-    },
-    {
-     "id": "A5103166386",
-     "name": "Hengyi Chen",
-     "n": 14
-    },
-    {
-     "id": "A5112151724",
-     "name": "Ya Kang",
-     "n": 13
-    },
-    {
-     "id": "A5047360636",
-     "name": "Jianqi Lou",
-     "n": 12
-    },
-    {
-     "id": "A5051677194",
-     "name": "Liye Yang",
-     "n": 12
-    },
-    {
-     "id": "A5007427445",
-     "name": "Zhenhong Li",
-     "n": 11
-    },
-    {
-     "id": "A5055352931",
-     "name": "Roberto Tomás",
-     "n": 11
-    }
-   ],
-   "position": "Professor",
-   "department": "School of Geological Engineering and Geomatics"
-  },
-  {
    "id": "A5018958751",
    "name": "Polina Lemenkova",
    "orcid": "https://orcid.org/0000-0002-5759-1089",
    "institution": "Université d'Orléans",
    "country": "FR",
    "h_index": 36,
-   "cited_by": 4515,
-   "works": 715,
+   "cited_by": 4488,
+   "works": 714,
    "expertise": [
     "Geological and Geophysical Studies",
     "Remote Sensing and Land Use",
@@ -9500,8 +9596,8 @@
     "geoinformatics": 6
    },
    "recent": {
-    "geodesy": 215,
-    "geoinformatics": 638
+    "geodesy": 218,
+    "geoinformatics": 636
    },
    "collab": [
     {
@@ -9517,7 +9613,7 @@
     {
      "id": "A5084951002",
      "name": "Abdullah Can Zülfikar",
-     "n": 7
+     "n": 8
     },
     {
      "id": "A5000553406",
@@ -9545,11 +9641,6 @@
      "n": 1
     },
     {
-     "id": "A5007622910",
-     "name": "Mirnes Bojić",
-     "n": 1
-    },
-    {
      "id": "A5011869411",
      "name": "Marine De Carlo",
      "n": 1
@@ -9565,13 +9656,18 @@
      "n": 1
     },
     {
-     "id": "A5019364350",
-     "name": "Mithad Kozličić",
+     "id": "A5025101009",
+     "name": "Daniele Castagneri",
      "n": 1
     },
     {
-     "id": "A5025101009",
-     "name": "Daniele Castagneri",
+     "id": "A5031523852",
+     "name": "Alessio Collalti",
+     "n": 1
+    },
+    {
+     "id": "A5035855887",
+     "name": "Honew Shwe",
      "n": 1
     }
    ],
@@ -9593,14 +9689,120 @@
    ]
   },
   {
+   "id": "A5055469319",
+   "name": "Krzysztof Sośnica",
+   "orcid": "https://orcid.org/0000-0001-6181-1307",
+   "institution": "Wrocław University of Environmental and Life Sciences",
+   "country": "PL",
+   "h_index": 35,
+   "cited_by": 3697,
+   "works": 374,
+   "expertise": [
+    "GNSS positioning and interference",
+    "Geophysics and Gravity Measurements",
+    "Statistical and numerical algorithms",
+    "Space Satellite Systems and Control",
+    "Geophysics and Sensor Technology"
+   ],
+   "fields": [
+    "geodesy"
+   ],
+   "rank": {
+    "geodesy": 5
+   },
+   "recent": {
+    "geodesy": 299
+   },
+   "collab": [
+    {
+     "id": "A5049804504",
+     "name": "Radosław Zajdel",
+     "n": 93
+    },
+    {
+     "id": "A5055460479",
+     "name": "Grzegorz Bury",
+     "n": 53
+    },
+    {
+     "id": "A5039835642",
+     "name": "Dariusz Strugarek",
+     "n": 33
+    },
+    {
+     "id": "A5063966698",
+     "name": "Kamil Kaźmierski",
+     "n": 29
+    },
+    {
+     "id": "A5072456620",
+     "name": "Adrian Jäggi",
+     "n": 24
+    },
+    {
+     "id": "A5008442022",
+     "name": "Filip Gałdyn",
+     "n": 22
+    },
+    {
+     "id": "A5000918888",
+     "name": "Marcin Mikoś",
+     "n": 18
+    },
+    {
+     "id": "A5027451219",
+     "name": "Mateusz Drożdżewski",
+     "n": 17
+    },
+    {
+     "id": "A5017474258",
+     "name": "Tomasz Kur",
+     "n": 16
+    },
+    {
+     "id": "A5004149770",
+     "name": "Adrian Nowak",
+     "n": 14
+    },
+    {
+     "id": "A5059022601",
+     "name": "Tomasz Hadaś",
+     "n": 14
+    },
+    {
+     "id": "A5012265681",
+     "name": "Rolf Dach",
+     "n": 13
+    },
+    {
+     "id": "A5029937101",
+     "name": "Joanna Najder",
+     "n": 13
+    },
+    {
+     "id": "A5070287209",
+     "name": "A. Fienga",
+     "n": 11
+    }
+   ],
+   "position": "President of the Discipline Council for Civil Engineering and Transport",
+   "department": "Institute of Geodesy and Geoinformatics",
+   "links": [
+    {
+     "name": "SpaceOS",
+     "url": "https://spaceos.igig.upwr.edu.pl/"
+    }
+   ]
+  },
+  {
    "id": "A5019208828",
    "name": "Weiping Jiang",
    "orcid": "https://orcid.org/0000-0002-3267-9682",
    "institution": "Wuhan University",
    "country": "CN",
    "h_index": 35,
-   "cited_by": 4756,
-   "works": 289,
+   "cited_by": 4784,
+   "works": 290,
    "expertise": [
     "GNSS positioning and interference",
     "Geophysics and Gravity Measurements",
@@ -9612,10 +9814,10 @@
     "geodesy"
    ],
    "rank": {
-    "geodesy": 17
+    "geodesy": 18
    },
    "recent": {
-    "geodesy": 191
+    "geodesy": 192
    },
    "collab": [
     {
@@ -9691,120 +9893,14 @@
    ]
   },
   {
-   "id": "A5055469319",
-   "name": "Krzysztof Sośnica",
-   "orcid": "https://orcid.org/0000-0001-6181-1307",
-   "institution": "Wrocław University of Environmental and Life Sciences",
-   "country": "PL",
-   "h_index": 34,
-   "cited_by": 3663,
-   "works": 373,
-   "expertise": [
-    "GNSS positioning and interference",
-    "Geophysics and Gravity Measurements",
-    "Statistical and numerical algorithms",
-    "Space Satellite Systems and Control",
-    "Geophysics and Sensor Technology"
-   ],
-   "fields": [
-    "geodesy"
-   ],
-   "rank": {
-    "geodesy": 5
-   },
-   "recent": {
-    "geodesy": 294
-   },
-   "collab": [
-    {
-     "id": "A5049804504",
-     "name": "Radosław Zajdel",
-     "n": 91
-    },
-    {
-     "id": "A5055460479",
-     "name": "Grzegorz Bury",
-     "n": 53
-    },
-    {
-     "id": "A5039835642",
-     "name": "Dariusz Strugarek",
-     "n": 33
-    },
-    {
-     "id": "A5063966698",
-     "name": "Kamil Kaźmierski",
-     "n": 28
-    },
-    {
-     "id": "A5072456620",
-     "name": "Adrian Jäggi",
-     "n": 24
-    },
-    {
-     "id": "A5008442022",
-     "name": "Filip Gałdyn",
-     "n": 21
-    },
-    {
-     "id": "A5027451219",
-     "name": "Mateusz Drożdżewski",
-     "n": 17
-    },
-    {
-     "id": "A5000918888",
-     "name": "Marcin Mikoś",
-     "n": 16
-    },
-    {
-     "id": "A5017474258",
-     "name": "Tomasz Kur",
-     "n": 16
-    },
-    {
-     "id": "A5004149770",
-     "name": "Adrian Nowak",
-     "n": 14
-    },
-    {
-     "id": "A5059022601",
-     "name": "Tomasz Hadaś",
-     "n": 14
-    },
-    {
-     "id": "A5012265681",
-     "name": "Rolf Dach",
-     "n": 13
-    },
-    {
-     "id": "A5029937101",
-     "name": "Joanna Najder",
-     "n": 13
-    },
-    {
-     "id": "A5070287209",
-     "name": "A. Fienga",
-     "n": 11
-    }
-   ],
-   "position": "President of the Discipline Council for Civil Engineering and Transport",
-   "department": "Institute of Geodesy and Geoinformatics",
-   "links": [
-    {
-     "name": "SpaceOS",
-     "url": "https://spaceos.igig.upwr.edu.pl/"
-    }
-   ]
-  },
-  {
    "id": "A5047595231",
    "name": "Filiberto Chiabrando",
    "orcid": "https://orcid.org/0000-0002-4982-5236",
    "institution": "Politecnico di Torino",
    "country": "IT",
    "h_index": 33,
-   "cited_by": 4263,
-   "works": 330,
+   "cited_by": 4315,
+   "works": 332,
    "expertise": [
     "3D Surveying and Cultural Heritage",
     "Geodetic Measurements and Engineering Structures",
@@ -9816,7 +9912,7 @@
     "photogrammetry"
    ],
    "rank": {
-    "photogrammetry": 7
+    "photogrammetry": 6
    },
    "recent": {
     "photogrammetry": 298
@@ -9909,7 +10005,7 @@
    "institution": "Politecnico di Torino",
    "country": "IT",
    "h_index": 33,
-   "cited_by": 4682,
+   "cited_by": 4720,
    "works": 379,
    "expertise": [
     "3D Surveying and Cultural Heritage",
@@ -9922,7 +10018,7 @@
     "photogrammetry"
    ],
    "rank": {
-    "photogrammetry": 13
+    "photogrammetry": 11
    },
    "recent": {
     "photogrammetry": 235
@@ -10019,7 +10115,7 @@
    "institution": "Politecnico di Milano",
    "country": "IT",
    "h_index": 31,
-   "cited_by": 4742,
+   "cited_by": 4793,
    "works": 467,
    "expertise": [
     "Geographic Information Systems Studies",
@@ -10035,7 +10131,7 @@
     "geoinformatics": 8
    },
    "recent": {
-    "geoinformatics": 377
+    "geoinformatics": 360
    },
    "collab": [
     {
@@ -10119,7 +10215,7 @@
    "institution": "International Institute for Geo-Information Science and Earth Observation",
    "country": "NL",
    "h_index": 30,
-   "cited_by": 2830,
+   "cited_by": 2886,
    "works": 171,
    "expertise": [
     "3D Modeling in Geospatial Applications",
@@ -10132,10 +10228,10 @@
     "city-bim"
    ],
    "rank": {
-    "city-bim": 12
+    "city-bim": 14
    },
    "recent": {
-    "city-bim": 138
+    "city-bim": 139
    },
    "collab": [
     {
@@ -10233,8 +10329,8 @@
    "institution": "Stuttgart Technical University of Applied Sciences",
    "country": "DE",
    "h_index": 29,
-   "cited_by": 3712,
-   "works": 222,
+   "cited_by": 3731,
+   "works": 221,
    "expertise": [
     "3D Modeling in Geospatial Applications",
     "Geographic Information Systems Studies",
@@ -10246,10 +10342,10 @@
     "city-bim"
    ],
    "rank": {
-    "city-bim": 11
+    "city-bim": 12
    },
    "recent": {
-    "city-bim": 144
+    "city-bim": 145
    },
    "collab": [
     {
@@ -10331,8 +10427,8 @@
    "institution": "University of Liège",
    "country": "BE",
    "h_index": 27,
-   "cited_by": 2776,
-   "works": 332,
+   "cited_by": 2801,
+   "works": 330,
    "expertise": [
     "3D Modeling in Geospatial Applications",
     "3D Surveying and Cultural Heritage",
@@ -10344,7 +10440,7 @@
     "city-bim"
    ],
    "rank": {
-    "city-bim": 13
+    "city-bim": 15
    },
    "recent": {
     "city-bim": 126
@@ -10429,8 +10525,8 @@
    "institution": "Delft University of Technology",
    "country": "NL",
    "h_index": 27,
-   "cited_by": 2357,
-   "works": 113,
+   "cited_by": 2397,
+   "works": 114,
    "expertise": [
     "3D Modeling in Geospatial Applications",
     "Geographic Information Systems Studies",
@@ -10442,10 +10538,10 @@
     "city-bim"
    ],
    "rank": {
-    "city-bim": 16
+    "city-bim": 17
    },
    "recent": {
-    "city-bim": 117
+    "city-bim": 121
    },
    "collab": [
     {
@@ -10523,13 +10619,123 @@
    "department": "3D Geoinformation"
   },
   {
+   "id": "A5032699264",
+   "name": "Arnadi Murtiyoso",
+   "orcid": "https://orcid.org/0000-0002-3310-8937",
+   "institution": "Institut National des Sciences Appliquées de Strasbourg",
+   "country": "FR",
+   "h_index": 25,
+   "cited_by": 2271,
+   "works": 112,
+   "expertise": [
+    "3D Surveying and Cultural Heritage",
+    "3D Shape Modeling and Analysis",
+    "3D Modeling in Geospatial Applications",
+    "Remote Sensing and LiDAR Applications",
+    "Image Processing and 3D Reconstruction"
+   ],
+   "fields": [
+    "photogrammetry"
+   ],
+   "rank": {
+    "photogrammetry": 18
+   },
+   "recent": {
+    "photogrammetry": 227
+   },
+   "collab": [
+    {
+     "id": "A5026452327",
+     "name": "Pierre Grussenmeyer",
+     "n": 45
+    },
+    {
+     "id": "A5005132838",
+     "name": "Deni Suwardhi",
+     "n": 24
+    },
+    {
+     "id": "A5047134145",
+     "name": "Verena Christiane Griess",
+     "n": 14
+    },
+    {
+     "id": "A5025841679",
+     "name": "Fabio Remondino",
+     "n": 11
+    },
+    {
+     "id": "A5065796714",
+     "name": "Tania Landes",
+     "n": 11
+    },
+    {
+     "id": "A5046086422",
+     "name": "Cyprien Raymi Fol",
+     "n": 10
+    },
+    {
+     "id": "A5081183599",
+     "name": "H. Macher",
+     "n": 8
+    },
+    {
+     "id": "A5078997789",
+     "name": "Niclas Börlin",
+     "n": 7
+    },
+    {
+     "id": "A5112403335",
+     "name": "Mathieu Koehl",
+     "n": 6
+    },
+    {
+     "id": "A5000940026",
+     "name": "Nataliia Rehush",
+     "n": 5
+    },
+    {
+     "id": "A5012242202",
+     "name": "Agung Budi Harto",
+     "n": 5
+    },
+    {
+     "id": "A5042817857",
+     "name": "Shafarina Wahyu Trisyanti",
+     "n": 5
+    },
+    {
+     "id": "A5070149104",
+     "name": "Syed Saad",
+     "n": 5
+    },
+    {
+     "id": "A5074607384",
+     "name": "Ratri Widyastuti",
+     "n": 5
+    }
+   ],
+   "position": "Junior Professor",
+   "department": "Surveying and Geomatics",
+   "links": [
+    {
+     "name": "Research group website",
+     "url": "https://form.ethz.ch/"
+    },
+    {
+     "name": "Personal website",
+     "url": "https://murtiad.github.io/"
+    }
+   ]
+  },
+  {
    "id": "A5073620727",
    "name": "Claire Ellul",
    "orcid": "https://orcid.org/0000-0002-9791-0259",
    "institution": "University College London",
    "country": "GB",
    "h_index": 24,
-   "cited_by": 2067,
+   "cited_by": 2102,
    "works": 163,
    "expertise": [
     "3D Modeling in Geospatial Applications",
@@ -10542,10 +10748,10 @@
     "city-bim"
    ],
    "rank": {
-    "city-bim": 17
+    "city-bim": 18
    },
    "recent": {
-    "city-bim": 122
+    "city-bim": 123
    },
    "collab": [
     {
@@ -10627,8 +10833,8 @@
    "institution": "Delft University of Technology",
    "country": "NL",
    "h_index": 21,
-   "cited_by": 1713,
-   "works": 133,
+   "cited_by": 1739,
+   "works": 132,
    "expertise": [
     "3D Modeling in Geospatial Applications",
     "3D Surveying and Cultural Heritage",
@@ -10640,7 +10846,7 @@
     "city-bim"
    ],
    "rank": {
-    "city-bim": 14
+    "city-bim": 16
    },
    "recent": {
     "city-bim": 138
