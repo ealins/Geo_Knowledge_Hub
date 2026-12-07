@@ -6799,6 +6799,10 @@
   "src": "city",
   "t": "2026-11-07T16:29:05.276Z"
  },
+ "city|technical university of munich|DE": {
+  "miss": true,
+  "t": "2026-12-07T03:15:35.266Z"
+ },
  "city|telde|ES": {
   "lat": 27.99243,
   "lon": -15.41915,
@@ -8354,6 +8358,14 @@
   "cc": "SE",
   "src": "ror",
   "t": "2026-11-05T00:35:58.504Z"
+ },
+ "ror|technical university of munich|DE": {
+  "lat": 48.13743,
+  "lon": 11.57549,
+  "city": "Munich",
+  "cc": "DE",
+  "src": "ror",
+  "t": "2026-12-07T03:15:35.264Z"
  },
  "ror|the university of alabama in huntsville|US": {
   "lat": 34.7304,
