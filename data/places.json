@@ -31,6 +31,14 @@
   "miss": true,
   "t": "2026-12-02T14:07:16.218Z"
  },
+ "city|a coruña|ES": {
+  "lat": 43.37135,
+  "lon": -8.396,
+  "city": "A Coruña",
+  "cc": "ES",
+  "src": "city",
+  "t": "2026-12-07T17:33:47.873Z"
+ },
  "city|aag.org|": {
   "miss": true,
   "t": "2026-12-03T02:07:04.421Z"
@@ -1046,6 +1054,14 @@
   "cc": "FR",
   "src": "city",
   "t": "2026-11-11T13:01:13.441Z"
+ },
+ "city|bretagne|FR": {
+  "lat": 47.59535,
+  "lon": 6.9977,
+  "city": "Bretagne",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-07T17:33:47.873Z"
  },
  "city|briar meadow|US": {
   "lat": 29.72967,
@@ -3587,6 +3603,10 @@
   "src": "city",
   "t": "2026-12-03T05:32:44.110Z"
  },
+ "city|jbphh|US": {
+  "miss": true,
+  "t": "2026-12-07T17:33:47.872Z"
+ },
  "city|jena|DE": {
   "lat": 50.92878,
   "lon": 11.5899,
@@ -3798,6 +3818,14 @@
   "cc": "CH",
   "src": "city",
   "t": "2026-11-19T05:11:26.609Z"
+ },
+ "city|küssnacht|CH": {
+  "lat": 47.08557,
+  "lon": 8.44206,
+  "city": "Küssnacht",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-07T17:33:48.211Z"
  },
  "city|l'union|FR": {
   "lat": 43.66042,
@@ -6614,6 +6642,14 @@
  "city|steenwijkerland|NL": {
   "miss": true,
   "t": "2026-12-03T16:07:03.739Z"
+ },
+ "city|steffisburg|CH": {
+  "lat": 46.77807,
+  "lon": 7.63249,
+  "city": "Steffisburg",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-07T17:33:47.870Z"
  },
  "city|stenungsund|": {
   "lat": 58.07046,
