@@ -227,6 +227,14 @@
   "src": "city",
   "t": "2026-11-11T13:01:18.990Z"
  },
+ "city|alpnach|CH": {
+  "lat": 46.94227,
+  "lon": 8.2718,
+  "city": "Alpnach",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-08T05:11:59.231Z"
+ },
  "city|alsfeld|DE": {
   "lat": 50.75185,
   "lon": 9.27082,
@@ -1333,7 +1341,7 @@
  },
  "city|canada place|CA": {
   "miss": true,
-  "t": "2026-12-01T05:11:27.169Z"
+  "t": "2026-12-08T05:11:59.885Z"
  },
  "city|canberra region|AU": {
   "miss": true,
@@ -1458,6 +1466,14 @@
  "city|chaldecutt|CA": {
   "miss": true,
   "t": "2026-11-26T06:06:43.568Z"
+ },
+ "city|cham|CH": {
+  "lat": 47.18213,
+  "lon": 8.46358,
+  "city": "Cham",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-08T05:11:59.230Z"
  },
  "city|chamberlayne|US": {
   "lat": 37.62653,
@@ -1677,7 +1693,7 @@
  },
  "city|coffs harbour region|AU": {
   "miss": true,
-  "t": "2026-12-01T05:11:27.440Z"
+  "t": "2026-12-08T05:11:59.876Z"
  },
  "city|coleraine|GB": {
   "lat": 55.13333,
@@ -2509,7 +2525,7 @@
  },
  "city|finistère|FR": {
   "miss": true,
-  "t": "2026-11-13T13:30:20.617Z"
+  "t": "2026-12-08T05:11:59.569Z"
  },
  "city|firenze|IT": {
   "lat": 43.80077,
@@ -3719,6 +3735,14 @@
   "src": "city",
   "t": "2026-11-18T05:11:54.338Z"
  },
+ "city|kingsville|CA": {
+  "lat": 42.10009,
+  "lon": -82.73312,
+  "city": "Kingsville",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-08T05:11:59.255Z"
+ },
  "city|kirkhamgate|GB": {
   "lat": 53.70188,
   "lon": -1.55244,
@@ -3809,7 +3833,7 @@
  },
  "city|krems-land|AT": {
   "miss": true,
-  "t": "2026-12-01T05:11:27.703Z"
+  "t": "2026-12-08T05:11:59.563Z"
  },
  "city|kreuzberg|DE": {
   "lat": 52.49973,
@@ -4205,7 +4229,7 @@
  },
  "city|limoges-isle|FR": {
   "miss": true,
-  "t": "2026-12-01T05:11:27.167Z"
+  "t": "2026-12-08T05:11:59.877Z"
  },
  "city|lingen|DE": {
   "lat": 52.52269,
@@ -4814,6 +4838,14 @@
   "cc": "CH",
   "src": "city",
   "t": "2026-11-05T00:35:49.353Z"
+ },
+ "city|nancy|FR": {
+  "lat": 48.68439,
+  "lon": 6.18496,
+  "city": "Nancy",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-08T05:11:59.562Z"
  },
  "city|nanjing|": {
   "lat": 32.06167,
@@ -5999,6 +6031,14 @@
   "src": "city",
   "t": "2026-11-12T14:13:41.519Z"
  },
+ "city|rothenburg|CH": {
+  "lat": 47.09566,
+  "lon": 8.27228,
+  "city": "Rothenburg",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-08T05:11:59.232Z"
+ },
  "city|rotterdam|NL": {
   "lat": 51.9225,
   "lon": 4.47917,
@@ -6786,6 +6826,14 @@
   "cc": "AU",
   "src": "city",
   "t": "2026-11-05T13:30:38.674Z"
+ },
+ "city|syracuse|US": {
+  "lat": 43.04812,
+  "lon": -76.14742,
+  "city": "Syracuse",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-08T05:11:59.563Z"
  },
  "city|sywell|GB": {
   "lat": 52.29856,
