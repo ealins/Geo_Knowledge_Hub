@@ -4495,6 +4495,14 @@
   "src": "city",
   "t": "2026-11-10T21:45:14.838Z"
  },
+ "city|malters|CH": {
+  "lat": 47.03628,
+  "lon": 8.18193,
+  "city": "Malters",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-09T06:06:51.779Z"
+ },
  "city|malvern|GB": {
   "lat": 52.10751,
   "lon": -2.3243,
@@ -4959,6 +4967,14 @@
   "src": "city",
   "t": "2026-11-07T11:57:07.595Z"
  },
+ "city|neunkirchen|AT": {
+  "lat": 47.72096,
+  "lon": 16.08107,
+  "city": "Neunkirchen",
+  "cc": "AT",
+  "src": "city",
+  "t": "2026-12-09T06:06:51.777Z"
+ },
  "city|neustadt in holstein|DE": {
   "lat": 54.10707,
   "lon": 10.8145,
@@ -5178,6 +5194,10 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-06T15:58:00.255Z"
+ },
+ "city|north sydney area|AU": {
+  "miss": true,
+  "t": "2026-12-09T06:06:52.032Z"
  },
  "city|northern ireland|GB": {
   "miss": true,
@@ -5594,6 +5614,14 @@
   "cc": "DE",
   "src": "city",
   "t": "2026-11-05T00:35:55.384Z"
+ },
+ "city|pfaffnau|CH": {
+  "lat": 47.22772,
+  "lon": 7.89719,
+  "city": "Pfaffnau",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-09T06:06:51.782Z"
  },
  "city|pforzheim|DE": {
   "lat": 48.88436,
@@ -6386,6 +6414,14 @@
   "cc": "ES",
   "src": "city",
   "t": "2026-11-13T13:30:20.620Z"
+ },
+ "city|sarnen|CH": {
+  "lat": 46.89611,
+  "lon": 8.24531,
+  "city": "Sarnen",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-09T06:06:51.779Z"
  },
  "city|saskatoon|CA": {
   "lat": 52.13238,
