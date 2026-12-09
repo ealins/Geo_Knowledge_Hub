@@ -163,6 +163,14 @@
   "src": "city",
   "t": "2026-11-27T05:11:24.390Z"
  },
+ "city|alcobendas|ES": {
+  "lat": 40.54746,
+  "lon": -3.64197,
+  "city": "Alcobendas",
+  "cc": "ES",
+  "src": "city",
+  "t": "2026-12-09T05:11:27.839Z"
+ },
  "city|aldermaston|GB": {
   "lat": 51.38391,
   "lon": -1.15326,
@@ -986,6 +994,10 @@
  "city|bouches-du-rhône|FR": {
   "miss": true,
   "t": "2026-12-06T05:11:48.865Z"
+ },
+ "city|boulogne-sur-mer-nord-ouest|FR": {
+  "miss": true,
+  "t": "2026-12-09T05:11:27.581Z"
  },
  "city|bourg-en-bresse|FR": {
   "lat": 46.20574,
@@ -2011,6 +2023,14 @@
   "src": "city",
   "t": "2026-11-17T05:11:13.292Z"
  },
+ "city|dennington|AU": {
+  "lat": -38.35519,
+  "lon": 142.43361,
+  "city": "Dennington",
+  "cc": "AU",
+  "src": "city",
+  "t": "2026-12-09T05:11:27.840Z"
+ },
  "city|denver|US": {
   "lat": 39.73915,
   "lon": -104.9847,
@@ -2570,6 +2590,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-06T13:14:01.736Z"
+ },
+ "city|fort campbell|US": {
+  "lat": 36.65429,
+  "lon": -87.46056,
+  "city": "Fort Campbell North",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-09T05:11:28.100Z"
  },
  "city|fort collins|US": {
   "lat": 40.58526,
@@ -3379,6 +3407,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:54.508Z"
  },
+ "city|horst|NL": {
+  "lat": 51.45417,
+  "lon": 6.05139,
+  "city": "Horst",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-12-09T05:11:27.839Z"
+ },
  "city|houghton|US": {
   "lat": 47.12187,
   "lon": -88.56901,
@@ -3442,6 +3478,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-16T05:12:33.765Z"
+ },
+ "city|hurlburt field|US": {
+  "lat": 30.42388,
+  "lon": -86.69741,
+  "city": "Hurlburt Field",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-09T05:11:27.840Z"
  },
  "city|hutchinson island|US": {
   "lat": 32.0973,
@@ -4723,6 +4767,14 @@
   "src": "city",
   "t": "2026-11-05T13:30:37.021Z"
  },
+ "city|montabaur|DE": {
+  "lat": 50.43588,
+  "lon": 7.8232,
+  "city": "Montabaur",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-09T05:11:28.099Z"
+ },
  "city|montgomery|US": {
   "lat": 32.36681,
   "lon": -86.29997,
@@ -5230,6 +5282,10 @@
   "cc": "CH",
   "src": "city",
   "t": "2026-11-11T13:01:20.846Z"
+ },
+ "city|obwalden|CH": {
+  "miss": true,
+  "t": "2026-12-09T05:11:27.581Z"
  },
  "city|offutt air force base|US": {
   "lat": 41.12024,
@@ -6703,6 +6759,14 @@
   "src": "city",
   "t": "2026-12-07T17:33:47.870Z"
  },
+ "city|steinhausen|CH": {
+  "lat": 47.1951,
+  "lon": 8.48581,
+  "city": "Steinhausen",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-09T05:11:27.580Z"
+ },
  "city|stenungsund|": {
   "lat": 58.07046,
   "lon": 11.8181,
@@ -6802,6 +6866,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-05T00:55:33.535Z"
+ },
+ "city|sursee|CH": {
+  "lat": 47.17088,
+  "lon": 8.11113,
+  "city": "Sursee",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-09T05:11:27.579Z"
  },
  "city|suva fiji islands|": {
   "miss": true,
@@ -6906,6 +6978,14 @@
   "cc": "ES",
   "src": "city",
   "t": "2026-11-25T05:11:18.003Z"
+ },
+ "city|teltow|DE": {
+  "lat": 52.39719,
+  "lon": 13.2762,
+  "city": "Teltow",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-09T05:11:28.099Z"
  },
  "city|temple terrace|US": {
   "lat": 28.0353,
@@ -8606,6 +8686,14 @@
   "cc": "IE",
   "src": "ror",
   "t": "2026-11-05T00:36:01.909Z"
+ },
+ "ror|university of alberta|CA": {
+  "lat": 53.55014,
+  "lon": -113.46871,
+  "city": "Edmonton",
+  "cc": "CA",
+  "src": "ror",
+  "t": "2026-12-09T05:11:28.484Z"
  },
  "ror|university of arizona|US": {
   "lat": 32.22174,
