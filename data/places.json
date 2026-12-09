@@ -2013,7 +2013,7 @@
  },
  "city|den haag|NL": {
   "miss": true,
-  "t": "2026-12-02T14:07:15.889Z"
+  "t": "2026-12-09T15:07:08.568Z"
  },
  "city|denistone west|AU": {
   "lat": -33.80049,
@@ -2265,7 +2265,7 @@
  },
  "city|edinburgh city centre|GB": {
   "miss": true,
-  "t": "2026-12-02T15:07:01.766Z"
+  "t": "2026-12-09T15:07:08.552Z"
  },
  "city|edinburgh technopole|GB": {
   "miss": true,
@@ -2629,7 +2629,7 @@
  },
  "city|fort mcmurray region|CA": {
   "miss": true,
-  "t": "2026-12-02T14:07:16.223Z"
+  "t": "2026-12-09T15:07:08.883Z"
  },
  "city|fort mcmurray|CA": {
   "lat": 56.72676,
@@ -2733,7 +2733,7 @@
  },
  "city|fredericksburg city|US": {
   "miss": true,
-  "t": "2026-12-02T14:07:17.029Z"
+  "t": "2026-12-09T15:07:09.354Z"
  },
  "city|fredericton|CA": {
   "lat": 45.94541,
@@ -5837,11 +5837,11 @@
  },
  "city|provincia di milano|IT": {
   "miss": true,
-  "t": "2026-12-02T14:07:15.902Z"
+  "t": "2026-12-09T15:07:08.880Z"
  },
  "city|provincia di roma|IT": {
   "miss": true,
-  "t": "2026-12-02T14:07:17.031Z"
+  "t": "2026-12-09T15:07:08.880Z"
  },
  "city|purdue university west lafayette|US": {
   "miss": true,
@@ -7705,7 +7705,7 @@
  },
  "city|warszawa|PL": {
   "miss": true,
-  "t": "2026-12-02T14:07:15.897Z"
+  "t": "2026-12-09T15:07:08.552Z"
  },
  "city|washington|US": {
   "lat": 38.89511,
@@ -8249,7 +8249,7 @@
  },
  "ror|cooper aerial surveys co|US": {
   "miss": true,
-  "t": "2026-12-02T14:07:15.701Z"
+  "t": "2026-12-09T15:07:08.452Z"
  },
  "ror|curtin university|AU": {
   "lat": -31.95224,
