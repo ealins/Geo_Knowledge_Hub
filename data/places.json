@@ -127,6 +127,10 @@
   "src": "city",
   "t": "2026-11-19T05:11:26.868Z"
  },
+ "city|alameda pt|US": {
+  "miss": true,
+  "t": "2026-12-10T05:12:08.779Z"
+ },
  "city|alaska|US": {
   "lat": 61.21806,
   "lon": -149.90028,
@@ -1811,6 +1815,14 @@
   "src": "city",
   "t": "2026-11-28T05:11:31.869Z"
  },
+ "city|coscote|GB": {
+  "lat": 51.59125,
+  "lon": -1.25738,
+  "city": "Coscote",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-10T05:12:09.596Z"
+ },
  "city|coslada|ES": {
   "lat": 40.42378,
   "lon": -3.56129,
@@ -2142,6 +2154,14 @@
   "cc": "CH",
   "src": "city",
   "t": "2026-11-11T13:01:19.916Z"
+ },
+ "city|dover|US": {
+  "lat": 39.15817,
+  "lon": -75.52437,
+  "city": "Dover",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-10T05:12:08.779Z"
  },
  "city|downtown|CA": {
   "lat": 53.54021,
@@ -3303,6 +3323,14 @@
   "src": "city",
   "t": "2026-11-10T21:45:14.325Z"
  },
+ "city|hemel hempstead|GB": {
+  "lat": 51.75368,
+  "lon": -0.44975,
+  "city": "Hemel Hempstead",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-10T05:12:08.469Z"
+ },
  "city|henderson|US": {
   "lat": 36.0397,
   "lon": -114.98194,
@@ -3609,7 +3637,7 @@
  },
  "city|isère|FR": {
   "miss": true,
-  "t": "2026-12-03T05:11:35.750Z"
+  "t": "2026-12-10T05:12:08.472Z"
  },
  "city|islas baleares|ES": {
   "miss": true,
@@ -3766,6 +3794,14 @@
   "cc": "AU",
   "src": "city",
   "t": "2026-11-18T05:11:53.160Z"
+ },
+ "city|kershaw|US": {
+  "lat": 34.55182,
+  "lon": -80.58368,
+  "city": "Kershaw",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-10T05:12:08.780Z"
  },
  "city|king and spadina|CA": {
   "miss": true,
@@ -4899,6 +4935,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:49.353Z"
  },
+ "city|mytchett|GB": {
+  "lat": 51.2882,
+  "lon": -0.72866,
+  "city": "Mytchett",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-10T05:12:09.597Z"
+ },
  "city|nancy|FR": {
   "lat": 48.68439,
   "lon": 6.18496,
@@ -5865,7 +5909,7 @@
  },
  "city|radolfzell am bodensee|DE": {
   "miss": true,
-  "t": "2026-12-03T05:11:37.868Z"
+  "t": "2026-12-10T05:12:09.910Z"
  },
  "city|raleigh|US": {
   "lat": 35.7721,
@@ -6543,6 +6587,10 @@
   "src": "city",
   "t": "2026-11-06T13:14:03.518Z"
  },
+ "city|seine-maritime|FR": {
+  "miss": true,
+  "t": "2026-12-10T05:12:09.597Z"
+ },
  "city|sevenoaks|GB": {
   "lat": 51.27266,
   "lon": 0.18883,
@@ -6759,6 +6807,14 @@
   "miss": true,
   "t": "2026-12-02T14:07:16.220Z"
  },
+ "city|stams|AT": {
+  "lat": 47.27603,
+  "lon": 10.98315,
+  "city": "Stams",
+  "cc": "AT",
+  "src": "city",
+  "t": "2026-12-10T05:12:09.909Z"
+ },
  "city|stanford|US": {
   "lat": 37.53119,
   "lon": -84.66189,
@@ -6926,6 +6982,10 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-19T06:06:54.780Z"
+ },
+ "city|sydney region|AU": {
+  "miss": true,
+  "t": "2026-12-10T05:12:08.472Z"
  },
  "city|sydney|AU": {
   "lat": -33.86785,
@@ -7699,6 +7759,10 @@
   "src": "city",
   "t": "2026-11-24T05:11:30.524Z"
  },
+ "city|warrnambool region|AU": {
+  "miss": true,
+  "t": "2026-12-10T05:12:08.469Z"
+ },
  "city|warsaw poland|": {
   "miss": true,
   "t": "2026-12-10T03:06:55.411Z"
@@ -7885,7 +7949,7 @@
  },
  "city|western australia|AU": {
   "miss": true,
-  "t": "2026-12-03T05:11:37.563Z"
+  "t": "2026-12-10T05:12:09.905Z"
  },
  "city|westminster|US": {
   "lat": 39.83665,
@@ -8103,6 +8167,14 @@
   "src": "city",
   "t": "2026-11-28T05:11:32.133Z"
  },
+ "city|zoetermeer|NL": {
+  "lat": 52.0575,
+  "lon": 4.49306,
+  "city": "Zoetermeer",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-12-10T05:12:09.909Z"
+ },
  "city|zollikon|CH": {
   "lat": 47.34019,
   "lon": 8.57407,
@@ -8181,7 +8253,7 @@
  },
  "ror|bateman civil survey|GB": {
   "miss": true,
-  "t": "2026-12-03T05:11:38.204Z"
+  "t": "2026-12-10T05:12:10.243Z"
  },
  "ror|birmingham city university|": {
   "lat": 52.48142,
@@ -8209,7 +8281,7 @@
  },
  "ror|cansel survey equipment inc.|CA": {
   "miss": true,
-  "t": "2026-12-03T05:11:37.582Z"
+  "t": "2026-12-10T05:12:09.606Z"
  },
  "ror|cardiff university|": {
   "lat": 51.48,
@@ -8625,7 +8697,7 @@
  },
  "ror|the university of texas at austin|GB": {
   "miss": true,
-  "t": "2026-12-03T05:11:37.891Z"
+  "t": "2026-12-10T05:12:10.630Z"
  },
  "ror|the university of utah|US": {
   "lat": 40.76078,
@@ -8982,6 +9054,14 @@
   "cc": "GB",
   "src": "ror",
   "t": "2026-11-16T03:17:04.652Z"
+ },
+ "ror|university of saskatchewan|CA": {
+  "lat": 52.13238,
+  "lon": -106.66892,
+  "city": "Saskatoon",
+  "cc": "CA",
+  "src": "ror",
+  "t": "2026-12-10T05:12:09.286Z"
  },
  "ror|university of southampton|GB": {
   "lat": 50.90395,
