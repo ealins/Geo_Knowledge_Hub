@@ -1365,7 +1365,7 @@
  },
  "city|canberra region|AU": {
   "miss": true,
-  "t": "2026-12-10T16:07:00.323Z"
+  "t": "2026-12-10T16:09:15.812Z"
  },
  "city|canéjan|FR": {
   "lat": 44.763,
@@ -3113,7 +3113,7 @@
  },
  "city|greater vancouver|CA": {
   "miss": true,
-  "t": "2026-12-10T16:07:00.821Z"
+  "t": "2026-12-10T16:09:16.081Z"
  },
  "city|greenbelt|US": {
   "lat": 39.00455,
@@ -4561,7 +4561,7 @@
  },
  "city|manawatu-wanganui|NZ": {
   "miss": true,
-  "t": "2026-12-03T16:07:03.738Z"
+  "t": "2026-12-10T16:09:16.081Z"
  },
  "city|manchester|": {
   "lat": 53.48095,
@@ -5889,7 +5889,7 @@
  },
  "city|provincia di chieti|IT": {
   "miss": true,
-  "t": "2026-12-10T16:07:00.322Z"
+  "t": "2026-12-10T16:09:15.801Z"
  },
  "city|provincia di milano|IT": {
   "miss": true,
@@ -6661,7 +6661,7 @@
  },
  "city|simcoe region|CA": {
   "miss": true,
-  "t": "2026-12-10T16:07:00.329Z"
+  "t": "2026-12-10T16:09:15.793Z"
  },
  "city|simcoe|CA": {
   "lat": 42.8334,
@@ -6853,7 +6853,7 @@
  },
  "city|steenwijkerland|NL": {
   "miss": true,
-  "t": "2026-12-03T16:07:03.739Z"
+  "t": "2026-12-10T16:09:16.078Z"
  },
  "city|steffisburg|CH": {
   "lat": 46.77807,
@@ -8253,7 +8253,7 @@
  },
  "ror|apex geomatics construction surveyors ltd|CA": {
   "miss": true,
-  "t": "2026-12-10T16:07:00.512Z"
+  "t": "2026-12-10T16:09:15.656Z"
  },
  "ror|atlantic technological university|": {
   "lat": 53,
@@ -8285,7 +8285,7 @@
  },
  "ror|callon dietz inc ontario land surveyors|CA": {
   "miss": true,
-  "t": "2026-12-10T16:07:01.022Z"
+  "t": "2026-12-10T16:09:16.064Z"
  },
  "ror|caltech bc land surveying inc.|CA": {
   "miss": true,
