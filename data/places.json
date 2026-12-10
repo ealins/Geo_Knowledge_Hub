@@ -67,6 +67,10 @@
   "src": "city",
   "t": "2026-11-24T06:07:34.713Z"
  },
+ "city|abu dhabi uae|": {
+  "miss": true,
+  "t": "2026-12-10T10:06:46.427Z"
+ },
  "city|adelaide|AU": {
   "lat": -34.92866,
   "lon": 138.59863,
