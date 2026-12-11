@@ -21,7 +21,7 @@
  },
  "city|12ème arrondissement|FR": {
   "miss": true,
-  "t": "2026-12-04T05:12:29.220Z"
+  "t": "2026-12-11T05:55:33.836Z"
  },
  "city|1er arrondissement|FR": {
   "miss": true,
@@ -434,6 +434,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-06T15:57:59.997Z"
+ },
+ "city|ash vale|GB": {
+  "lat": 51.26449,
+  "lon": -0.72347,
+  "city": "Ash Vale",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-11T05:55:33.836Z"
  },
  "city|asprs.org|": {
   "miss": true,
@@ -7589,7 +7597,7 @@
  },
  "city|val-de-marne|FR": {
   "miss": true,
-  "t": "2026-12-04T05:12:30.241Z"
+  "t": "2026-12-11T05:55:33.824Z"
  },
  "city|valencia|ES": {
   "lat": 39.47391,
@@ -8493,7 +8501,7 @@
  },
  "ror|global institute of sport|AU": {
   "miss": true,
-  "t": "2026-12-04T05:12:29.840Z"
+  "t": "2026-12-11T05:55:33.782Z"
  },
  "ror|global land surveying|US": {
   "miss": true,
