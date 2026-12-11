@@ -1379,6 +1379,14 @@
   "miss": true,
   "t": "2026-11-13T13:30:21.548Z"
  },
+ "city|canton|US": {
+  "lat": 40.79895,
+  "lon": -81.37845,
+  "city": "Canton",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-11T05:12:05.505Z"
+ },
  "city|capitol|US": {
   "lat": 45.4361,
   "lon": -104.06549,
@@ -3159,6 +3167,14 @@
   "src": "city",
   "t": "2026-11-11T17:55:31.976Z"
  },
+ "city|guildford|GB": {
+  "lat": 51.23536,
+  "lon": -0.57427,
+  "city": "Guildford",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-11T05:12:05.505Z"
+ },
  "city|guys cliffe|GB": {
   "lat": 52.29638,
   "lon": -1.57675,
@@ -3959,6 +3975,14 @@
   "src": "city",
   "t": "2026-11-06T13:13:56.200Z"
  },
+ "city|la courneuve|FR": {
+  "lat": 48.92805,
+  "lon": 2.39627,
+  "city": "La Courneuve",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-11T05:12:05.243Z"
+ },
  "city|la grand-croix|FR": {
   "lat": 45.50383,
   "lon": 4.55915,
@@ -4707,6 +4731,14 @@
   "src": "city",
   "t": "2026-11-06T13:14:00.549Z"
  },
+ "city|mesa|US": {
+  "lat": 33.42227,
+  "lon": -111.82264,
+  "city": "Mesa",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-11T05:12:06.323Z"
+ },
  "city|mesquite|US": {
   "lat": 32.7668,
   "lon": -96.59916,
@@ -4831,6 +4863,14 @@
   "src": "city",
   "t": "2026-12-09T05:11:28.099Z"
  },
+ "city|montbonnot-saint-martin|FR": {
+  "lat": 45.22537,
+  "lon": 5.8017,
+  "city": "Montbonnot-Saint-Martin",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-11T05:12:05.242Z"
+ },
  "city|montgomery|US": {
   "lat": 32.36681,
   "lon": -86.29997,
@@ -4878,6 +4918,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-12T14:02:32.931Z"
+ },
+ "city|moriarty|US": {
+  "lat": 34.99005,
+  "lon": -106.04919,
+  "city": "Moriarty",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-11T05:12:05.765Z"
  },
  "city|mornant|FR": {
   "lat": 45.61885,
@@ -5014,6 +5062,14 @@
   "cc": "ES",
   "src": "city",
   "t": "2026-11-13T13:30:20.926Z"
+ },
+ "city|nedlands|AU": {
+  "lat": -31.98184,
+  "lon": 115.8073,
+  "city": "Nedlands",
+  "cc": "AU",
+  "src": "city",
+  "t": "2026-12-11T05:12:05.505Z"
  },
  "city|neumarkt in der oberpfalz|DE": {
   "lat": 49.28028,
@@ -5154,6 +5210,14 @@
   "cc": "NL",
   "src": "city",
   "t": "2026-12-02T00:20:03.142Z"
+ },
+ "city|norcross|US": {
+  "lat": 33.94121,
+  "lon": -84.21353,
+  "city": "Norcross",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-11T05:12:05.765Z"
  },
  "city|normanton|GB": {
   "lat": 53.7,
@@ -6519,6 +6583,14 @@
   "src": "city",
   "t": "2026-11-06T13:14:02.062Z"
  },
+ "city|savièse|CH": {
+  "lat": 46.25115,
+  "lon": 7.34558,
+  "city": "Savièse",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-11T05:12:05.241Z"
+ },
  "city|schaarbeek|BE": {
   "lat": 50.86935,
   "lon": 4.37737,
@@ -6626,6 +6698,14 @@
   "cc": "FR",
   "src": "city",
   "t": "2026-11-12T14:02:32.373Z"
+ },
+ "city|sheboygan falls|US": {
+  "lat": 43.73197,
+  "lon": -87.82213,
+  "city": "Sheboygan Falls",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-11T05:12:05.505Z"
  },
  "city|sherford|GB": {
   "lat": 50.36785,
@@ -8143,6 +8223,14 @@
   "src": "city",
   "t": "2026-12-05T05:12:42.290Z"
  },
+ "city|yellowknife|CA": {
+  "lat": 62.45411,
+  "lon": -114.37248,
+  "city": "Yellowknife",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-11T05:12:05.243Z"
+ },
  "city|ypenburg|NL": {
   "lat": 52.04098,
   "lon": 4.36981,
@@ -8646,6 +8734,14 @@
   "cc": "US",
   "src": "ror",
   "t": "2026-11-06T13:13:59.345Z"
+ },
+ "ror|savanna institute|US": {
+  "lat": 43.07305,
+  "lon": -89.40123,
+  "city": "Madison",
+  "cc": "US",
+  "src": "ror",
+  "t": "2026-12-11T05:12:06.016Z"
  },
  "ror|swedish university of agricultural sciences|SE": {
   "lat": 59.85882,
@@ -9178,6 +9274,14 @@
   "cc": "NL",
   "src": "ror",
   "t": "2026-11-05T00:35:58.243Z"
+ },
+ "ror|woods hole oceanographic institution|US": {
+  "lat": 41.5515,
+  "lon": -70.61475,
+  "city": "Falmouth",
+  "cc": "US",
+  "src": "ror",
+  "t": "2026-12-11T05:12:06.065Z"
  },
  "ror|yjp surveyors pte ltd|SG": {
   "miss": true,
