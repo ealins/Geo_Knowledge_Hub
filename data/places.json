@@ -435,6 +435,14 @@
   "src": "city",
   "t": "2026-11-06T15:57:59.997Z"
  },
+ "city|arsenal|US": {
+  "lat": 41.13411,
+  "lon": -112.023,
+  "city": "Arsenal",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-12T05:12:35.112Z"
+ },
  "city|ash vale|GB": {
   "lat": 51.26449,
   "lon": -0.72347,
@@ -2089,7 +2097,7 @@
  },
  "city|dgpf.de|": {
   "miss": true,
-  "t": "2026-12-05T05:07:56.389Z"
+  "t": "2026-12-12T05:12:35.101Z"
  },
  "city|didcot|GB": {
   "lat": 51.60928,
@@ -2294,6 +2302,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-06T15:57:59.738Z"
+ },
+ "city|easton|GB": {
+  "lat": 50.53333,
+  "lon": -2.45,
+  "city": "Easton",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-12T05:12:34.198Z"
  },
  "city|eberswalde|DE": {
   "lat": 52.83492,
@@ -2790,6 +2806,14 @@
   "cc": "DE",
   "src": "city",
   "t": "2026-11-05T00:35:46.726Z"
+ },
+ "city|freiburg|CH": {
+  "lat": 46.89931,
+  "lon": 7.28206,
+  "city": "Freiburghaus",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-12T05:12:34.170Z"
  },
  "city|freinsheim|DE": {
   "lat": 49.50649,
@@ -3671,6 +3695,14 @@
   "src": "city",
   "t": "2026-11-05T13:30:37.296Z"
  },
+ "city|irvine|US": {
+  "lat": 33.66946,
+  "lon": -117.82311,
+  "city": "Irvine",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-12T05:12:35.103Z"
+ },
  "city|isère|FR": {
   "miss": true,
   "t": "2026-12-10T05:12:08.472Z"
@@ -3790,6 +3822,10 @@
  "city|kanton aargau|CH": {
   "miss": true,
   "t": "2026-11-23T06:06:48.623Z"
+ },
+ "city|kanton schaffhausen|CH": {
+  "miss": true,
+  "t": "2026-12-12T05:12:34.507Z"
  },
  "city|karabük türkiye|": {
   "miss": true,
@@ -3998,6 +4034,14 @@
   "cc": "FR",
   "src": "city",
   "t": "2026-12-11T05:12:05.243Z"
+ },
+ "city|la garenne-colombes|FR": {
+  "lat": 48.90472,
+  "lon": 2.2469,
+  "city": "La Garenne-Colombes",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-12T05:12:34.515Z"
  },
  "city|la grand-croix|FR": {
   "lat": 45.50383,
@@ -4319,6 +4363,14 @@
   "src": "city",
   "t": "2026-11-06T13:14:03.517Z"
  },
+ "city|lieboch|AT": {
+  "lat": 46.97417,
+  "lon": 15.3375,
+  "city": "Lieboch",
+  "cc": "AT",
+  "src": "city",
+  "t": "2026-12-12T05:12:34.172Z"
+ },
  "city|liesing|AT": {
   "lat": 46.69278,
   "lon": 12.81861,
@@ -4415,6 +4467,14 @@
   "src": "city",
   "t": "2026-11-19T05:11:27.126Z"
  },
+ "city|lodi|IT": {
+  "lat": 45.30989,
+  "lon": 9.50085,
+  "city": "Lodi",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-12T05:12:34.506Z"
+ },
  "city|loire-atlantique|FR": {
   "miss": true,
   "t": "2026-12-05T06:07:11.686Z"
@@ -4446,6 +4506,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-05T00:35:48.195Z"
+ },
+ "city|lonsdale|US": {
+  "lat": 44.48024,
+  "lon": -93.42856,
+  "city": "Lonsdale",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-12T05:12:35.113Z"
  },
  "city|los angeles|US": {
   "lat": 34.05223,
@@ -5979,6 +6047,10 @@
   "miss": true,
   "t": "2026-12-09T15:07:08.880Z"
  },
+ "city|provincia di siracusa|IT": {
+  "miss": true,
+  "t": "2026-12-12T05:12:34.809Z"
+ },
  "city|purdue university west lafayette|US": {
   "miss": true,
   "t": "2026-12-10T03:06:55.667Z"
@@ -6242,6 +6314,14 @@
   "cc": "CH",
   "src": "city",
   "t": "2026-12-01T05:11:26.900Z"
+ },
+ "city|roseville|US": {
+  "lat": 38.75212,
+  "lon": -121.28801,
+  "city": "Roseville",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-12T05:12:34.805Z"
  },
  "city|rosslyn|US": {
   "lat": 38.89678,
@@ -7051,6 +7131,14 @@
   "src": "city",
   "t": "2026-11-10T21:45:14.581Z"
  },
+ "city|sunnyvale|US": {
+  "lat": 37.36883,
+  "lon": -122.03635,
+  "city": "Sunnyvale",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-12T05:12:34.804Z"
+ },
  "city|sunrise|US": {
   "lat": 26.13397,
   "lon": -80.1131,
@@ -7146,6 +7234,14 @@
   "cc": "AU",
   "src": "city",
   "t": "2026-11-11T13:01:17.745Z"
+ },
+ "city|tarragona|ES": {
+  "lat": 41.11905,
+  "lon": 1.24544,
+  "city": "Tarragona",
+  "cc": "ES",
+  "src": "city",
+  "t": "2026-12-12T05:12:34.506Z"
  },
  "city|tarrytown|US": {
   "lat": 41.07621,
@@ -7655,6 +7751,14 @@
   "src": "city",
   "t": "2026-12-01T09:07:25.292Z"
  },
+ "city|velserbroek|NL": {
+  "lat": 52.43283,
+  "lon": 4.66155,
+  "city": "Velserbroek",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-12-12T05:12:34.211Z"
+ },
  "city|venlo|NL": {
   "lat": 51.37,
   "lon": 6.16806,
@@ -8098,6 +8202,14 @@
   "cc": "CA",
   "src": "city",
   "t": "2026-11-05T13:30:36.752Z"
+ },
+ "city|whitford|NZ": {
+  "lat": -36.93333,
+  "lon": 174.96667,
+  "city": "Whitford",
+  "cc": "NZ",
+  "src": "city",
+  "t": "2026-12-12T05:12:34.814Z"
  },
  "city|wickham|AU": {
   "lat": -20.67474,
