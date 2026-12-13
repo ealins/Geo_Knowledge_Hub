@@ -417,7 +417,7 @@
  },
  "city|armidale region|AU": {
   "miss": true,
-  "t": "2026-12-06T05:11:47.785Z"
+  "t": "2026-12-13T06:06:47.871Z"
  },
  "city|armilla|ES": {
   "lat": 37.14386,
@@ -1334,6 +1334,10 @@
   "cc": "DE",
   "src": "city",
   "t": "2026-11-05T00:35:49.647Z"
+ },
+ "city|calgary tower|CA": {
+  "miss": true,
+  "t": "2026-12-13T06:06:47.870Z"
  },
  "city|calgary|CA": {
   "lat": 51.05011,
