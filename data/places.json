@@ -29,7 +29,7 @@
  },
  "city|8ème arrondissement|FR": {
   "miss": true,
-  "t": "2026-12-02T14:07:16.218Z"
+  "t": "2026-12-13T05:12:53.225Z"
  },
  "city|a coruña|ES": {
   "lat": 43.37135,
@@ -106,6 +106,14 @@
  "city|aix en provence sud-ouest|FR": {
   "miss": true,
   "t": "2026-12-11T17:06:50.820Z"
+ },
+ "city|aix-en-provence|FR": {
+  "lat": 43.5283,
+  "lon": 5.44973,
+  "city": "Aix-en-Provence",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-13T05:12:53.226Z"
  },
  "city|ajaccio|FR": {
   "lat": 41.91886,
@@ -321,7 +329,7 @@
  },
  "city|amiens 4e (est)|FR": {
   "miss": true,
-  "t": "2026-12-06T05:11:47.159Z"
+  "t": "2026-12-13T05:12:53.233Z"
  },
  "city|amsterdam|NL": {
   "lat": 52.37403,
@@ -502,6 +510,10 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-09T14:19:25.998Z"
+ },
+ "city|australian capital territory|AU": {
+  "miss": true,
+  "t": "2026-12-13T05:12:52.536Z"
  },
  "city|avesta|": {
   "lat": 60.14274,
@@ -1017,7 +1029,7 @@
  },
  "city|bouches-du-rhône|FR": {
   "miss": true,
-  "t": "2026-12-06T05:11:48.865Z"
+  "t": "2026-12-13T05:12:53.560Z"
  },
  "city|boulogne-sur-mer-nord-ouest|FR": {
   "miss": true,
@@ -2366,6 +2378,14 @@
   "cc": "CH",
   "src": "city",
   "t": "2026-11-05T00:35:51.705Z"
+ },
+ "city|eight mile plains|AU": {
+  "lat": -27.58333,
+  "lon": 153.1,
+  "city": "Eight Mile Plains",
+  "cc": "AU",
+  "src": "city",
+  "t": "2026-12-13T05:12:52.537Z"
  },
  "city|eindhoven|NL": {
   "lat": 51.44083,
@@ -7103,6 +7123,14 @@
   "src": "city",
   "t": "2026-11-05T13:30:39.497Z"
  },
+ "city|strausberg|DE": {
+  "lat": 51.85334,
+  "lon": 10.42685,
+  "city": "Strausberg",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-13T05:12:52.948Z"
+ },
  "city|stuttgart germany|": {
   "miss": true,
   "t": "2026-12-10T03:06:55.161Z"
@@ -8219,6 +8247,14 @@
   "src": "city",
   "t": "2026-12-12T05:12:34.814Z"
  },
+ "city|wichita|US": {
+  "lat": 37.69224,
+  "lon": -97.33754,
+  "city": "Wichita",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-13T05:12:52.139Z"
+ },
  "city|wickham|AU": {
   "lat": -20.67474,
   "lon": 117.13784,
@@ -8326,6 +8362,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-12-03T05:32:43.820Z"
+ },
+ "city|wright-patterson air force base|US": {
+  "lat": 39.82201,
+  "lon": -84.0368,
+  "city": "Wright-Patterson Air Force Base",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-13T05:12:52.137Z"
  },
  "city|wrocław|PL": {
   "lat": 51.10286,
@@ -8473,7 +8517,7 @@
  },
  "ror|american university|US": {
   "miss": true,
-  "t": "2026-12-06T05:11:48.885Z"
+  "t": "2026-12-13T05:12:53.580Z"
  },
  "ror|apex geomatics construction surveyors ltd|CA": {
   "miss": true,
@@ -8513,7 +8557,7 @@
  },
  "ror|caltech bc land surveying inc.|CA": {
   "miss": true,
-  "t": "2026-12-06T05:11:48.554Z"
+  "t": "2026-12-13T05:12:53.283Z"
  },
  "ror|cansel survey equipment inc.|CA": {
   "miss": true,
@@ -8863,6 +8907,10 @@
   "src": "ror",
   "t": "2026-11-29T23:15:07.201Z"
  },
+ "ror|saint louis university|US": {
+  "miss": true,
+  "t": "2026-12-13T05:12:52.196Z"
+ },
  "ror|sandia national laboratories|US": {
   "lat": 35.08449,
   "lon": -106.65114,
@@ -8894,6 +8942,14 @@
   "cc": "DE",
   "src": "ror",
   "t": "2026-12-07T03:15:35.264Z"
+ },
+ "ror|the university of alabama huntsville|US": {
+  "lat": 33.20984,
+  "lon": -87.56917,
+  "city": "Tuscaloosa",
+  "cc": "US",
+  "src": "ror",
+  "t": "2026-12-13T05:12:52.257Z"
  },
  "ror|the university of alabama in huntsville|US": {
   "lat": 34.7304,
@@ -8966,6 +9022,14 @@
   "cc": "NL",
   "src": "ror",
   "t": "2026-11-05T00:35:52.996Z"
+ },
+ "ror|tu delft|NL": {
+  "lat": 52.00667,
+  "lon": 4.35556,
+  "city": "Delft",
+  "cc": "NL",
+  "src": "ror",
+  "t": "2026-12-13T05:12:52.553Z"
  },
  "ror|tu wien|AT": {
   "lat": 48.20849,
