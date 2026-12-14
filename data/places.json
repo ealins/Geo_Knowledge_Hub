@@ -23,6 +23,14 @@
   "miss": true,
   "t": "2026-12-11T05:55:33.836Z"
  },
+ "city|13ème arrondissement|FR": {
+  "lat": 48.8322,
+  "lon": 2.3561,
+  "city": "Paris 13 Gobelins",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-14T05:12:30.541Z"
+ },
  "city|1er arrondissement|FR": {
   "miss": true,
   "t": "2026-12-09T07:06:59.175Z"
@@ -679,6 +687,14 @@
   "src": "city",
   "t": "2026-11-15T05:11:16.668Z"
  },
+ "city|beersel|BE": {
+  "lat": 50.76589,
+  "lon": 4.3002,
+  "city": "Beersel",
+  "cc": "BE",
+  "src": "city",
+  "t": "2026-12-14T05:12:30.523Z"
+ },
  "city|bega|AU": {
   "lat": -36.67392,
   "lon": 149.84178,
@@ -1058,6 +1074,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-12T14:02:30.620Z"
+ },
+ "city|brantford|CA": {
+  "lat": 43.1334,
+  "lon": -80.26636,
+  "city": "Brantford",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-14T05:12:29.522Z"
  },
  "city|braunschweig germany|": {
   "miss": true,
@@ -2078,6 +2102,10 @@
   "cc": "AU",
   "src": "city",
   "t": "2026-11-17T05:11:13.292Z"
+ },
+ "city|denner hill|GB": {
+  "miss": true,
+  "t": "2026-12-14T05:12:30.804Z"
  },
  "city|dennington|AU": {
   "lat": -38.35519,
@@ -3503,6 +3531,14 @@
   "src": "city",
   "t": "2026-11-06T13:14:02.643Z"
  },
+ "city|hillhead|GB": {
+  "lat": 55.44744,
+  "lon": -4.49358,
+  "city": "Hillhead",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-14T05:12:29.893Z"
+ },
  "city|hochdorf|CH": {
   "lat": 47.16841,
   "lon": 8.29179,
@@ -3510,6 +3546,14 @@
   "cc": "CH",
   "src": "city",
   "t": "2026-12-06T05:11:47.155Z"
+ },
+ "city|honeoye falls|US": {
+  "lat": 42.95229,
+  "lon": -77.59028,
+  "city": "Honeoye Falls",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-14T05:12:30.815Z"
  },
  "city|horgen|CH": {
   "lat": 47.25983,
@@ -3662,6 +3706,14 @@
   "cc": "AT",
   "src": "city",
   "t": "2026-11-11T17:55:32.619Z"
+ },
+ "city|indian harbour beach|US": {
+  "lat": 28.1489,
+  "lon": -80.58839,
+  "city": "Indian Harbour Beach",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-14T05:12:30.802Z"
  },
  "city|indianapolis|US": {
   "lat": 39.76838,
@@ -4513,7 +4565,7 @@
  },
  "city|loiret|FR": {
   "miss": true,
-  "t": "2026-11-19T05:11:26.607Z"
+  "t": "2026-12-14T05:12:30.519Z"
  },
  "city|london|": {
   "lat": 51.50853,
@@ -4799,6 +4851,14 @@
   "src": "city",
   "t": "2026-11-11T13:01:19.610Z"
  },
+ "city|medicine hat|CA": {
+  "lat": 50.03928,
+  "lon": -110.67661,
+  "city": "Medicine Hat",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-14T05:12:29.608Z"
+ },
  "city|meiningen|DE": {
   "lat": 50.56787,
   "lon": 10.41521,
@@ -4934,6 +4994,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-12-03T05:11:36.621Z"
+ },
+ "city|minden|DE": {
+  "lat": 52.28953,
+  "lon": 8.91455,
+  "city": "Minden",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-14T05:12:29.874Z"
  },
  "city|mississauga|CA": {
   "lat": 43.5789,
@@ -6567,6 +6635,14 @@
   "src": "city",
   "t": "2026-11-05T00:55:34.529Z"
  },
+ "city|san angelo|US": {
+  "lat": 31.46377,
+  "lon": -100.43704,
+  "city": "San Angelo",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-14T05:12:31.089Z"
+ },
  "city|san antonio|US": {
   "lat": 29.42412,
   "lon": -98.49363,
@@ -7043,6 +7119,10 @@
   "src": "city",
   "t": "2026-11-15T05:11:15.180Z"
  },
+ "city|staples mill|US": {
+  "miss": true,
+  "t": "2026-12-14T05:12:31.111Z"
+ },
  "city|state farm|US": {
   "lat": 40.45559,
   "lon": -88.99035,
@@ -7334,6 +7414,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-12-05T05:12:40.667Z"
+ },
+ "city|tennessee|US": {
+  "lat": 40.41199,
+  "lon": -90.8393,
+  "city": "Tennessee",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-14T05:12:31.086Z"
  },
  "city|teufen|CH": {
   "lat": 47.3908,
@@ -7831,6 +7919,14 @@
   "src": "city",
   "t": "2026-11-10T21:45:14.839Z"
  },
+ "city|victoria park|CA": {
+  "lat": 44.73961,
+  "lon": -79.79316,
+  "city": "Victoria Park",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-14T05:12:29.529Z"
+ },
  "city|victoria-fraserview|CA": {
   "lat": 49.21667,
   "lon": -123.06667,
@@ -8010,6 +8106,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-24T05:11:30.524Z"
+ },
+ "city|warrington|GB": {
+  "lat": 53.39254,
+  "lon": -2.58024,
+  "city": "Warrington",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-14T05:12:30.531Z"
  },
  "city|warrnambool region|AU": {
   "miss": true,
@@ -8323,6 +8427,14 @@
   "src": "city",
   "t": "2026-12-03T05:32:44.109Z"
  },
+ "city|winterburn|CA": {
+  "lat": 53.5562,
+  "lon": -113.7021,
+  "city": "Winterburn Industrial Area West",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-14T05:12:29.569Z"
+ },
  "city|woburn|US": {
   "lat": 42.47926,
   "lon": -71.15228,
@@ -8357,7 +8469,7 @@
  },
  "city|wpafb|US": {
   "miss": true,
-  "t": "2026-11-06T13:13:58.981Z"
+  "t": "2026-12-14T05:12:30.825Z"
  },
  "city|wrexham|GB": {
   "lat": 53.04664,
@@ -8426,6 +8538,14 @@
  "city|yvelines|FR": {
   "miss": true,
   "t": "2026-12-08T08:07:53.908Z"
+ },
+ "city|zams|AT": {
+  "lat": 47.15844,
+  "lon": 10.5897,
+  "city": "Zams",
+  "cc": "AT",
+  "src": "city",
+  "t": "2026-12-14T05:12:29.871Z"
  },
  "city|zaragoza|ES": {
   "lat": 41.65606,
@@ -8622,6 +8742,14 @@
   "cc": "NL",
   "src": "ror",
   "t": "2026-11-05T00:35:59.091Z"
+ },
+ "ror|east tennessee state university|US": {
+  "lat": 36.31344,
+  "lon": -82.35347,
+  "city": "Johnson City",
+  "cc": "US",
+  "src": "ror",
+  "t": "2026-12-14T05:12:31.143Z"
  },
  "ror|eth zurich jobs|": {
   "lat": 47.36667,
@@ -9406,6 +9534,14 @@
   "cc": "AU",
   "src": "ror",
   "t": "2026-11-29T23:15:08.729Z"
+ },
+ "ror|university of toronto|CA": {
+  "lat": 43.70643,
+  "lon": -79.39864,
+  "city": "Toronto",
+  "cc": "CA",
+  "src": "ror",
+  "t": "2026-12-14T05:12:30.258Z"
  },
  "ror|university of twente vacancies|": {
   "lat": 52.21833,
