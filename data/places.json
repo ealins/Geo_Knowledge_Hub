@@ -7059,6 +7059,14 @@
   "src": "city",
   "t": "2026-11-06T13:14:03.223Z"
  },
+ "city|spencerport|US": {
+  "lat": 43.18645,
+  "lon": -77.8039,
+  "city": "Spencerport",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-14T06:06:55.108Z"
+ },
  "city|spring|US": {
   "lat": 37.21533,
   "lon": -93.29824,
