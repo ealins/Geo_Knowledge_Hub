@@ -451,6 +451,14 @@
   "src": "city",
   "t": "2026-11-06T15:57:59.997Z"
  },
+ "city|arnsberg|DE": {
+  "lat": 51.38333,
+  "lon": 8.08333,
+  "city": "Arnsberg",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-16T05:59:05.086Z"
+ },
  "city|arsenal|US": {
   "lat": 41.13411,
   "lon": -112.023,
@@ -1057,7 +1065,7 @@
  },
  "city|boulogne-sur-mer-nord-ouest|FR": {
   "miss": true,
-  "t": "2026-12-09T05:11:27.581Z"
+  "t": "2026-12-16T05:59:05.093Z"
  },
  "city|bourg-en-bresse|FR": {
   "lat": 46.20574,
@@ -3723,6 +3731,14 @@
   "miss": true,
   "t": "2026-12-10T07:06:42.480Z"
  },
+ "city|illkirch-graffenstaden|FR": {
+  "lat": 48.52894,
+  "lon": 7.71523,
+  "city": "Illkirch-Graffenstaden",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-16T05:59:05.084Z"
+ },
  "city|imst|AT": {
   "lat": 47.24504,
   "lon": 10.73974,
@@ -5649,7 +5665,7 @@
  },
  "city|obwalden|CH": {
   "miss": true,
-  "t": "2026-12-09T05:11:27.581Z"
+  "t": "2026-12-16T05:59:05.379Z"
  },
  "city|offutt air force base|US": {
   "lat": 41.12024,
@@ -8562,6 +8578,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-06T13:14:00.258Z"
+ },
+ "city|woodstock|CA": {
+  "lat": 43.13339,
+  "lon": -80.7497,
+  "city": "Woodstock",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-16T05:59:05.109Z"
  },
  "city|woolston|GB": {
   "lat": 50.26096,
