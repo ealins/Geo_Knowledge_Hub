@@ -33,7 +33,7 @@
  },
  "city|1er arrondissement|FR": {
   "miss": true,
-  "t": "2026-12-09T07:06:59.175Z"
+  "t": "2026-12-16T16:17:59.220Z"
  },
  "city|8ème arrondissement|FR": {
   "miss": true,
@@ -565,7 +565,7 @@
  },
  "city|balsall heath|GB": {
   "miss": true,
-  "t": "2026-12-09T08:07:04.978Z"
+  "t": "2026-12-16T16:17:58.874Z"
  },
  "city|bangor|US": {
   "lat": 44.79884,
@@ -1121,7 +1121,7 @@
  },
  "city|bremgarten bei bern|CH": {
   "miss": true,
-  "t": "2026-12-09T07:06:59.174Z"
+  "t": "2026-12-16T16:17:59.220Z"
  },
  "city|bremgarten|CH": {
   "lat": 47.35109,
@@ -2109,7 +2109,7 @@
  },
  "city|den haag|NL": {
   "miss": true,
-  "t": "2026-12-09T15:07:08.568Z"
+  "t": "2026-12-16T16:17:59.221Z"
  },
  "city|denistone west|AU": {
   "lat": -33.80049,
@@ -2753,7 +2753,7 @@
  },
  "city|fort mcmurray region|CA": {
   "miss": true,
-  "t": "2026-12-09T15:07:08.883Z"
+  "t": "2026-12-16T16:17:59.824Z"
  },
  "city|fort mcmurray|CA": {
   "lat": 56.72676,
@@ -6205,11 +6205,11 @@
  },
  "city|provincia di milano|IT": {
   "miss": true,
-  "t": "2026-12-09T15:07:08.880Z"
+  "t": "2026-12-16T16:17:58.876Z"
  },
  "city|provincia di roma|IT": {
   "miss": true,
-  "t": "2026-12-09T15:07:08.880Z"
+  "t": "2026-12-16T16:17:58.875Z"
  },
  "city|provincia di siracusa|IT": {
   "miss": true,
@@ -8237,7 +8237,7 @@
  },
  "city|warszawa|PL": {
   "miss": true,
-  "t": "2026-12-09T15:07:08.552Z"
+  "t": "2026-12-16T16:17:58.880Z"
  },
  "city|washington|US": {
   "lat": 38.89511,
@@ -8853,7 +8853,7 @@
  },
  "ror|cooper aerial surveys co|US": {
   "miss": true,
-  "t": "2026-12-09T15:07:08.452Z"
+  "t": "2026-12-16T16:17:59.486Z"
  },
  "ror|curtin university|AU": {
   "lat": -31.95224,
