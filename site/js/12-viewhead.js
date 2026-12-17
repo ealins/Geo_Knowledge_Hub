@@ -6,7 +6,7 @@ const KIND_INFO = {
   course: ["Programmes", "Degree programmes, summer schools and courses."],
   event: ["Events", "Conferences, workshops and challenges with their deadlines."],
   funding: ["Funding", "Open grants and calls for proposals."],
-  resource: ["Resources", "Open datasets, code and models."],
+  resource: ["Resources", "Datasets, code and research software."],
   news: ["News", "Announcements from agencies, societies and labs."],
   people: ["Researchers", "Active researchers in each field, listed alphabetically."],
 };
