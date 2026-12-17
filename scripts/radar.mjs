@@ -4,6 +4,7 @@
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { findDeadline, datesIn } from "./deadline.mjs";
+import { isFakeSoftware } from "./fake-software.mjs";
 import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -655,6 +656,7 @@ for (let n = 0; n < todo.length; n += 8) {
 const items = [...merged.values()]
   .map((i) => (i.kind === "event" && i.starts && i.deadline && Date.parse(i.deadline) > Date.parse(i.starts) ? { ...i, deadline: null } : i))
   .filter(isLive)
+  .filter((i) => !isFakeSoftware(i))
   .filter((i) => i.kind !== "paper" || i.call || (i.impact ?? 0) >= minImpact)
   .filter((i) => !(i.call && !i.deadline)) // a call for papers is only listed once its deadline is known
   .filter((i) => !(i.kind === "event" && i.ends && Date.parse(i.ends) + 864e5 < now.getTime()))
