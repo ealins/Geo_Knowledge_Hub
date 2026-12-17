@@ -8239,6 +8239,14 @@
   "miss": true,
   "t": "2026-12-16T16:17:58.880Z"
  },
+ "city|washington|": {
+  "lat": 38.89511,
+  "lon": -77.03637,
+  "city": "Washington D.C.",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-17T00:09:30.206Z"
+ },
  "city|washington|US": {
   "lat": 38.89511,
   "lon": -77.03637,
