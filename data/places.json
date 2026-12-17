@@ -49,7 +49,7 @@
  },
  "city|aag.org|": {
   "miss": true,
-  "t": "2026-12-10T03:06:54.904Z"
+  "t": "2026-12-17T05:57:31.460Z"
  },
  "city|aalen|DE": {
   "lat": 48.83777,
@@ -149,7 +149,7 @@
  },
  "city|alameda pt|US": {
   "miss": true,
-  "t": "2026-12-10T05:12:08.779Z"
+  "t": "2026-12-17T05:57:28.953Z"
  },
  "city|alaska|US": {
   "lat": 61.21806,
@@ -161,7 +161,7 @@
  },
  "city|albena bulgaria|": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.414Z"
+  "t": "2026-12-17T05:57:31.746Z"
  },
  "city|alberta|CA": {
   "lat": 53.66684,
@@ -477,7 +477,7 @@
  },
  "city|asprs.org|": {
   "miss": true,
-  "t": "2026-12-10T03:06:53.824Z"
+  "t": "2026-12-17T05:57:30.254Z"
  },
  "city|assen|NL": {
   "lat": 52.99667,
@@ -2085,11 +2085,11 @@
  },
  "city|delft the netherlands|": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.158Z"
+  "t": "2026-12-17T05:57:31.740Z"
  },
  "city|delft university of technology|NL": {
   "miss": true,
-  "t": "2026-12-10T03:06:54.080Z"
+  "t": "2026-12-17T05:57:30.561Z"
  },
  "city|delft|NL": {
   "lat": 52.00667,
@@ -2333,7 +2333,7 @@
  },
  "city|earsel.org|": {
   "miss": true,
-  "t": "2026-12-10T03:06:54.656Z"
+  "t": "2026-12-17T05:57:31.164Z"
  },
  "city|earthobservations.org|": {
   "miss": true,
@@ -2501,7 +2501,7 @@
  },
  "city|eratosthenes.org.cy|": {
   "miss": true,
-  "t": "2026-12-10T03:06:54.656Z"
+  "t": "2026-12-17T05:57:28.953Z"
  },
  "city|erfurt|DE": {
   "lat": 50.97734,
@@ -3005,11 +3005,11 @@
  },
  "city|geo-week.com|": {
   "miss": true,
-  "t": "2026-12-10T03:06:54.907Z"
+  "t": "2026-12-17T05:57:31.175Z"
  },
  "city|geoforum.no|": {
   "miss": true,
-  "t": "2026-12-10T03:06:53.569Z"
+  "t": "2026-12-17T05:57:28.948Z"
  },
  "city|geoinformatienederland.nl|": {
   "miss": true,
@@ -3041,7 +3041,7 @@
  },
  "city|gim-international.com|": {
   "miss": true,
-  "t": "2026-12-10T03:06:54.653Z"
+  "t": "2026-12-17T05:57:30.249Z"
  },
  "city|glarus|CH": {
   "lat": 47.04057,
@@ -3089,7 +3089,7 @@
  },
  "city|gogeomatics.ca|": {
   "miss": true,
-  "t": "2026-12-10T03:06:53.563Z"
+  "t": "2026-12-17T05:57:28.655Z"
  },
  "city|going am wilden kaiser|AT": {
   "miss": true,
@@ -3541,7 +3541,7 @@
  },
  "city|hft stuttgart|DE": {
   "miss": true,
-  "t": "2026-12-10T03:06:54.077Z"
+  "t": "2026-12-17T05:57:30.555Z"
  },
  "city|higher ferry|GB": {
   "miss": true,
@@ -3693,7 +3693,7 @@
  },
  "city|iag-aig.org|": {
   "miss": true,
-  "t": "2026-12-10T03:06:54.656Z"
+  "t": "2026-12-17T05:57:31.166Z"
  },
  "city|ibiza|ES": {
   "lat": 38.90883,
@@ -3957,7 +3957,7 @@
  },
  "city|karlsruhe institute of technology|DE": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.664Z"
+  "t": "2026-12-17T05:57:32.316Z"
  },
  "city|karlstad|": {
   "lat": 59.3793,
@@ -4093,7 +4093,7 @@
  },
  "city|konya türkiye|": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.161Z"
+  "t": "2026-12-17T05:57:31.739Z"
  },
  "city|kowloon hong kong|": {
   "miss": true,
@@ -4673,7 +4673,7 @@
  },
  "city|ludwigsvorstadt-isarvorstadt|DE": {
   "miss": true,
-  "t": "2026-12-10T03:06:53.822Z"
+  "t": "2026-12-17T05:57:30.254Z"
  },
  "city|luleå|": {
   "lat": 65.58415,
@@ -6217,7 +6217,7 @@
  },
  "city|purdue university west lafayette|US": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.667Z"
+  "t": "2026-12-17T05:57:32.025Z"
  },
  "city|queensland|AU": {
   "lat": -21.48333,
@@ -6461,7 +6461,7 @@
  },
  "city|rome italy|": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.161Z"
+  "t": "2026-12-17T05:57:31.735Z"
  },
  "city|ronneby|": {
   "lat": 56.20999,
@@ -6541,7 +6541,7 @@
  },
  "city|rspsoc.org.uk|": {
   "miss": true,
-  "t": "2026-12-10T03:06:54.080Z"
+  "t": "2026-12-17T05:57:31.169Z"
  },
  "city|rusholme|GB": {
   "lat": 53.45417,
@@ -6949,7 +6949,7 @@
  },
  "city|seine-maritime|FR": {
   "miss": true,
-  "t": "2026-12-10T05:12:09.597Z"
+  "t": "2026-12-17T05:57:29.975Z"
  },
  "city|sevenoaks|GB": {
   "lat": 51.27266,
@@ -7313,7 +7313,7 @@
  },
  "city|stuttgart germany|": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.161Z"
+  "t": "2026-12-17T05:57:31.457Z"
  },
  "city|stuttgart|": {
   "lat": 48.78232,
@@ -7385,7 +7385,7 @@
  },
  "city|swedish university of agricultural sciences|SE": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.414Z"
+  "t": "2026-12-17T05:57:29.970Z"
  },
  "city|swindon|GB": {
   "lat": 51.55797,
@@ -7397,7 +7397,7 @@
  },
  "city|sydney region|AU": {
   "miss": true,
-  "t": "2026-12-10T05:12:08.472Z"
+  "t": "2026-12-17T05:57:29.970Z"
  },
  "city|sydney|AU": {
   "lat": -33.86785,
@@ -7433,7 +7433,7 @@
  },
  "city|tainan chinese taipei|": {
   "miss": true,
-  "t": "2026-12-10T03:06:54.907Z"
+  "t": "2026-12-17T05:57:31.459Z"
  },
  "city|tallahassee|US": {
   "lat": 30.43826,
@@ -7717,7 +7717,7 @@
  },
  "city|tu wien|AT": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.918Z"
+  "t": "2026-12-17T05:57:29.965Z"
  },
  "city|tucson|US": {
   "lat": 32.22174,
@@ -7789,7 +7789,7 @@
  },
  "city|university of bristol|GB": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.921Z"
+  "t": "2026-12-17T05:57:32.316Z"
  },
  "city|university of british columbia|CA": {
   "lat": 49.26418,
@@ -7801,7 +7801,7 @@
  },
  "city|university of calgary|CA": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.920Z"
+  "t": "2026-12-17T05:57:32.596Z"
  },
  "city|university of california|US": {
   "lat": 32.88477,
@@ -7821,7 +7821,7 @@
  },
  "city|university of exeter|GB": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.667Z"
+  "t": "2026-12-17T05:57:32.315Z"
  },
  "city|university of florida|US": {
   "lat": 29.64413,
@@ -7857,7 +7857,7 @@
  },
  "city|university of potsdam|DE": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.922Z"
+  "t": "2026-12-17T05:57:32.313Z"
  },
  "city|university of reading|GB": {
   "miss": true,
@@ -7865,7 +7865,7 @@
  },
  "city|university of southampton|GB": {
   "miss": true,
-  "t": "2026-12-10T03:06:54.908Z"
+  "t": "2026-12-17T05:57:31.456Z"
  },
  "city|university of southern queensland|AU": {
   "miss": true,
@@ -7877,11 +7877,11 @@
  },
  "city|university of twente|NL": {
   "miss": true,
-  "t": "2026-12-10T03:06:53.568Z"
+  "t": "2026-12-17T05:57:28.664Z"
  },
  "city|university of wisconsin–madison|US": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.668Z"
+  "t": "2026-12-17T05:57:32.031Z"
  },
  "city|university|US": {
   "lat": 28.07389,
@@ -8161,7 +8161,7 @@
  },
  "city|wageningen university & research|NL": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.414Z"
+  "t": "2026-12-17T05:57:32.021Z"
  },
  "city|wahiawa|US": {
   "lat": 21.50279,
@@ -8229,11 +8229,11 @@
  },
  "city|warrnambool region|AU": {
   "miss": true,
-  "t": "2026-12-10T05:12:08.469Z"
+  "t": "2026-12-17T05:57:28.660Z"
  },
  "city|warsaw poland|": {
   "miss": true,
-  "t": "2026-12-10T03:06:55.411Z"
+  "t": "2026-12-17T05:57:32.026Z"
  },
  "city|warszawa|PL": {
   "miss": true,
@@ -8433,7 +8433,7 @@
  },
  "city|western australia|AU": {
   "miss": true,
-  "t": "2026-12-10T05:12:09.905Z"
+  "t": "2026-12-17T05:57:28.669Z"
  },
  "city|westminster|US": {
   "lat": 39.83665,
@@ -8793,7 +8793,7 @@
  },
  "ror|bateman civil survey|GB": {
   "miss": true,
-  "t": "2026-12-10T05:12:10.243Z"
+  "t": "2026-12-17T05:57:30.280Z"
  },
  "ror|birmingham city university|": {
   "lat": 52.48142,
@@ -8821,7 +8821,7 @@
  },
  "ror|cansel survey equipment inc.|CA": {
   "miss": true,
-  "t": "2026-12-10T05:12:09.606Z"
+  "t": "2026-12-17T05:57:29.688Z"
  },
  "ror|cardiff university|": {
   "lat": 51.48,
@@ -8965,7 +8965,7 @@
  },
  "ror|hft stuttgart|DE": {
   "miss": true,
-  "t": "2026-12-10T03:06:54.404Z"
+  "t": "2026-12-17T05:57:30.885Z"
  },
  "ror|hochschule bochum zentralcampus|DE": {
   "lat": 51.48165,
@@ -9265,7 +9265,7 @@
  },
  "ror|the university of texas at austin|GB": {
   "miss": true,
-  "t": "2026-12-10T05:12:10.630Z"
+  "t": "2026-12-17T05:57:30.638Z"
  },
  "ror|the university of utah|US": {
   "lat": 40.76078,
