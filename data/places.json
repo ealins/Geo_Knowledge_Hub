@@ -823,6 +823,10 @@
   "src": "city",
   "t": "2026-11-05T00:35:55.114Z"
  },
+ "city|berkshire|GB": {
+  "miss": true,
+  "t": "2026-12-17T11:58:13.962Z"
+ },
  "city|berlin|": {
   "lat": 52.52437,
   "lon": 13.41053,
@@ -1518,6 +1522,10 @@
   "cc": "FR",
   "src": "city",
   "t": "2026-11-20T05:13:12.937Z"
+ },
+ "city|castilla y león|ES": {
+  "miss": true,
+  "t": "2026-12-17T11:58:13.975Z"
  },
  "city|cataluña|ES": {
   "miss": true,
@@ -3299,6 +3307,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:47.876Z"
  },
+ "city|halifax|CA": {
+  "lat": 44.64269,
+  "lon": -63.57688,
+  "city": "Halifax",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-17T11:58:15.200Z"
+ },
  "city|hall in tirol|AT": {
   "lat": 47.28333,
   "lon": 11.51667,
@@ -3690,6 +3706,14 @@
   "cc": "IN",
   "src": "city",
   "t": "2026-11-05T00:55:34.819Z"
+ },
+ "city|hyères|FR": {
+  "lat": 43.12038,
+  "lon": 6.12857,
+  "city": "Hyères",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-17T11:58:13.960Z"
  },
  "city|iag-aig.org|": {
   "miss": true,
@@ -4751,6 +4775,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:46.709Z"
  },
+ "city|main centre|CA": {
+  "lat": 50.58337,
+  "lon": -107.35131,
+  "city": "Main Centre",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-17T11:58:15.204Z"
+ },
  "city|majadas|ES": {
   "lat": 39.94291,
   "lon": -5.74589,
@@ -5174,6 +5206,14 @@
   "cc": "FR",
   "src": "city",
   "t": "2026-11-10T21:45:13.803Z"
+ },
+ "city|mount rainier|US": {
+  "lat": 46.85283,
+  "lon": -121.76049,
+  "city": "Mount Rainier",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-17T11:58:14.288Z"
  },
  "city|mountain view|US": {
   "lat": 35.86841,
@@ -5942,6 +5982,14 @@
   "cc": "AU",
   "src": "city",
   "t": "2026-11-05T13:30:38.402Z"
+ },
+ "city|perthville|AU": {
+  "lat": -33.48741,
+  "lon": 149.54642,
+  "city": "Perthville",
+  "cc": "AU",
+  "src": "city",
+  "t": "2026-12-17T11:58:14.289Z"
  },
  "city|pesaro|IT": {
   "lat": 43.90921,
@@ -7055,6 +7103,14 @@
   "src": "city",
   "t": "2026-11-06T13:13:58.061Z"
  },
+ "city|siracusa|IT": {
+  "lat": 37.07542,
+  "lon": 15.28664,
+  "city": "Syracuse",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-17T11:58:14.292Z"
+ },
  "city|sligo|": {
   "lat": 54.26969,
   "lon": -8.46943,
@@ -7754,6 +7810,14 @@
   "cc": "CA",
   "src": "city",
   "t": "2026-12-04T05:12:29.520Z"
+ },
+ "city|überlingen|DE": {
+  "lat": 47.76977,
+  "lon": 9.17136,
+  "city": "Überlingen",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-17T11:58:13.974Z"
  },
  "city|ulm|DE": {
   "lat": 48.39841,
@@ -9114,6 +9178,14 @@
   "cc": "US",
   "src": "ror",
   "t": "2026-11-17T05:11:14.032Z"
+ },
+ "ror|northern alberta institute of technology|CA": {
+  "lat": 53.55014,
+  "lon": -113.46871,
+  "city": "Edmonton",
+  "cc": "CA",
+  "src": "ror",
+  "t": "2026-12-17T11:58:14.889Z"
  },
  "ror|nova scotia community college|CA": {
   "lat": 44.64269,
