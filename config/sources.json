@@ -1457,6 +1457,49 @@
       "_note": "disabled: site blocks automated access or page not found"
     },
     {
+      "id": "jobtech-doktorand-1",
+      "name": "Arbetsförmedlingen (Sweden)",
+      "url": "https://jobsearch.api.jobtechdev.se/search?occupation-group=NNK9_F1o_pK5&limit=100",
+      "type": "jobtech",
+      "kind": "job",
+      "api": true,
+      "deep": true,
+      "enabled": true,
+      "note": "All doctoral-student and postdoc ads (JobTech occupation group), filtered to the field locally"
+    },
+    {
+      "id": "jobtech-doktorand-2",
+      "name": "Arbetsförmedlingen (Sweden)",
+      "url": "https://jobsearch.api.jobtechdev.se/search?occupation-group=NNK9_F1o_pK5&limit=100&offset=100",
+      "type": "jobtech",
+      "kind": "job",
+      "api": true,
+      "deep": true,
+      "enabled": true,
+      "note": "All doctoral-student and postdoc ads (JobTech occupation group), filtered to the field locally"
+    },
+    {
+      "id": "jobtech-doktorand-3",
+      "name": "Arbetsförmedlingen (Sweden)",
+      "url": "https://jobsearch.api.jobtechdev.se/search?occupation-group=NNK9_F1o_pK5&limit=100&offset=200",
+      "type": "jobtech",
+      "kind": "job",
+      "api": true,
+      "deep": true,
+      "enabled": true,
+      "note": "All doctoral-student and postdoc ads (JobTech occupation group), filtered to the field locally"
+    },
+    {
+      "id": "jobbnorge",
+      "name": "Jobbnorge (Norway)",
+      "url": "https://publicapi.jobbnorge.no/v3/Jobs",
+      "type": "jobbnorge",
+      "kind": "job",
+      "api": true,
+      "enabled": true,
+      "note": "Norwegian public-sector and university jobs, open JSON API, no key, filtered to the field locally"
+    },
+    {
       "id": "jobtech-gis",
       "name": "Arbetsförmedlingen (Sweden)",
       "url": "https://jobsearch.api.jobtechdev.se/search?q=GIS&limit=50",

@@ -174,16 +174,43 @@ function parseArbeitsagentur(body) {
 }
 
 // JobTech (Arbetsförmedlingen, Sweden): open public API, no key. Adverts carry a real application deadline.
-function parseJobtech(body) {
+// With "deep": true (broad queries such as all doctoral ads), the field terms are read from the whole opening of the
+// advert. One passing mention of GIS, GNSS or surveying is not enough on its own.
+const PASSING = new Set(["GIS", "GNSS", "surveying"]);
+function deepTerms(text) {
+  const terms = hasStrong(text.slice(0, 2500)).map((d) => d.term);
+  return terms.length > 1 || terms.some((t) => !PASSING.has(t)) ? terms.join(", ") : "";
+}
+function parseJobtech(body, source) {
   const data = JSON.parse(body);
   return (data.hits || []).filter((j) => j.webpage_url && !j.removed).map((j) => ({
     title: `${j.headline || ""}${j.employer?.name ? " – " + j.employer.name : ""}`,
     link: j.webpage_url,
     date: j.publication_date || "",
     deadline: j.application_deadline || "",
-    summary: `${j.occupation?.label || ""}. ${(j.description?.text || "").replace(/\s+/g, " ").slice(0, 400)}`,
+    summary: source.deep
+      ? deepTerms(`${j.headline || ""} ${(j.description?.text || "").replace(/\s+/g, " ")}`)
+      : `${j.occupation?.label || ""}. ${(j.description?.text || "").replace(/\s+/g, " ").slice(0, 400)}`,
     location: [j.workplace_address?.municipality || j.workplace_address?.region, "Sweden"].filter(Boolean).join(", "),
   }));
+}
+
+// Jobbnorge (Norway): public job API, no key, one JSON array of all current ads. Deadlines are dd.mm.yyyy.
+function parseJobbnorge(body) {
+  const data = JSON.parse(body);
+  return (Array.isArray(data) ? data : data.jobs || []).filter((j) => j.link && j.title).map((j) => {
+    const d = /^(\d{2})\.(\d{2})\.(\d{4})/.exec(j.deadline || ""), place = j.locations?.[0]?.area;
+    return {
+      title: `${clean(j.title)}${j.employer ? " – " + clean(j.employer) : ""}`,
+      link: j.link,
+      date: "",
+      deadline: d ? `${d[3]}-${d[2]}-${d[1]}T23:59:59Z` : "",
+      summary: clean(j.summary || "").slice(0, 400),
+      location: [typeof place === "string" ? place : "", "Norway"].filter(Boolean).join(", "),
+      open_posting: !d,
+      ...(d ? {} : { date: nowIso }),
+    };
+  });
 }
 
 // Reed (UK job board): free Jobseeker API, key in REED_API_KEY (basic auth user name). Dates are dd/mm/yyyy.
@@ -561,7 +588,8 @@ async function runSource(src, statusOut) {
       : src.type === "sedia" ? parseSedia(body)
       : src.type === "arbeitsagentur" ? parseArbeitsagentur(body)
       : src.type === "reed" ? parseReed(body).filter((r) => hasStrong(`${r.title} ${r.summary}`).length)
-      : src.type === "jobtech" ? parseJobtech(body).filter((r) => hasStrong(`${r.title} ${r.summary}`).length)
+      : src.type === "jobtech" ? parseJobtech(body, src).filter((r) => (src.deep ? r.summary : hasStrong(`${r.title} ${r.summary}`).length))
+      : src.type === "jobbnorge" ? parseJobbnorge(body).filter((r) => hasStrong(`${r.title} ${r.summary}`).length)
       : src.type === "isprs-calendar" ? parseIsprsCalendar(body, src)
       : src.type === "jobsacuk" ? await verifyAdverts(parseJobsAc(body, src))
       : src.type === "euraxess" ? await verifyAdverts(parseEuraxess(body))
@@ -619,7 +647,7 @@ for (const it of fresh) {
 // Listing pages (html) show only what is currently open: if such a source was
 // read successfully and an item is no longer on it, the item is gone. Feeds
 // and APIs roll over quickly, so their items keep the per-kind window instead.
-const htmlOk = new Set(enabled.filter((s) => ["html", "jobtech", "reed", "jobsacuk", "euraxess", "adzuna", "collected", "boards", "page", "discovered", "discovered-events", "curated", "opendata"].includes(s.type) && statusOut[s.id]?.state === "ok").map((s) => s.id));
+const htmlOk = new Set(enabled.filter((s) => ["html", "jobtech", "jobbnorge", "reed", "jobsacuk", "euraxess", "adzuna", "collected", "boards", "page", "discovered", "discovered-events", "curated", "opendata"].includes(s.type) && statusOut[s.id]?.state === "ok").map((s) => s.id));
 const enabledIds = new Set(enabled.map((s) => s.id));
 for (const it of previous.items ?? []) {
   if (merged.has(it.id) || htmlOk.has(it.source) || !enabledIds.has(it.source)) continue;
