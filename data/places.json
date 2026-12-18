@@ -4777,7 +4777,7 @@
  },
  "city|lutherstadt wittenberg|DE": {
   "miss": true,
-  "t": "2026-12-11T08:06:52.048Z"
+  "t": "2026-12-18T09:08:36.053Z"
  },
  "city|luzern|CH": {
   "lat": 47.05048,
@@ -8162,6 +8162,14 @@
   "cc": "SE",
   "src": "city",
   "t": "2026-11-24T13:07:19.907Z"
+ },
+ "city|varberg|": {
+  "lat": 57.10557,
+  "lon": 12.25078,
+  "city": "Varberg",
+  "cc": "SE",
+  "src": "city",
+  "t": "2026-12-18T09:08:36.052Z"
  },
  "city|västerås|": {
   "lat": 59.61617,
