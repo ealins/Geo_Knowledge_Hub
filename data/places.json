@@ -795,6 +795,10 @@
   "src": "city",
   "t": "2026-11-25T05:11:18.704Z"
  },
+ "city|bentall centre|CA": {
+  "miss": true,
+  "t": "2026-12-18T05:11:58.388Z"
+ },
  "city|benton harbor|US": {
   "lat": 42.11671,
   "lon": -86.45419,
@@ -802,6 +806,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-12-04T05:12:29.520Z"
+ },
+ "city|bentonville|US": {
+  "lat": 36.37285,
+  "lon": -94.20882,
+  "city": "Bentonville",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-18T05:11:58.389Z"
  },
  "city|berczy park|CA": {
   "miss": true,
@@ -2059,6 +2071,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:47.584Z"
  },
+ "city|davos|CH": {
+  "lat": 46.80429,
+  "lon": 9.83723,
+  "city": "Davos",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-18T05:11:58.640Z"
+ },
  "city|dayton|US": {
   "lat": 39.75895,
   "lon": -84.19161,
@@ -2389,7 +2409,7 @@
  },
  "city|edinburgh city centre|GB": {
   "miss": true,
-  "t": "2026-12-09T15:07:08.552Z"
+  "t": "2026-12-18T05:11:57.577Z"
  },
  "city|edinburgh technopole|GB": {
   "miss": true,
@@ -2490,6 +2510,14 @@
   "cc": "CA",
   "src": "city",
   "t": "2026-11-05T13:30:37.572Z"
+ },
+ "city|ellesmere port|GB": {
+  "lat": 53.27875,
+  "lon": -2.90134,
+  "city": "Ellesmere Port",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-18T05:11:57.842Z"
  },
  "city|elrick|GB": {
   "lat": 57.15062,
@@ -3587,6 +3615,14 @@
   "src": "city",
   "t": "2026-12-14T05:12:29.893Z"
  },
+ "city|hillview|US": {
+  "lat": 39.4506,
+  "lon": -90.54124,
+  "city": "Hillview",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-18T05:11:58.388Z"
+ },
  "city|hochdorf|CH": {
   "lat": 47.16841,
   "lon": 8.29179,
@@ -3826,6 +3862,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-12-03T05:32:43.820Z"
+ },
+ "city|ipswich|GB": {
+  "lat": 52.05917,
+  "lon": 1.15545,
+  "city": "Ipswich",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-18T05:11:57.843Z"
  },
  "city|iqaluit|CA": {
   "lat": 63.74697,
@@ -5143,6 +5187,14 @@
   "src": "city",
   "t": "2026-12-11T05:12:05.242Z"
  },
+ "city|montfort-l'amaury|FR": {
+  "lat": 48.77275,
+  "lon": 1.81309,
+  "city": "Montfort-l'Amaury",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-18T05:11:57.579Z"
+ },
  "city|montgomery|US": {
   "lat": 32.36681,
   "lon": -86.29997,
@@ -5763,6 +5815,14 @@
   "src": "city",
   "t": "2026-11-25T05:11:18.363Z"
  },
+ "city|olympia|US": {
+  "lat": 47.04491,
+  "lon": -122.90169,
+  "city": "Olympia",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-18T05:11:58.135Z"
+ },
  "city|oosterhout|NL": {
   "lat": 51.645,
   "lon": 4.85972,
@@ -6034,6 +6094,14 @@
   "cc": "DE",
   "src": "city",
   "t": "2026-11-05T00:35:55.384Z"
+ },
+ "city|pfäffikon|CH": {
+  "lat": 47.36453,
+  "lon": 8.79202,
+  "city": "Pfaeffikon",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-18T05:11:58.640Z"
  },
  "city|pfaffnau|CH": {
   "lat": 47.22772,
@@ -6467,6 +6535,14 @@
   "src": "city",
   "t": "2026-11-09T14:19:25.021Z"
  },
+ "city|richmond hill|CA": {
+  "lat": 43.87111,
+  "lon": -79.43725,
+  "city": "Richmond Hill",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-18T05:11:58.643Z"
+ },
  "city|richmond|CA": {
   "lat": 49.17003,
   "lon": -123.13683,
@@ -6742,6 +6818,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-05T00:35:57.152Z"
+ },
+ "city|salt lake city|US": {
+  "lat": 40.76078,
+  "lon": -111.89105,
+  "city": "Salt Lake City",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-18T05:11:58.386Z"
  },
  "city|salt lake county|US": {
   "miss": true,
@@ -7459,6 +7543,14 @@
   "src": "city",
   "t": "2026-11-19T06:06:54.780Z"
  },
+ "city|sydenham|NZ": {
+  "lat": -43.54696,
+  "lon": 172.63594,
+  "city": "Sydenham",
+  "cc": "NZ",
+  "src": "city",
+  "t": "2026-12-18T05:11:57.842Z"
+ },
  "city|sydney region|AU": {
   "miss": true,
   "t": "2026-12-17T05:57:29.970Z"
@@ -7754,6 +7846,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-08T12:11:02.646Z"
+ },
+ "city|trappes|FR": {
+  "lat": 48.77413,
+  "lon": 2.01781,
+  "city": "Trappes",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-18T05:11:57.577Z"
  },
  "city|tréguier|FR": {
   "lat": 48.78469,
@@ -9282,6 +9382,10 @@
   "cc": "US",
   "src": "ror",
   "t": "2026-12-11T05:12:06.016Z"
+ },
+ "ror|survey solutions|GB": {
+  "miss": true,
+  "t": "2026-12-18T05:11:57.562Z"
  },
  "ror|swedish university of agricultural sciences|SE": {
   "lat": 59.85882,
