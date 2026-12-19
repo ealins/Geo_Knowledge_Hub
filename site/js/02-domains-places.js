@@ -153,9 +153,11 @@ function filtered(ignoreKind, ignoreDomain, ignoreSub, ignoreWhere) {
   const q = st.q.trim().toLowerCase();
   return feed.items.filter(it =>
     (ignoreKind || st.kind === "all" || it.kind === st.kind) &&
+    (!st.quickType || quickTypeMatches(it, st.quickType)) &&
+    (!st.deadlineWindow || (it.deadline && Date.parse(it.deadline) >= Date.now() && Date.parse(it.deadline) <= Date.now() + Number(st.deadlineWindow) * 864e5)) &&
     (!st.topic || (it.matched || []).includes(st.topic)) &&
     (ignoreWhere || !st.continent || !contOf(it) || contOf(it) === st.continent) &&
-    (ignoreWhere || !st.country || !contOf(it) || countryOf(it) === st.country) &&
+    (ignoreWhere || !st.country || countryOf(it) === st.country) &&
     (ignoreDomain || !st.domain || it._d.has(st.domain)) &&
     (ignoreSub || ignoreDomain || !st.sub || it._s.has(st.domain + ":" + st.sub)) &&
     (!AI[it.id] || AI[it.id].relevance >= 3) &&

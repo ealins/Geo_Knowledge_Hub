@@ -22,7 +22,7 @@ const isCall = it => it.kind === "paper" && it.call;
 const upcoming = it => it.kind === "event" && it.ends && Date.parse(it.ends) + 864e5 >= Date.now();
 const when = it => Date.parse(it.deadline || it.starts || 0) || 0;
 let PEOPLE = null;
-const st = { pfield: "", continent: "", country: "", domain: "", sub: "", kind: "all", ptype: "", group: "", topic: "", source: "", q: "", sort: "auto", newOnly: false, unlisted: false, savedOnly: false, shown: PAGE };
+const st = { pfield: "", continent: "", country: "", domain: "", sub: "", kind: "all", ptype: "", quickType: "", deadlineWindow: "", group: "", topic: "", source: "", q: "", sort: "closing", newOnly: false, unlisted: false, savedOnly: false, shown: PAGE };
 let feed = { items: [] }, status = {}, saved = new Set();
 
 const $ = id => document.getElementById(id);

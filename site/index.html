@@ -91,9 +91,6 @@
       <label class="check"><input type="checkbox" id="newOnly"> New this week only</label>
       <label class="check"><input type="checkbox" id="unlisted"> Include items without a listed deadline</label>
       <label class="check"><input type="checkbox" id="savedOnly"> Saved only</label></section>
-      <section class="ftile"><h3>Order</h3>
-      <label class="sr" for="sort">Sort</label>
-      <select id="sort"><option value="auto">Best first</option><option value="match">Best match for me</option><option value="seen">Recently found</option><option value="published">Publication date</option><option value="title">Title A to Z</option></select></section>
      </details>
     </aside>
 
@@ -103,6 +100,24 @@
         <div class="toolbar">
           <label class="sr" for="q">Search</label>
           <div class="sbox"><input id="q" type="search" placeholder="Search titles, sources and topics" autocomplete="off"><kbd>/</kbd></div>
+          <label><span>Type</span><select id="typeFilter">
+            <option value="">All types</option><option value="phd">PhD</option><option value="masters">Master's</option>
+            <option value="conference">Conference</option><option value="paper">Paper</option><option value="news">News</option>
+          </select></label>
+          <label><span>Country</span><select id="country"><option value="">All countries</option></select></label>
+          <label><span>Deadline</span><select id="deadlineWindow">
+            <option value="">Any deadline</option><option value="7">Next 7 days</option>
+            <option value="30">Next 30 days</option><option value="90">Next 90 days</option>
+          </select></label>
+          <label><span>Sort</span><select id="sort">
+            <option value="closing">Closing soon</option><option value="deadline">Deadline</option>
+            <option value="newest">Newest</option><option value="auto">Best first</option>
+            <option value="match">Best match for me</option><option value="published">Publication date</option>
+            <option value="title">Title A to Z</option>
+          </select></label>
+          <button type="button" class="saved-view" id="savedView" aria-pressed="false">Saved view</button>
+          <button type="button" class="calendar" id="calendar">Download .ics</button>
+          <span id="calendarStatus" class="sr" role="status" aria-live="polite"></span>
         </div>
         <div class="where" id="where" aria-label="Filter by place"></div>
       </div>
@@ -112,7 +127,7 @@
       <div id="board"></div>
       <section class="panel listp" id="listp" aria-label="List">
         <div id="lhead"></div>
-        <div id="list"></div>
+        <div id="list"><p class="loading" role="status">Loading deadlines…</p></div>
         <button class="more" id="more" hidden>Show more</button>
       </section>
     </section>
