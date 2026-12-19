@@ -1,4 +1,8 @@
 {
+ "city|'s-gravenhage|NL": {
+  "miss": true,
+  "t": "2026-12-19T05:13:12.143Z"
+ },
  "city|'s-gravenland|NL": {
   "lat": 52.238,
   "lon": 5.122,
@@ -2193,7 +2197,7 @@
  },
  "city|dgpf.de|": {
   "miss": true,
-  "t": "2026-12-12T05:12:35.101Z"
+  "t": "2026-12-19T05:13:13.062Z"
  },
  "city|didcot|GB": {
   "lat": 51.60928,
@@ -2534,6 +2538,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-24T05:11:29.857Z"
+ },
+ "city|emmen|CH": {
+  "lat": 47.07819,
+  "lon": 8.27331,
+  "city": "Emmen",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-19T05:13:12.136Z"
  },
  "city|enschede|": {
   "lat": 52.21833,
@@ -3511,6 +3523,14 @@
   "src": "city",
   "t": "2026-11-20T05:13:11.091Z"
  },
+ "city|helmsley|GB": {
+  "lat": 54.24577,
+  "lon": -1.05683,
+  "city": "Helmsley",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-19T05:13:11.794Z"
+ },
  "city|helsingborg|": {
   "lat": 56.04673,
   "lon": 12.69437,
@@ -3789,7 +3809,7 @@
  },
  "city|ile-de-france|FR": {
   "miss": true,
-  "t": "2026-11-17T23:06:57.401Z"
+  "t": "2026-12-19T05:13:12.726Z"
  },
  "city|ille-et-vilaine|FR": {
   "miss": true,
@@ -5143,6 +5163,14 @@
   "src": "city",
   "t": "2026-12-14T05:12:29.874Z"
  },
+ "city|minesing|CA": {
+  "lat": 44.4415,
+  "lon": -79.83928,
+  "city": "Minesing",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-19T05:13:11.793Z"
+ },
  "city|mississauga|CA": {
   "lat": 43.5789,
   "lon": -79.6583,
@@ -5195,6 +5223,14 @@
   "src": "city",
   "t": "2026-12-11T05:12:05.242Z"
  },
+ "city|montefredane|IT": {
+  "lat": 40.95978,
+  "lon": 14.81374,
+  "city": "Montefredane",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-19T05:13:12.726Z"
+ },
  "city|montfort-l'amaury|FR": {
   "lat": 48.77275,
   "lon": 1.81309,
@@ -5242,6 +5278,14 @@
   "cc": "CA",
   "src": "city",
   "t": "2026-11-05T13:30:37.855Z"
+ },
+ "city|montrouge|FR": {
+  "lat": 48.8162,
+  "lon": 2.31393,
+  "city": "Montrouge",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-19T05:13:12.726Z"
  },
  "city|morden|GB": {
   "lat": 51.39822,
@@ -6353,7 +6397,7 @@
  },
  "city|provincia di siracusa|IT": {
   "miss": true,
-  "t": "2026-12-12T05:12:34.809Z"
+  "t": "2026-12-19T05:13:12.726Z"
  },
  "city|purdue university west lafayette|US": {
   "miss": true,
@@ -6690,6 +6734,14 @@
  "city|rspsoc.org.uk|": {
   "miss": true,
   "t": "2026-12-17T05:57:31.169Z"
+ },
+ "city|rubidoux|US": {
+  "lat": 33.99613,
+  "lon": -117.4056,
+  "city": "Rubidoux",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-19T05:13:11.798Z"
  },
  "city|rusholme|GB": {
   "lat": 53.45417,
@@ -7835,6 +7887,14 @@
   "src": "city",
   "t": "2026-11-13T13:30:21.232Z"
  },
+ "city|toruń|PL": {
+  "lat": 53.01375,
+  "lon": 18.59814,
+  "city": "Torun",
+  "cc": "PL",
+  "src": "city",
+  "t": "2026-12-19T05:13:11.794Z"
+ },
  "city|toulouse|FR": {
   "lat": 43.60426,
   "lon": 1.44367,
@@ -8503,6 +8563,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:47.590Z"
  },
+ "city|weinfelden|CH": {
+  "lat": 47.56667,
+  "lon": 9.1,
+  "city": "Weinfelden",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-19T05:13:12.136Z"
+ },
  "city|wellington|NZ": {
   "lat": -41.28664,
   "lon": 174.77557,
@@ -9090,6 +9158,10 @@
   "cc": "US",
   "src": "ror",
   "t": "2026-12-14T05:12:31.143Z"
+ },
+ "ror|environmental systems research institute, inc.|NL": {
+  "miss": true,
+  "t": "2026-12-19T05:13:12.389Z"
  },
  "ror|eth zurich jobs|": {
   "lat": 47.36667,
