@@ -4045,7 +4045,7 @@
  },
  "city|kanton schaffhausen|CH": {
   "miss": true,
-  "t": "2026-12-12T05:12:34.507Z"
+  "t": "2026-12-19T05:17:57.316Z"
  },
  "city|karabük türkiye|": {
   "miss": true,
@@ -6475,6 +6475,14 @@
   "src": "city",
   "t": "2026-11-07T11:57:07.905Z"
  },
+ "city|recklinghausen|DE": {
+  "lat": 51.61379,
+  "lon": 7.19738,
+  "city": "Recklinghausen",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-19T05:17:57.012Z"
+ },
  "city|red deer county|CA": {
   "miss": true,
   "t": "2026-12-12T07:06:54.453Z"
@@ -7130,6 +7138,14 @@
   "cc": "CH",
   "src": "city",
   "t": "2026-11-11T13:01:20.846Z"
+ },
+ "city|scoresby|AU": {
+  "lat": -37.9,
+  "lon": 145.23334,
+  "city": "Scoresby",
+  "cc": "AU",
+  "src": "city",
+  "t": "2026-12-19T05:17:57.013Z"
  },
  "city|scott air force base|US": {
   "lat": 38.5427,
@@ -8731,6 +8747,14 @@
   "src": "city",
   "t": "2026-12-03T05:11:37.268Z"
  },
+ "city|whitby|GB": {
+  "lat": 54.48774,
+  "lon": -0.61498,
+  "city": "Whitby",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-19T05:17:57.013Z"
+ },
  "city|white settlement|US": {
   "lat": 32.75957,
   "lon": -97.45835,
@@ -8934,6 +8958,14 @@
   "cc": "CA",
   "src": "city",
   "t": "2026-12-11T05:12:05.243Z"
+ },
+ "city|york|GB": {
+  "lat": 53.95763,
+  "lon": -1.08271,
+  "city": "York",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-19T05:17:57.032Z"
  },
  "city|ypenburg|NL": {
   "lat": 52.04098,
