@@ -41,7 +41,7 @@
  },
  "city|8ème arrondissement|FR": {
   "miss": true,
-  "t": "2026-12-13T05:12:53.225Z"
+  "t": "2026-12-20T05:13:58.260Z"
  },
  "city|a coruña|ES": {
   "lat": 43.37135,
@@ -163,6 +163,14 @@
   "src": "city",
   "t": "2026-11-19T06:06:54.784Z"
  },
+ "city|albany|NZ": {
+  "lat": -36.71667,
+  "lon": 174.7,
+  "city": "Albany",
+  "cc": "NZ",
+  "src": "city",
+  "t": "2026-12-20T05:13:58.002Z"
+ },
  "city|albena bulgaria|": {
   "miss": true,
   "t": "2026-12-17T05:57:31.746Z"
@@ -279,6 +287,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:47.291Z"
  },
+ "city|altamont|US": {
+  "lat": 35.42952,
+  "lon": -85.72303,
+  "city": "Altamont",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-20T05:13:58.260Z"
+ },
  "city|altdorf|CH": {
   "lat": 46.88042,
   "lon": 8.64441,
@@ -341,7 +357,7 @@
  },
  "city|amiens 4e (est)|FR": {
   "miss": true,
-  "t": "2026-12-13T05:12:53.233Z"
+  "t": "2026-12-20T05:13:57.744Z"
  },
  "city|amsterdam|NL": {
   "lat": 52.37403,
@@ -1081,7 +1097,7 @@
  },
  "city|bouches-du-rhône|FR": {
   "miss": true,
-  "t": "2026-12-13T05:12:53.560Z"
+  "t": "2026-12-20T05:13:59.009Z"
  },
  "city|boulogne-sur-mer-nord-ouest|FR": {
   "miss": true,
@@ -2747,6 +2763,10 @@
   "src": "city",
   "t": "2026-11-27T05:11:24.394Z"
  },
+ "city|forbes area|AU": {
+  "miss": true,
+  "t": "2026-12-20T05:13:57.745Z"
+ },
  "city|forest heights|US": {
   "lat": 38.80956,
   "lon": -76.99803,
@@ -4411,6 +4431,14 @@
   "src": "city",
   "t": "2026-11-17T05:11:14.286Z"
  },
+ "city|las rozas de madrid|ES": {
+  "lat": 40.49292,
+  "lon": -3.87371,
+  "city": "Las Rozas de Madrid",
+  "cc": "ES",
+  "src": "city",
+  "t": "2026-12-20T05:13:57.745Z"
+ },
  "city|las vegas|US": {
   "lat": 36.17497,
   "lon": -115.13722,
@@ -5122,6 +5150,14 @@
   "cc": "IT",
   "src": "city",
   "t": "2026-11-11T13:01:15.898Z"
+ },
+ "city|milpitas|US": {
+  "lat": 37.42827,
+  "lon": -121.90662,
+  "city": "Milpitas",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-20T05:13:58.001Z"
  },
  "city|milton keynes|GB": {
   "lat": 52.04172,
@@ -7019,6 +7055,14 @@
   "src": "city",
   "t": "2026-11-13T13:30:20.620Z"
  },
+ "city|saranac lake|US": {
+  "lat": 44.3295,
+  "lon": -74.13127,
+  "city": "Saranac Lake",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-20T05:13:58.002Z"
+ },
  "city|sarnen|CH": {
   "lat": 46.89611,
   "lon": 8.24531,
@@ -8171,6 +8215,14 @@
   "src": "city",
   "t": "2026-11-10T21:45:14.586Z"
  },
+ "city|uptown|US": {
+  "lat": 41.9659,
+  "lon": -87.65262,
+  "city": "Uptown",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-20T05:13:57.999Z"
+ },
  "city|uster|CH": {
   "lat": 47.34713,
   "lon": 8.72091,
@@ -8402,6 +8454,14 @@
   "cc": "DE",
   "src": "city",
   "t": "2026-11-07T11:57:07.594Z"
+ },
+ "city|villmergen|CH": {
+  "lat": 47.35009,
+  "lon": 8.24762,
+  "city": "Villmergen",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-20T05:13:57.745Z"
  },
  "city|virginia beach|US": {
   "lat": 36.85293,
@@ -9081,7 +9141,7 @@
  },
  "ror|american university|US": {
   "miss": true,
-  "t": "2026-12-13T05:12:53.580Z"
+  "t": "2026-12-20T05:13:59.033Z"
  },
  "ror|apex geomatics construction surveyors ltd|CA": {
   "miss": true,
@@ -9121,7 +9181,7 @@
  },
  "ror|caltech bc land surveying inc.|CA": {
   "miss": true,
-  "t": "2026-12-13T05:12:53.283Z"
+  "t": "2026-12-20T05:13:58.523Z"
  },
  "ror|cansel survey equipment inc.|CA": {
   "miss": true,
@@ -9493,7 +9553,7 @@
  },
  "ror|saint louis university|US": {
   "miss": true,
-  "t": "2026-12-13T05:12:52.196Z"
+  "t": "2026-12-20T05:13:58.753Z"
  },
  "ror|sandia national laboratories|US": {
   "lat": 35.08449,
