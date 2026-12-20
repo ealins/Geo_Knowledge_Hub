@@ -59,13 +59,24 @@ async function collect(env) {
   return out;
 }
 
+// Bulk KV read: up to 100 keys per call, and one call counts as ONE subrequest (single get() = one each).
+async function kvGetMany(env, keys, type = "text") {
+  const out = new Map();
+  for (let i = 0; i < keys.length; i += 100) {
+    const m = await env.KV.get(keys.slice(i, i + 100), type);
+    for (const [k, v] of m) out.set(k, v);
+  }
+  return out;
+}
+
 // Tag new positions, programmes and events once each (cached in KV). Never touches items already tagged.
 async function tagItems(env) {
   const feed = await (await fetch("https://geoacademic.app/data/feed.json", { cf: { cacheTtl: 300 } })).json();
   const todo = [];
-  for (const it of feed.items) {
-    if (!["job", "course", "event"].includes(it.kind)) continue;
-    if (await env.KV.get("ai:" + it.id)) continue;
+  const cand = feed.items.filter((it) => ["job", "course", "event"].includes(it.kind));
+  const have = await kvGetMany(env, cand.map((it) => "ai:" + it.id));
+  for (const it of cand) {
+    if (have.get("ai:" + it.id)) continue;
     todo.push(it);
     if (todo.length >= AI_MAX_PER_RUN) break;
   }
@@ -118,9 +129,10 @@ const clip = (v, n = 40) => (typeof v === "string" && v.trim() && !/^(null|n\/a|
 async function enrichProgrammes(env) {
   const feed = await (await fetch("https://geoacademic.app/data/feed.json", { cf: { cacheTtl: 300 } })).json();
   const todo = [];
-  for (const it of feed.items) {
-    if (it.kind !== "course" || it.facts) continue; // register entries already carry their facts
-    if (await env.KV.get("prog:" + it.id)) continue;
+  const cand = feed.items.filter((it) => it.kind === "course" && !it.facts); // register entries already carry their facts
+  const have = await kvGetMany(env, cand.map((it) => "prog:" + it.id));
+  for (const it of cand) {
+    if (have.get("prog:" + it.id)) continue;
     todo.push(it);
     if (todo.length >= PROG_MAX_PER_RUN) break;
   }
@@ -159,7 +171,8 @@ async function aiMap(env, prefix = "ai:") {
   const out = {}; let cursor;
   do {
     const l = await env.KV.list({ prefix, cursor, limit: 1000 });
-    await Promise.all(l.keys.map(async (k) => { const v = await env.KV.get(k.name); if (v) out[k.name.slice(prefix.length)] = JSON.parse(v); }));
+    const vals = await kvGetMany(env, l.keys.map((k) => k.name)); // bulk read: ~10 subrequests per 1000 keys instead of 1000
+    for (const [name, v] of vals) if (v) out[name.slice(prefix.length)] = JSON.parse(v);
     cursor = l.list_complete ? undefined : l.cursor;
   } while (cursor);
   return out;
