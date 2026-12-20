@@ -445,7 +445,7 @@
  },
  "city|armidale region|AU": {
   "miss": true,
-  "t": "2026-12-13T06:06:47.871Z"
+  "t": "2026-12-20T06:06:52.074Z"
  },
  "city|armilla|ES": {
   "lat": 37.14386,
@@ -549,7 +549,7 @@
  },
  "city|australian capital territory|AU": {
   "miss": true,
-  "t": "2026-12-13T05:12:52.536Z"
+  "t": "2026-12-20T06:06:52.329Z"
  },
  "city|avesta|": {
   "lat": 60.14274,
@@ -1421,7 +1421,7 @@
  },
  "city|calgary tower|CA": {
   "miss": true,
-  "t": "2026-12-13T06:06:47.870Z"
+  "t": "2026-12-20T06:06:52.073Z"
  },
  "city|calgary|CA": {
   "lat": 51.05011,
@@ -5551,6 +5551,14 @@
   "src": "city",
   "t": "2026-11-06T13:14:00.548Z"
  },
+ "city|new york|US": {
+  "lat": 40.71427,
+  "lon": -74.00597,
+  "city": "New York",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-20T06:06:52.074Z"
+ },
  "city|newburgh heights|US": {
   "lat": 41.45005,
   "lon": -81.66346,
@@ -5818,6 +5826,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-12-03T05:11:37.267Z"
+ },
+ "city|oberägeri|CH": {
+  "lat": 47.13614,
+  "lon": 8.6144,
+  "city": "Oberägeri",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-20T06:06:52.075Z"
  },
  "city|oberdorf|CH": {
   "lat": 47.39353,
