@@ -26,7 +26,7 @@
 .refine .where:empty{display:none}
 .vhead{border-bottom:1px solid var(--line)}
 .sect{font-family:var(--serif);font-weight:500}
-#overview,#board{display:none!important}
+#overview:has(.tiles),#board:has(.board){display:none!important}
 #listp{padding:0;border:0;background:transparent}
 #lhead{padding:16px 0 0}
 #lhead .sect{font-size:20px;margin:0 0 2px}

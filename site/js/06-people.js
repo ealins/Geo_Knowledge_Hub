@@ -38,7 +38,6 @@ function render() {
   renderStats();
   renderTree();
   if (st.kind === "people" && PEOPLE) { renderPeople(); return; }
-  const board = st.domain && st.kind === "all" && !st.q.trim();
   const overview = !st.domain && st.kind === "all" && !st.q.trim();
   const items = sorted(filtered(false));
   const page = items.slice(0, st.shown);
@@ -68,7 +67,6 @@ function render() {
     $("more").hidden = true;
     return;
   }
-  if (board) { renderBoard(); $("list").innerHTML = ""; $("more").hidden = true; $("listp").hidden = true; return; }
   let html = "", last = "";
   for (const it of page) {
     const g = st.sort === "seen" ? bucket(it) : st.sort === "auto" ? section(it) : "";
