@@ -12,12 +12,12 @@ const KIND_INFO = {
 };
 function activeFilters() {
   if (st.kind === "people") return st.pfield && PEOPLE ? [["pfield", (PEOPLE.fields.find(f => f.id === st.pfield) || {}).name || st.pfield]] : [];
-  return [["domain", st.domain && DOM[st.domain].name], ["sub", st.sub], ["ptype", st.ptype], ["topic", st.topic && `Topic: ${st.topic}`], ["continent", st.continent], ["country", st.country],
+  return [["domain", st.domain && DOM[st.domain].name], ["sub", st.sub], ["ptype", st.ptype], ["quickType", st.quickType && ({ phd: "PhD", masters: "Master's", conference: "Conference", paper: "Paper", news: "News" })[st.quickType]], ["deadlineWindow", st.deadlineWindow && `Next ${st.deadlineWindow} days`], ["topic", st.topic && `Topic: ${st.topic}`], ["continent", st.continent], ["country", st.country],
     ["source", st.source], ["newOnly", st.newOnly && "New this week"], ["savedOnly", st.savedOnly && "Saved"], ["q", st.q.trim() && `“${st.q.trim()}”`]].filter(f => f[1]);
 }
 function toView() { window.scrollTo({ top: Math.max(0, document.querySelector(".tabs").offsetTop - 1), behavior: calmMotion ? "auto" : "smooth" }); }
 function clearFilter(key) {
-  const keys = key === "*" ? ["domain", "sub", "ptype", "topic", "continent", "country", "source", "newOnly", "savedOnly", "q", "pfield"] : key === "domain" ? ["domain", "sub"] : key === "continent" ? ["continent", "country"] : [key];
+  const keys = key === "*" ? ["domain", "sub", "ptype", "quickType", "deadlineWindow", "topic", "continent", "country", "source", "newOnly", "savedOnly", "q", "pfield"] : key === "domain" ? ["domain", "sub"] : key === "continent" ? ["continent", "country"] : [key];
   for (const k of keys) st[k] = typeof st[k] === "boolean" ? false : "";
   $("q").value = st.q; $("source").value = st.source; $("newOnly").checked = st.newOnly; $("savedOnly").checked = st.savedOnly;
   if (keys.includes("domain")) { try { history.replaceState(null, "", location.pathname); } catch {} }

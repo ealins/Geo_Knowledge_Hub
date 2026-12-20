@@ -26,7 +26,7 @@ function renderTree() {
 
 function setDomain(id, sub) {
   st.domain = id; st.sub = sub || ""; if (id || st.kind !== "job") st.kind = "all"; st.shown = PAGE;
-  try { history.replaceState(null, "", id ? "#d=" + id + (sub ? "&s=" + encodeURIComponent(sub) : "") : location.pathname); } catch {}
+  try { history.replaceState(null, "", location.pathname + location.search + (id ? "#d=" + id + (sub ? "&s=" + encodeURIComponent(sub) : "") : "")); } catch {}
   render(); window.scrollTo({ top: Math.max(0, document.querySelector(".tabs").offsetTop - 1), behavior: "smooth" }); swap();
 }
 
@@ -145,17 +145,14 @@ function details(it) {
 }
 
 function card(it) {
-  const s = saved.has(it.id), g = gauge(it);
+  const s = saved.has(it.id);
   const kindName = (KINDS.find(k => k[0] === it.kind) || [, it.kind])[1];
   return `<article class="row" style="--k:var(--${esc(it.kind)})">
-    <div class="gauge t-${g.tone}" aria-label="${esc(g.big + " " + g.small)}">
-      <div class="ring" style="--f:${(g.frac * 100).toFixed(0)}%"><b class="${String(g.big).length > 3 ? "w" : ""}">${esc(g.big)}</b></div>
-      <span>${esc(g.small)}</span>
-    </div>
     <div class="body">
       <h3><a href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">${esc(it.title)}</a></h3>
       <div class="meta">
         ${st.kind === "all" ? `<span class="kind">${esc(kindName)}</span>` : ""}
+        ${openLabel(it)}
         ${(() => { const m = matchScore(it); return m == null || m < 0.15 ? "" : `<span class="match${m < 0.5 ? " mid" : ""}">${Math.round(m * 100)}% match</span>`; })()}
         ${isNew(it) ? '<span class="new">New</span>' : ""}
         ${details(it)}
