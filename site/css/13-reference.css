@@ -1,5 +1,5 @@
 .hero{background:var(--hero)}
-.hero .cloud,.hero .radar,.hero .next{display:none!important}
+.hero .cloud,.hero .next{display:none!important}
 .hero-in{padding-top:14px;padding-bottom:18px}
 .hero-grid{display:block;margin-top:8px}
 .hero-copy h1{margin-top:0;font-size:clamp(36px,5vw,58px)}
