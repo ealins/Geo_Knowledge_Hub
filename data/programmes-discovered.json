@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-14T03:06:10.683Z",
+ "generated_at": "2026-12-21T03:06:10.405Z",
  "universities": 122,
- "count": 88,
+ "count": 84,
  "items": [
   {
    "url": "https://www.colorado.edu/academics/certificate-gis-computational-science",
@@ -11,7 +11,7 @@
    "university": "University of Colorado Boulder",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.tudelft.nl/onderwijs/opleidingen/masters/sgim/msc-geographical-information-management-and-applications",
@@ -21,7 +21,7 @@
    "university": "Delft University of Technology",
    "country": "NL",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.tudelft.nl/onderwijs/opleidingen/masters/gm/msc-geomatics",
@@ -31,7 +31,7 @@
    "university": "Delft University of Technology",
    "country": "NL",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.tudelft.nl/onderwijs/opleidingen/masters/ect/msc-earth-climate-and-technology/study-programme/track-climate-and-earth-observation",
@@ -41,7 +41,7 @@
    "university": "Delft University of Technology",
    "country": "NL",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://geog.umd.edu/undergraduate/geospatial-data-science",
@@ -51,7 +51,7 @@
    "university": "University of Maryland, College Park",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://geog.umd.edu/undergraduate/computational-earth-observation-science",
@@ -61,7 +61,7 @@
    "university": "University of Maryland, College Park",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.wur.nl/en/education/master/masters-geographical-information-management-and-applications",
@@ -71,7 +71,7 @@
    "university": "Wageningen University & Research",
    "country": "NL",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.wur.nl/nl/onderwijs/master/master-geographical-information-management-and-applications",
@@ -81,7 +81,7 @@
    "university": "Wageningen University & Research",
    "country": "NL",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.utwente.nl/en/education/master/programmes/geo-information-science-earth-observation/",
@@ -91,7 +91,7 @@
    "university": "University of Twente",
    "country": "NL",
    "deadline": "2027-05-01T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.utwente.nl/en/education/master/programmes/geo-information-science-earth-observation/master-structure/",
@@ -101,7 +101,7 @@
    "university": "University of Twente",
    "country": "NL",
    "deadline": "2027-05-01T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.utwente.nl/en/education/master/programmes/geo-information-science-earth-observation/admission-application/university-students/",
@@ -111,7 +111,7 @@
    "university": "University of Twente",
    "country": "NL",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.utwente.nl/en/education/master/programmes/geo-information-science-earth-observation/cau-china/",
@@ -121,7 +121,7 @@
    "university": "University of Twente",
    "country": "NL",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.utwente.nl/en/education/master/programmes/geo-information-science-earth-observation/cnu-china/",
@@ -131,7 +131,17 @@
    "university": "University of Twente",
    "country": "NL",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
+  },
+  {
+   "url": "https://www.utwente.nl/en/education/master/programmes/geo-information-science-earth-observation/contact-and-faq/faq/",
+   "title": "Frequently asked questions",
+   "summary": "",
+   "level": "master",
+   "university": "University of Twente",
+   "country": "NL",
+   "deadline": null,
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.utwente.nl/en/education/master/programmes/geo-information-science-earth-observation/elegibility-check/",
@@ -141,7 +151,7 @@
    "university": "University of Twente",
    "country": "NL",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.utwente.nl/en/education/master/programmes/geo-information-science-earth-observation/master-structure/joint-programmes/",
@@ -151,7 +161,7 @@
    "university": "University of Twente",
    "country": "NL",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.utwente.nl/en/education/master/programmes/geo-information-science-earth-observation/specialisations/disaster-resilience/",
@@ -161,7 +171,7 @@
    "university": "University of Twente",
    "country": "NL",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.utwente.nl/en/education/master/programmes/geo-information-science-earth-observation/specialisations/free-specialisation/",
@@ -171,7 +181,7 @@
    "university": "University of Twente",
    "country": "NL",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.utwente.nl/en/education/master/programmes/geo-information-science-earth-observation/specialisations/geoai/",
@@ -181,7 +191,7 @@
    "university": "University of Twente",
    "country": "NL",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.utwente.nl/en/education/master/programmes/geo-information-science-earth-observation/specialisations/resources-security/",
@@ -191,17 +201,7 @@
    "university": "University of Twente",
    "country": "NL",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://www.utwente.nl/en/education/master/programmes/geo-information-science-earth-observation/specialisations/urban-and-land-futures/",
-   "title": "Urban and Land Futures",
-   "summary": "",
-   "level": "master",
-   "university": "University of Twente",
-   "country": "NL",
-   "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://catalog.ufl.edu/UGRD/colleges-schools/UGAGL/AGL_UCT06/",
@@ -211,7 +211,7 @@
    "university": "University of Florida",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://catalog.ufl.edu/UGRD/colleges-schools/UGLAS/LAS_UCT04/",
@@ -221,7 +221,7 @@
    "university": "University of Florida",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://catalog.tamu.edu/undergraduate/arts-and-sciences/geography/geographic-information-science-technology-bs/",
@@ -231,7 +231,7 @@
    "university": "Texas A&M University",
    "country": "US",
    "deadline": "2027-01-05T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://pdc.wisc.edu/degrees/cartography-gis-accelerated-non-thesis-ms/",
@@ -241,27 +241,7 @@
    "university": "University of Wisconsin–Madison",
    "country": "US",
    "deadline": "2027-04-01T00:00:00.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-civil-surveying",
-   "title": "Bachelor of Engineering (Honours) (Civil) / Surveying",
-   "summary": "Gain accreditation as both an Engineer and a Surveyor through this double degree for flexibility in your future career.",
-   "level": "bachelor",
-   "university": "UNSW Sydney",
-   "country": "AU",
-   "deadline": "2027-01-15T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-surveying",
-   "title": "Bachelor of Engineering (Honours) (Surveying)",
-   "summary": "Support construction activity and infrastructure engineering in urban and rural environments, as well as mapping and monitoring the natural environment.",
-   "level": "bachelor",
-   "university": "UNSW Sydney",
-   "country": "AU",
-   "deadline": "2027-01-15T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.sle.kit.edu/vorstudium/bachelor-geodaesie-geoinformatik.php",
@@ -271,7 +251,7 @@
    "university": "Karlsruhe Institute of Technology",
    "country": "DE",
    "deadline": "2027-09-15T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.sle.kit.edu/vorstudium/master-geodaesie-geoinformatik.php",
@@ -281,7 +261,7 @@
    "university": "Karlsruhe Institute of Technology",
    "country": "DE",
    "deadline": "2027-09-30T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.sle.kit.edu/vorstudium/master-remote-sensing-geoinformatics.php",
@@ -291,27 +271,27 @@
    "university": "Karlsruhe Institute of Technology",
    "country": "DE",
    "deadline": "2027-06-15T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
-   "url": "https://pm.forestry.ubc.ca/programs/master-geomatics-for-environmental-management/",
-   "title": "Master of Geomatics for Environmental Management",
-   "summary": "MGEM is an accelerated, 9-month, course-based masters degree program focused on GIS, remote sensing, image processing, and application of geospatial tools",
-   "level": "master",
-   "university": "University of British Columbia",
-   "country": "CA",
-   "deadline": "2027-02-01T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://forestry.ubc.ca/future-students/undergraduate/certificate-in-geomatics-for-environmental-management/",
-   "title": "Certificate in Geomatics for Environmental Management",
-   "summary": "This undergraduate certificate prepares students to apply spatial data to real-world environmental and planning challenges.",
-   "level": "certificate",
-   "university": "University of British Columbia",
-   "country": "CA",
+   "url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-civil-surveying",
+   "title": "Bachelor of Engineering (Honours) (Civil) / Surveying",
+   "summary": "Gain accreditation as both an Engineer and a Surveyor through this double degree for flexibility in your future career.",
+   "level": "bachelor",
+   "university": "UNSW Sydney",
+   "country": "AU",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
+  },
+  {
+   "url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours-surveying",
+   "title": "Bachelor of Engineering (Honours) (Surveying)",
+   "summary": "Support construction activity and infrastructure engineering in urban and rural environments, as well as mapping and monitoring the natural environment.",
+   "level": "bachelor",
+   "university": "UNSW Sydney",
+   "country": "AU",
+   "deadline": null,
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.exeter.ac.uk/undergraduate-degrees/bsc-geography-with-applied-gis/",
@@ -321,7 +301,7 @@
    "university": "University of Exeter",
    "country": "GB",
    "deadline": "2027-06-30T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.exeter.ac.uk/masters-degrees/msc-geographical-information-science/",
@@ -331,7 +311,7 @@
    "university": "University of Exeter",
    "country": "GB",
    "deadline": "2027-01-05T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://siebelschool.illinois.edu/academics/undergraduate/degree-program-options/cs-x-degree-programs/computer-science-geography",
@@ -341,7 +321,7 @@
    "university": "University of Illinois Urbana-Champaign",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://infostudies.purdue.edu/graduate-certificate-in-geospatial-information-science/",
@@ -351,7 +331,7 @@
    "university": "Purdue University West Lafayette",
    "country": "US",
    "deadline": "2027-04-01T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.purdue.edu/online/program/masters-in-applied-geospatial-analytics/",
@@ -361,7 +341,7 @@
    "university": "Purdue University West Lafayette",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://polytechnic.purdue.edu/degrees/masters-applied-geospatial-analytics-online?utm_source=puo_website&amp;utm_medium=snapshot&amp;utm_campaign=GRST-MS-OL_AGSA",
@@ -371,7 +351,7 @@
    "university": "Purdue University West Lafayette",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://polytechnic.purdue.edu/academics/online-master-science-applied-geospatial-analytics/curriculum?utm_source=puo_website&amp;utm_medium=snapshot",
@@ -381,7 +361,7 @@
    "university": "Purdue University West Lafayette",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.uu.nl/en/masters/geographical-information-management-and-applications-gima",
@@ -391,7 +371,27 @@
    "university": "Utrecht University",
    "country": "NL",
    "deadline": "2027-04-01T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
+  },
+  {
+   "url": "https://degrees.asu.edu/bachelors/major/ASU00/LAGISBS/geographic-information-science",
+   "title": "Geographic Information Science, BS",
+   "summary": "Acquire spatial analysis, geospatial technology and remote sensing skills in ASU",
+   "level": "bachelor",
+   "university": "Arizona State University",
+   "country": "US",
+   "deadline": "2027-05-01T23:59:59.000Z",
+   "discovered_at": "2026-12-21T03:06:10.405Z"
+  },
+  {
+   "url": "https://asuonline.asu.edu/online-degree-programs/undergraduate/geographic-information-science-bs/",
+   "title": "Online Bachelor of Science in Geographic Information Science",
+   "summary": "Discover what you’ll gain during this online GIS degree including the necessary skills in GIS software, statistics and programming.",
+   "level": "bachelor",
+   "university": "Arizona State University",
+   "country": "US",
+   "deadline": null,
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.arizona.edu/degree-search/majors/geographic-information-science",
@@ -401,7 +401,7 @@
    "university": "University of Arizona",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.arizona.edu/degree-search/majors/geographic-information-systems-technology-bs",
@@ -411,7 +411,7 @@
    "university": "University of Arizona",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.arizona.edu/degree-search/majors/geography-geographic-information-science-emphasis",
@@ -421,7 +421,7 @@
    "university": "University of Arizona",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.arizona.edu/degree-search/majors/professional-geographic-information-systems-technology",
@@ -431,77 +431,7 @@
    "university": "University of Arizona",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://grad.ucla.edu/programs/social-sciences/geography-department/master-of-applied-geospatial-information-systems-technologies/",
-   "title": "UCLA Graduate Programs",
-   "summary": "",
-   "level": "master",
-   "university": "University of California, Los Angeles",
-   "country": "US",
-   "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://gis.ucla.edu/programs/magist",
-   "title": "MAGIST - UCLA Master of Applied Geospatial Information Systems and Technologies (MAGIST)",
-   "summary": "Earn your GIS Master's degree fully online from UCLA, the #1 public university in the United States.",
-   "level": "master",
-   "university": "University of California, Los Angeles",
-   "country": "US",
-   "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-gis-geographic-information-systems-masters-degree",
-   "title": "Master of Geographic Information Systems",
-   "summary": "This online GIS master’s degree program can help you uncover insights and relationships to improve strategic decision making. Learn to apply industry best practices and the latest mapping tools to integrate, visualize, a",
-   "level": "master",
-   "university": "Pennsylvania State University",
-   "country": "US",
-   "deadline": "2027-04-01T00:00:00.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-gis-geographic-information-systems-postbaccalaureate-certificate",
-   "title": "Postbaccalaureate Certificate in Geographic Information Systems",
-   "summary": "This online GIS certificate program provides students with hands-on course experiences to develop technical skills using the latest mapping tools in the geospatial industry. Kickstart or advance your career as a GIS anal",
-   "level": "certificate",
-   "university": "Pennsylvania State University",
-   "country": "US",
-   "deadline": "2026-12-15T00:00:00.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-geospatial-intelligence-analytics-graduate-certificate",
-   "title": "Graduate Certificate in Geospatial Intelligence Analytics",
-   "summary": "This online GEOINT certificate can help jumpstart or advance your career as a geospatial intelligence or imagery analyst. Apply geospatial information science and technology (GIST), knowledge of spatial relationships, an",
-   "level": "certificate",
-   "university": "Pennsylvania State University",
-   "country": "US",
-   "deadline": "2026-12-15T00:00:00.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-geospatial-programming-and-web-map-development-graduate-certificate",
-   "title": "Graduate Certificate in Geospatial Programming and Web Map Development",
-   "summary": "This online programming certificate can expand your web mapping and coding skills. Geospatial professionals can learn to create web-based interactive mapping applications that support spatial data science. Prior programm",
-   "level": "certificate",
-   "university": "Pennsylvania State University",
-   "country": "US",
-   "deadline": "2026-12-15T00:00:00.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-remote-sensing-and-earth-observation-graduate-certificate",
-   "title": "Graduate Certificate in Remote Sensing and Earth Observation",
-   "summary": "Learn to leverage data gathered from drones, satellites, and lidar. This certificate focuses on remote sensing, terrain mapping, and image analysis and draws upon the resources of one of the most respected online GIS pro",
-   "level": "certificate",
-   "university": "Pennsylvania State University",
-   "country": "US",
-   "deadline": "2026-12-15T00:00:00.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.bristol.ac.uk/cabot/postgraduate-opportunities/cabot-masters/project-photogrammetry-techniques-on-uk-streams/",
@@ -511,7 +441,57 @@
    "university": "University of Bristol",
    "country": "GB",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
+  },
+  {
+   "url": "https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-gis-geographic-information-systems-masters-degree",
+   "title": "Master of Geographic Information Systems",
+   "summary": "This online GIS master’s degree program can help you uncover insights and relationships to improve strategic decision making. Learn to apply industry best practices and the latest mapping tools to integrate, visualize, a",
+   "level": "master",
+   "university": "Pennsylvania State University",
+   "country": "US",
+   "deadline": "2027-04-01T00:00:00.000Z",
+   "discovered_at": "2026-12-21T03:06:10.405Z"
+  },
+  {
+   "url": "https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-gis-geographic-information-systems-postbaccalaureate-certificate",
+   "title": "Postbaccalaureate Certificate in Geographic Information Systems",
+   "summary": "This online GIS certificate program provides students with hands-on course experiences to develop technical skills using the latest mapping tools in the geospatial industry. Kickstart or advance your career as a GIS anal",
+   "level": "certificate",
+   "university": "Pennsylvania State University",
+   "country": "US",
+   "deadline": "2027-04-15T00:00:00.000Z",
+   "discovered_at": "2026-12-21T03:06:10.405Z"
+  },
+  {
+   "url": "https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-geospatial-intelligence-analytics-graduate-certificate",
+   "title": "Graduate Certificate in Geospatial Intelligence Analytics",
+   "summary": "This online GEOINT certificate can help jumpstart or advance your career as a geospatial intelligence or imagery analyst. Apply geospatial information science and technology (GIST), knowledge of spatial relationships, an",
+   "level": "certificate",
+   "university": "Pennsylvania State University",
+   "country": "US",
+   "deadline": "2027-04-15T00:00:00.000Z",
+   "discovered_at": "2026-12-21T03:06:10.405Z"
+  },
+  {
+   "url": "https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-geospatial-programming-and-web-map-development-graduate-certificate",
+   "title": "Graduate Certificate in Geospatial Programming and Web Map Development",
+   "summary": "This online programming certificate can expand your web mapping and coding skills. Geospatial professionals can learn to create web-based interactive mapping applications that support spatial data science. Prior programm",
+   "level": "certificate",
+   "university": "Pennsylvania State University",
+   "country": "US",
+   "deadline": "2027-04-15T00:00:00.000Z",
+   "discovered_at": "2026-12-21T03:06:10.405Z"
+  },
+  {
+   "url": "https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-remote-sensing-and-earth-observation-graduate-certificate",
+   "title": "Graduate Certificate in Remote Sensing and Earth Observation",
+   "summary": "Learn to leverage data gathered from drones, satellites, and lidar. This certificate focuses on remote sensing, terrain mapping, and image analysis and draws upon the resources of one of the most respected online GIS pro",
+   "level": "certificate",
+   "university": "Pennsylvania State University",
+   "country": "US",
+   "deadline": "2027-04-15T00:00:00.000Z",
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.slu.se/en/study/programmes-courses/doctoral-education/research-schools/ecology/programme/2026/gis-and-spatial-analysis-with-r/",
@@ -521,57 +501,47 @@
    "university": "Swedish University of Agricultural Sciences",
    "country": "SE",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
-   "url": "https://www.slu.se/studentwebb/studier/kurser-och-program/kurssok/kurser/g/gis-and-geographic-analysis5/",
+   "url": "https://www.slu.se/studentwebb/studier/kurser-och-program/kurssok/kurser/g/gis-and-geographic-analysis2/",
    "title": "GIS and Geographic Analysis",
    "summary": "Vetenskap och utbildning f&#xF6;r h&#xE5;llbart liv.",
    "level": "",
    "university": "Swedish University of Agricultural Sciences",
    "country": "SE",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
-   "url": "https://www.slu.se/studentwebb/studier/kurser-och-program/kurssok/kurser/g/gis-och-skoglig-fjarranalys2/",
-   "title": "GIS och skoglig fj&#xE4;rranalys",
-   "summary": "Vetenskap och utbildning f&#xF6;r h&#xE5;llbart liv.",
-   "level": "",
-   "university": "Swedish University of Agricultural Sciences",
-   "country": "SE",
-   "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://www.slu.se/studentwebb/studier/kurser-och-program/kurssok/kurser/e/en-introduktion-till-geografiska-informationssytem-gis/",
-   "title": "En introduktion till Geografiska informationssytem (GIS)",
-   "summary": "Vetenskap och utbildning f&#xF6;r h&#xE5;llbart liv.",
-   "level": "",
-   "university": "Swedish University of Agricultural Sciences",
-   "country": "SE",
-   "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://www.slu.se/studentwebb/studier/kurser-och-program/kurssok/kurser/g/gis-for-skog-och-landskap5/",
+   "url": "https://www.slu.se/studentwebb/studier/kurser-och-program/kurssok/kurser/g/gis-for-skog-och-landskap3/",
    "title": "GIS f&#xF6;r skog och landskap",
    "summary": "Vetenskap och utbildning f&#xF6;r h&#xE5;llbart liv.",
    "level": "",
    "university": "Swedish University of Agricultural Sciences",
    "country": "SE",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
-   "url": "https://www.slu.se/studentwebb/studier/kurser-och-program/kurssok/kurser/a/avancerad-geografisk-modellering-i-gis/",
-   "title": "Avancerad geografisk modellering i GIS",
+   "url": "https://www.slu.se/studentwebb/studier/kurser-och-program/kurssok/kurser/g/gis-och-skoglig-fjarranalys/",
+   "title": "GIS och skoglig fj&#xE4;rranalys",
    "summary": "Vetenskap och utbildning f&#xF6;r h&#xE5;llbart liv.",
    "level": "",
    "university": "Swedish University of Agricultural Sciences",
    "country": "SE",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
+  },
+  {
+   "url": "https://www.slu.se/studentwebb/studier/kurser-och-program/kurssok/kurser/s/skoglig-planering-och-gis/",
+   "title": "Skoglig planering och GIS",
+   "summary": "Vetenskap och utbildning f&#xF6;r h&#xE5;llbart liv.",
+   "level": "",
+   "university": "Swedish University of Agricultural Sciences",
+   "country": "SE",
+   "deadline": null,
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.tuwien.at/en/studies/studies/master-programmes/mathematics-and-geoinformation",
@@ -581,7 +551,7 @@
    "university": "TU Wien",
    "country": "AT",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.tuwien.at/studium/studienangebot/masterstudien/mathematik-und-geoinformation/cartography",
@@ -591,7 +561,7 @@
    "university": "TU Wien",
    "country": "AT",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.tuwien.at/studium/studienangebot/masterstudien/mathematik-und-geoinformation/geodesy-and-geoinformation",
@@ -601,27 +571,7 @@
    "university": "TU Wien",
    "country": "AT",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://u-paris.fr/language/en/master-in-earth-and-planet-sciences-environment-fundamentals-of-remote-sensing-frs/",
-   "title": "MASTER IN EARTH AND PLANET SCIENCES, ENVIRONMENT – SATELLITES AND REMOTE SENSING FOR EARTH AND CLIMATE OBSERVATION (SECO)",
-   "summary": "",
-   "level": "",
-   "university": "Université Paris Cité",
-   "country": "FR",
-   "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/sciences-de-la-terre-et-des-planetes-environnement-K2VO46EI//master-sciences-de-la-terre-et-des-planetes-environnement-parcours-fundamentals-of-remote-sensing-JS63SQAE.html",
-   "title": "Master Sciences de la terre et des plan&egrave;tes, environnement - Parcours : Satellites remote sensing for Earth and Climate Observation",
-   "summary": "",
-   "level": "master",
-   "university": "Université Paris Cité",
-   "country": "FR",
-   "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://geography.osu.edu/mgist",
@@ -631,7 +581,7 @@
    "university": "The Ohio State University",
    "country": "US",
    "deadline": "2027-11-15T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://gpadmissions.osu.edu/programs/program.aspx?prog=0352",
@@ -641,7 +591,7 @@
    "university": "The Ohio State University",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://gpadmissions.osu.edu/programs/program.aspx?prog=0300",
@@ -651,37 +601,27 @@
    "university": "The Ohio State University",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
-   "url": "https://www.southampton.ac.uk/courses/geographical-information-systems-remote-sensing-masters-msc",
-   "title": "Geographical Information Systems and Remote Sensing (MSc)",
-   "summary": "Study satellite data & learn programming to solve real issues on our applied GIS systems and remote sensing master’s degree at the University of Southampton.",
-   "level": "master",
-   "university": "University of Southampton",
-   "country": "GB",
-   "deadline": "2027-08-18T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "url": "https://u-paris.fr/language/en/master-in-earth-and-planet-sciences-environment-fundamentals-of-remote-sensing-frs/",
+   "title": "MASTER IN EARTH AND PLANET SCIENCES, ENVIRONMENT – SATELLITES AND REMOTE SENSING FOR EARTH AND CLIMATE OBSERVATION (SECO)",
+   "summary": "",
+   "level": "",
+   "university": "Université Paris Cité",
+   "country": "FR",
+   "deadline": null,
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
-   "url": "https://www.southampton.ac.uk/geography/international/our_students/debajyoli_bhowmick.page",
-   "title": "Debajyoti Bhowmick MSc in Geoinformation for Environmental Management and Modelling (GEM), 2009",
+   "url": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/sciences-de-la-terre-et-des-planetes-environnement-K2VO46EI//master-sciences-de-la-terre-et-des-planetes-environnement-parcours-fundamentals-of-remote-sensing-JS63SQAE.html",
+   "title": "Master Sciences de la terre et des plan&egrave;tes, environnement - Parcours : Satellites remote sensing for Earth and Climate Observation",
    "summary": "",
    "level": "master",
-   "university": "University of Southampton",
-   "country": "GB",
+   "university": "Université Paris Cité",
+   "country": "FR",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
-  },
-  {
-   "url": "https://www.uni-potsdam.de/en/studium/what-to-study/master/remote-sensing",
-   "title": "Remote Sensing, geoInformation and Visualization | Master",
-   "summary": "Would you like to study the master's prorgam &quot;Remote Sensing, geoInformation and Visualization&quot;? You will find more information about the course content and application on our profile.",
-   "level": "master",
-   "university": "University of Potsdam",
-   "country": "DE",
-   "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://geography.manoa.hawaii.edu/gis-certificate/",
@@ -691,7 +631,7 @@
    "university": "University of Hawaiʻi at Mānoa",
    "country": "US",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://arts.ucalgary.ca/geography/future-students/undergraduate/geographic-information-science-certificate",
@@ -701,7 +641,7 @@
    "university": "University of Calgary",
    "country": "CA",
    "deadline": "2027-09-01T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://arts.ucalgary.ca/geography/future-students/graduate/programs/master-geographic-information-systems",
@@ -711,7 +651,7 @@
    "university": "University of Calgary",
    "country": "CA",
    "deadline": "2027-09-01T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://arts.ucalgary.ca/geospatial-information-technology",
@@ -721,7 +661,17 @@
    "university": "University of Calgary",
    "country": "CA",
    "deadline": "2027-03-01T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
+  },
+  {
+   "url": "https://www.uni-potsdam.de/en/studium/what-to-study/master/remote-sensing",
+   "title": "Remote Sensing, geoInformation and Visualization | Master",
+   "summary": "Would you like to study the master's prorgam &quot;Remote Sensing, geoInformation and Visualization&quot;? You will find more information about the course content and application on our profile.",
+   "level": "master",
+   "university": "University of Potsdam",
+   "country": "DE",
+   "deadline": null,
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.reading.ac.uk/ready-to-study/study/2026/building-and-surveying-ug",
@@ -731,7 +681,7 @@
    "university": "University of Reading",
    "country": "GB",
    "deadline": "2027-08-13T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.reading.ac.uk/ready-to-study/study/2026/international-foundation-pathways-ug/bsc-building-surveying-ifp-january",
@@ -741,7 +691,7 @@
    "university": "University of Reading",
    "country": "GB",
    "deadline": "2027-08-13T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.reading.ac.uk/ready-to-study/study/2026/international-foundation-pathways-ug/bsc-construction-management-and-surveying-ifp-january",
@@ -751,7 +701,7 @@
    "university": "University of Reading",
    "country": "GB",
    "deadline": "2027-08-13T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.reading.ac.uk/ready-to-study/study/2026/international-foundation-pathways-ug/bsc-quantity-surveying-ifp-january",
@@ -761,7 +711,7 @@
    "university": "University of Reading",
    "country": "GB",
    "deadline": "2027-08-13T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.reading.ac.uk/ready-to-study/study/2026/surveying-and-construction-management-ug/bsc-building-surveying",
@@ -771,7 +721,7 @@
    "university": "University of Reading",
    "country": "GB",
    "deadline": "2027-08-13T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.reading.ac.uk/ready-to-study/study/2026/surveying-and-construction-management-ug/bsc-construction-management-and-surveying",
@@ -781,7 +731,7 @@
    "university": "University of Reading",
    "country": "GB",
    "deadline": "2027-08-13T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.reading.ac.uk/ready-to-study/study/2026/surveying-and-construction-management-ug/bsc-quantity-surveying",
@@ -791,7 +741,7 @@
    "university": "University of Reading",
    "country": "GB",
    "deadline": "2027-08-13T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.reading.ac.uk/ready-to-study/study/2026/surveying-and-construction-management-ug",
@@ -801,7 +751,17 @@
    "university": "University of Reading",
    "country": "GB",
    "deadline": "2027-08-13T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
+  },
+  {
+   "url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/geography-urban-planning-and-environmental-sciences-courses/geography-msci",
+   "title": "Undergraduate Geography, Urban Planning and Environmental Sciences courses",
+   "summary": "Find out more about our undergraduate Geography, Environmental Science and Urban planning courses at the University of Birmingham",
+   "level": "",
+   "university": "University of Birmingham",
+   "country": "GB",
+   "deadline": null,
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.hft-stuttgart.de/vermessung/master-photogrammetry-and-geoinformatics",
@@ -811,7 +771,7 @@
    "university": "HFT Stuttgart",
    "country": "DE",
    "deadline": "2027-02-20T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.hft-stuttgart.de/vermessung/master-vermessung",
@@ -821,7 +781,7 @@
    "university": "HFT Stuttgart",
    "country": "DE",
    "deadline": "2020-11-04T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.hft-stuttgart.de/vermessung/bachelor-vermessung-und-geoinformatik",
@@ -831,7 +791,7 @@
    "university": "HFT Stuttgart",
    "country": "DE",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://www.hft-stuttgart.de/architektur-und-gestaltung/master-smart-city-solutions",
@@ -841,7 +801,7 @@
    "university": "HFT Stuttgart",
    "country": "DE",
    "deadline": null,
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://umaine.edu/academics/online-geographic-information-systems-graduate-certificate/",
@@ -851,7 +811,7 @@
    "university": "University of Maine",
    "country": "US",
    "deadline": "2027-03-01T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://umaine.edu/academics/online-surveying-engineering-technology-graduate-certificate/",
@@ -861,7 +821,7 @@
    "university": "University of Maine",
    "country": "US",
    "deadline": "2027-03-01T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://umaine.edu/academics/online-bachelor-of-science-in-surveying-engineering-technology/",
@@ -871,7 +831,7 @@
    "university": "University of Maine",
    "country": "US",
    "deadline": "2027-03-01T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   },
   {
    "url": "https://umaine.edu/academics/geospatial-technologies-m-b-a/",
@@ -881,7 +841,7 @@
    "university": "University of Maine",
    "country": "US",
    "deadline": "2027-03-01T23:59:59.000Z",
-   "discovered_at": "2026-12-14T03:06:10.683Z"
+   "discovered_at": "2026-12-21T03:06:10.405Z"
   }
  ]
 }
