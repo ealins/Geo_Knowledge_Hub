@@ -1649,7 +1649,7 @@
  },
  "city|charles darwin university|AU": {
   "miss": true,
-  "t": "2026-12-14T00:09:50.517Z"
+  "t": "2026-12-21T01:07:01.808Z"
  },
  "city|charleston air force base|US": {
   "lat": 32.89721,
@@ -2753,7 +2753,7 @@
  },
  "city|flinders university|AU": {
   "miss": true,
-  "t": "2026-12-14T00:09:50.560Z"
+  "t": "2026-12-21T01:07:01.808Z"
  },
  "city|fontainebleau|FR": {
   "lat": 48.40908,
@@ -5233,7 +5233,7 @@
  },
  "city|monash university|AU": {
   "miss": true,
-  "t": "2026-12-14T00:09:50.508Z"
+  "t": "2026-12-21T01:07:01.808Z"
  },
  "city|moncton|CA": {
   "lat": 46.09454,
@@ -6789,7 +6789,7 @@
  },
  "city|royal melbourne institute of technology|AU": {
   "miss": true,
-  "t": "2026-12-14T00:09:50.519Z"
+  "t": "2026-12-21T01:07:01.807Z"
  },
  "city|rspsoc.org.uk|": {
   "miss": true,
@@ -7865,23 +7865,23 @@
  },
  "city|the university of melbourne|AU": {
   "miss": true,
-  "t": "2026-12-14T00:09:50.905Z"
+  "t": "2026-12-21T01:07:02.120Z"
  },
  "city|the university of new south wales|AU": {
   "miss": true,
-  "t": "2026-12-14T00:09:50.916Z"
+  "t": "2026-12-21T01:07:02.121Z"
  },
  "city|the university of newcastle|AU": {
   "miss": true,
-  "t": "2026-12-14T00:09:51.747Z"
+  "t": "2026-12-21T01:07:02.968Z"
  },
  "city|the university of queensland|AU": {
   "miss": true,
-  "t": "2026-12-14T00:09:51.756Z"
+  "t": "2026-12-21T01:07:02.968Z"
  },
  "city|the university of western australia|AU": {
   "miss": true,
-  "t": "2026-12-14T00:09:51.744Z"
+  "t": "2026-12-21T01:07:02.968Z"
  },
  "city|thiais|FR": {
   "lat": 48.76496,
@@ -8193,11 +8193,11 @@
  },
  "city|university of southern queensland|AU": {
   "miss": true,
-  "t": "2026-12-14T00:09:52.295Z"
+  "t": "2026-12-21T01:07:03.461Z"
  },
  "city|university of tasmania|AU": {
   "miss": true,
-  "t": "2026-12-14T00:09:52.304Z"
+  "t": "2026-12-21T01:07:03.460Z"
  },
  "city|university of twente|NL": {
   "miss": true,
@@ -9649,15 +9649,15 @@
  },
  "ror|the university of new south wales|AU": {
   "miss": true,
-  "t": "2026-12-14T00:09:51.337Z"
+  "t": "2026-12-21T01:07:02.592Z"
  },
  "ror|the university of newcastle|AU": {
   "miss": true,
-  "t": "2026-12-14T00:09:51.407Z"
+  "t": "2026-12-21T01:07:02.662Z"
  },
  "ror|the university of queensland|AU": {
   "miss": true,
-  "t": "2026-12-14T00:09:51.954Z"
+  "t": "2026-12-21T01:07:03.156Z"
  },
  "ror|the university of texas at austin|GB": {
   "miss": true,
