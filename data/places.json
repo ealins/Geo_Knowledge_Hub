@@ -893,7 +893,7 @@
  },
  "city|bernburg (saale)|DE": {
   "miss": true,
-  "t": "2026-12-09T01:07:07.872Z"
+  "t": "2026-12-21T05:11:20.526Z"
  },
  "city|besançon-est|FR": {
   "miss": true,
@@ -1186,6 +1186,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-13T17:47:42.174Z"
+ },
+ "city|brescia|IT": {
+  "lat": 45.53558,
+  "lon": 10.21472,
+  "city": "Brescia",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-21T05:11:20.267Z"
  },
  "city|brest-l'hermitage-gouesnou|FR": {
   "miss": true,
@@ -2033,7 +2041,7 @@
  },
  "city|curtin university|AU": {
   "miss": true,
-  "t": "2026-12-14T05:06:50.136Z"
+  "t": "2026-12-21T05:11:20.782Z"
  },
  "city|custom house|US": {
   "lat": 36.60302,
@@ -4319,6 +4327,10 @@
   "src": "city",
   "t": "2026-11-05T13:30:37.293Z"
  },
+ "city|la rioja|ES": {
+  "miss": true,
+  "t": "2026-12-21T05:11:20.011Z"
+ },
  "city|la teste-de-buch|FR": {
   "lat": 44.63278,
   "lon": -1.14513,
@@ -4326,6 +4338,14 @@
   "cc": "FR",
   "src": "city",
   "t": "2026-11-15T05:11:16.108Z"
+ },
+ "city|ladywood|GB": {
+  "lat": 52.24725,
+  "lon": -2.18968,
+  "city": "Ladywood",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-21T05:11:20.525Z"
  },
  "city|lafayette|US": {
   "lat": 30.22409,
@@ -4514,6 +4534,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-05T00:35:48.177Z"
+ },
+ "city|lee mill bridge|GB": {
+  "lat": 50.38644,
+  "lon": -3.97259,
+  "city": "Lee Mill Bridge",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-21T05:11:20.525Z"
  },
  "city|leeds|GB": {
   "lat": 53.79648,
@@ -4774,6 +4802,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-12-12T05:12:35.113Z"
+ },
+ "city|lorient|FR": {
+  "lat": 47.74817,
+  "lon": -3.37177,
+  "city": "Lorient",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-21T05:11:20.011Z"
  },
  "city|los angeles|US": {
   "lat": 34.05223,
@@ -5351,6 +5387,14 @@
   "src": "city",
   "t": "2026-11-10T21:45:13.803Z"
  },
+ "city|mount pleasant|CA": {
+  "lat": 44.3462,
+  "lon": -80.69551,
+  "city": "Mount Pleasant",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-21T05:11:20.269Z"
+ },
  "city|mount rainier|US": {
   "lat": 46.85283,
   "lon": -121.76049,
@@ -5494,6 +5538,14 @@
   "cc": "AU",
   "src": "city",
   "t": "2026-12-11T05:12:05.505Z"
+ },
+ "city|neuenkirch|CH": {
+  "lat": 47.09989,
+  "lon": 8.20416,
+  "city": "Neuenkirch",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-21T05:11:20.010Z"
  },
  "city|neumarkt in der oberpfalz|DE": {
   "lat": 49.28028,
@@ -5867,6 +5919,14 @@
   "miss": true,
   "t": "2026-12-16T05:59:05.379Z"
  },
+ "city|ocean village|GB": {
+  "lat": 50.89583,
+  "lon": -1.39331,
+  "city": "Ocean Village",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-21T05:11:20.526Z"
+ },
  "city|offutt air force base|US": {
   "lat": 41.12024,
   "lon": -95.92095,
@@ -6118,6 +6178,14 @@
   "cc": "AU",
   "src": "city",
   "t": "2026-11-05T13:30:38.402Z"
+ },
+ "city|paterna|ES": {
+  "lat": 39.50263,
+  "lon": -0.44079,
+  "city": "Paterna",
+  "cc": "ES",
+  "src": "city",
+  "t": "2026-12-21T05:11:20.011Z"
  },
  "city|pedrengo|IT": {
   "lat": 45.69598,
@@ -7235,6 +7303,14 @@
   "src": "city",
   "t": "2026-11-06T13:14:03.518Z"
  },
+ "city|sebastian|US": {
+  "lat": 27.81641,
+  "lon": -80.47061,
+  "city": "Sebastian",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-21T05:11:20.267Z"
+ },
  "city|seine-maritime|FR": {
   "miss": true,
   "t": "2026-12-17T05:57:29.975Z"
@@ -7382,6 +7458,14 @@
   "cc": "SE",
   "src": "city",
   "t": "2026-12-14T14:14:49.005Z"
+ },
+ "city|soria|ES": {
+  "lat": 41.76401,
+  "lon": -2.46883,
+  "city": "Soria",
+  "cc": "ES",
+  "src": "city",
+  "t": "2026-12-21T05:11:20.267Z"
  },
  "city|south albury|AU": {
   "lat": -36.08654,
@@ -8165,7 +8249,7 @@
  },
  "city|university of hawaiʻi at mānoa|US": {
   "miss": true,
-  "t": "2026-12-14T05:06:50.137Z"
+  "t": "2026-12-21T05:11:20.782Z"
  },
  "city|university of maine|US": {
   "lat": 44.8984,
@@ -8193,7 +8277,7 @@
  },
  "city|university of reading|GB": {
   "miss": true,
-  "t": "2026-12-14T05:06:50.226Z"
+  "t": "2026-12-21T05:11:20.783Z"
  },
  "city|university of southampton|GB": {
   "miss": true,
@@ -8225,7 +8309,7 @@
  },
  "city|unsw sydney|AU": {
   "miss": true,
-  "t": "2026-12-14T05:06:50.181Z"
+  "t": "2026-12-21T05:11:20.783Z"
  },
  "city|unterallgäu (kreis)|DE": {
   "miss": true,
