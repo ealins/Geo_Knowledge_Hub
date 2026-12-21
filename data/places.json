@@ -4703,6 +4703,14 @@
   "miss": true,
   "t": "2026-12-15T11:31:31.947Z"
  },
+ "city|lindesberg|": {
+  "lat": 59.59202,
+  "lon": 15.2304,
+  "city": "Lindesberg",
+  "cc": "SE",
+  "src": "city",
+  "t": "2026-12-21T10:06:47.848Z"
+ },
  "city|lingen|DE": {
   "lat": 52.52269,
   "lon": 7.32555,
