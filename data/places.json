@@ -7395,6 +7395,14 @@
   "miss": true,
   "t": "2026-12-17T05:57:29.975Z"
  },
+ "city|sempach|CH": {
+  "lat": 47.13577,
+  "lon": 8.19149,
+  "city": "Sempach",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-22T06:07:15.947Z"
+ },
  "city|sevenoaks|GB": {
   "lat": 51.27266,
   "lon": 0.18883,
