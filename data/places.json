@@ -1105,7 +1105,7 @@
  },
  "city|boulogne-sur-mer-nord-ouest|FR": {
   "miss": true,
-  "t": "2026-12-16T05:59:05.093Z"
+  "t": "2026-12-23T06:07:01.161Z"
  },
  "city|bourg-en-bresse|FR": {
   "lat": 46.20574,
@@ -5683,6 +5683,14 @@
   "src": "city",
   "t": "2026-11-25T05:11:18.706Z"
  },
+ "city|new cross|GB": {
+  "lat": 50.96765,
+  "lon": -2.83117,
+  "city": "New Cross",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-23T06:07:01.160Z"
+ },
  "city|new philadelphia|US": {
   "lat": 40.48979,
   "lon": -81.44567,
@@ -6037,7 +6045,7 @@
  },
  "city|obwalden|CH": {
   "miss": true,
-  "t": "2026-12-16T05:59:05.379Z"
+  "t": "2026-12-23T06:07:01.161Z"
  },
  "city|ocean village|GB": {
   "lat": 50.89583,
