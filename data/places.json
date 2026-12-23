@@ -1159,6 +1159,14 @@
   "src": "city",
   "t": "2026-11-11T13:01:20.234Z"
  },
+ "city|bremen|DE": {
+  "lat": 53.07582,
+  "lon": 8.80717,
+  "city": "Bremen",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-23T05:11:33.721Z"
+ },
  "city|bremgarten bei bern|CH": {
   "miss": true,
   "t": "2026-12-16T16:17:59.220Z"
@@ -1410,6 +1418,14 @@
   "cc": "ES",
   "src": "city",
   "t": "2026-11-12T14:02:32.652Z"
+ },
+ "city|cádiz|ES": {
+  "lat": 36.52672,
+  "lon": -6.2891,
+  "city": "Cadiz",
+  "cc": "ES",
+  "src": "city",
+  "t": "2026-12-23T05:11:34.024Z"
  },
  "city|cadours|FR": {
   "lat": 43.72856,
@@ -2767,6 +2783,14 @@
   "src": "city",
   "t": "2026-11-05T00:55:33.243Z"
  },
+ "city|fayetteville|US": {
+  "lat": 35.05266,
+  "lon": -78.87836,
+  "city": "Fayetteville",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-23T05:11:34.697Z"
+ },
  "city|federal heights|US": {
   "lat": 39.85137,
   "lon": -104.99859,
@@ -2774,6 +2798,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-12T14:02:30.904Z"
+ },
+ "city|feldkirchen bei graz|AT": {
+  "lat": 47.01667,
+  "lon": 15.45,
+  "city": "Feldkirchen bei Graz",
+  "cc": "AT",
+  "src": "city",
+  "t": "2026-12-23T05:11:33.741Z"
  },
  "city|finistère|FR": {
   "miss": true,
@@ -3681,7 +3713,7 @@
  },
  "city|higher ferry|GB": {
   "miss": true,
-  "t": "2026-12-02T01:06:58.759Z"
+  "t": "2026-12-23T05:11:34.418Z"
  },
  "city|highland park|US": {
   "lat": 42.18169,
@@ -5335,6 +5367,14 @@
   "src": "city",
   "t": "2026-11-11T17:55:31.644Z"
  },
+ "city|mola di bari|IT": {
+  "lat": 41.05997,
+  "lon": 17.09001,
+  "city": "Mola di Bari",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-23T05:11:34.020Z"
+ },
  "city|monash university|AU": {
   "miss": true,
   "t": "2026-12-21T01:07:01.808Z"
@@ -6739,6 +6779,14 @@
   "src": "city",
   "t": "2026-11-30T05:11:30.530Z"
  },
+ "city|redwood city|US": {
+  "lat": 37.48522,
+  "lon": -122.23635,
+  "city": "Redwood City",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-23T05:11:34.699Z"
+ },
  "city|regent park|CA": {
   "lat": 43.66041,
   "lon": -79.3615,
@@ -7287,6 +7335,14 @@
   "src": "city",
   "t": "2026-11-06T13:14:03.872Z"
  },
+ "city|saunders|US": {
+  "lat": 30.42936,
+  "lon": -85.42492,
+  "city": "Saunders",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-23T05:11:34.702Z"
+ },
  "city|savage|US": {
   "lat": 44.77913,
   "lon": -93.33634,
@@ -7502,6 +7558,10 @@
   "cc": "SG",
   "src": "city",
   "t": "2026-11-06T13:13:57.187Z"
+ },
+ "city|singen (hohentwiel)|DE": {
+  "miss": true,
+  "t": "2026-12-23T05:11:33.732Z"
  },
  "city|singleton area|AU": {
   "miss": true,
@@ -7822,6 +7882,14 @@
   "cc": "DE",
   "src": "city",
   "t": "2026-11-23T05:11:30.770Z"
+ },
+ "city|suitland|US": {
+  "lat": 38.84872,
+  "lon": -76.92386,
+  "city": "Suitland",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-23T05:11:34.693Z"
  },
  "city|sunbury-on-thames|GB": {
   "lat": 51.40424,
@@ -8271,6 +8339,14 @@
   "miss": true,
   "t": "2026-12-20T02:09:37.151Z"
  },
+ "city|tusket|CA": {
+  "lat": 43.86685,
+  "lon": -65.96556,
+  "city": "Tusket",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-23T05:11:34.980Z"
+ },
  "city|tuxedo|CA": {
   "lat": 49.86021,
   "lon": -97.21897,
@@ -8286,6 +8362,14 @@
   "cc": "DE",
   "src": "city",
   "t": "2026-12-17T11:58:13.974Z"
+ },
+ "city|udine|IT": {
+  "lat": 46.0693,
+  "lon": 13.23715,
+  "city": "Udine",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-23T05:11:34.026Z"
  },
  "city|ulm|DE": {
   "lat": 48.39841,
@@ -9842,6 +9926,14 @@
   "cc": "US",
   "src": "ror",
   "t": "2026-12-11T05:12:06.016Z"
+ },
+ "ror|suffolk new college|GB": {
+  "lat": 52.05917,
+  "lon": 1.15545,
+  "city": "Ipswich",
+  "cc": "GB",
+  "src": "ror",
+  "t": "2026-12-23T05:11:33.642Z"
  },
  "ror|survey solutions|GB": {
   "miss": true,
