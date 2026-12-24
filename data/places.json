@@ -1631,6 +1631,14 @@
   "src": "city",
   "t": "2026-11-11T13:01:14.978Z"
  },
+ "city|cernusco sul naviglio|IT": {
+  "lat": 45.52526,
+  "lon": 9.33297,
+  "city": "Cernusco sul Naviglio",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-24T05:11:57.797Z"
+ },
  "city|cesson-sévigné|FR": {
   "lat": 48.1212,
   "lon": -1.603,
@@ -1686,6 +1694,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-06T13:14:00.259Z"
+ },
+ "city|charlotte|US": {
+  "lat": 35.22709,
+  "lon": -80.84313,
+  "city": "Charlotte",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-24T05:11:57.797Z"
  },
  "city|charlottenburg|DE": {
   "lat": 52.51667,
@@ -2819,6 +2835,10 @@
   "src": "city",
   "t": "2026-11-11T13:01:16.211Z"
  },
+ "city|firswood|GB": {
+  "miss": true,
+  "t": "2026-12-24T05:11:57.796Z"
+ },
  "city|flinders university|AU": {
   "miss": true,
   "t": "2026-12-21T01:07:01.808Z"
@@ -3691,6 +3711,14 @@
   "src": "city",
   "t": "2026-11-09T14:19:25.021Z"
  },
+ "city|herne|DE": {
+  "lat": 51.5388,
+  "lon": 7.22572,
+  "city": "Herne",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-24T05:11:58.110Z"
+ },
  "city|hershey heights|US": {
   "miss": true,
   "t": "2026-11-28T05:11:31.866Z"
@@ -3826,6 +3854,14 @@
   "cc": "NL",
   "src": "city",
   "t": "2026-11-22T05:11:16.509Z"
+ },
+ "city|humberstone|GB": {
+  "lat": 52.64738,
+  "lon": -1.08647,
+  "city": "Humberstone",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-24T05:11:58.830Z"
  },
  "city|hungen|DE": {
   "lat": 50.47368,
@@ -6531,6 +6567,14 @@
   "src": "city",
   "t": "2026-11-06T13:13:56.493Z"
  },
+ "city|point edward|CA": {
+  "lat": 46.16271,
+  "lon": -60.27664,
+  "city": "Point Edward",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-24T05:11:58.111Z"
+ },
  "city|polska|PL": {
   "lat": 53.76823,
   "lon": 16.61102,
@@ -6570,6 +6614,14 @@
   "cc": "ES",
   "src": "city",
   "t": "2026-11-11T17:55:31.663Z"
+ },
+ "city|port everglades|US": {
+  "lat": 26.09317,
+  "lon": -80.12428,
+  "city": "Port Everglades",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-24T05:11:57.798Z"
  },
  "city|portland|US": {
   "lat": 45.52345,
@@ -8207,6 +8259,14 @@
   "src": "city",
   "t": "2026-11-11T13:01:18.992Z"
  },
+ "city|titisee-neustadt|DE": {
+  "lat": 47.92104,
+  "lon": 8.19063,
+  "city": "Titisee-Neustadt",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-24T05:11:58.830Z"
+ },
  "city|tockington|GB": {
   "lat": 51.5771,
   "lon": -2.56433,
@@ -9723,6 +9783,14 @@
   "miss": true,
   "t": "2026-12-19T06:08:19.474Z"
  },
+ "ror|jade hochschule|DE": {
+  "lat": 53.5476,
+  "lon": 8.10395,
+  "city": "Wilhelmshaven",
+  "cc": "DE",
+  "src": "ror",
+  "t": "2026-12-24T05:11:58.521Z"
+ },
  "ror|johann heinrich von thünen-institut|DE": {
   "lat": 52.26594,
   "lon": 10.52673,
@@ -10034,6 +10102,10 @@
   "cc": "AU",
   "src": "ror",
   "t": "2026-11-29T23:15:08.381Z"
+ },
+ "ror|tss total surveying solutions pty|AU": {
+  "miss": true,
+  "t": "2026-12-24T05:11:58.428Z"
  },
  "ror|tu delft vacancies|": {
   "lat": 52.00667,
