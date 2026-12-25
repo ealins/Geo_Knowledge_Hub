@@ -375,6 +375,10 @@
   "src": "city",
   "t": "2026-11-06T13:13:58.067Z"
  },
+ "city|ancenis-saint-géréon|FR": {
+  "miss": true,
+  "t": "2026-12-25T05:11:26.907Z"
+ },
  "city|andalucía|ES": {
   "lat": 40.54005,
   "lon": -3.64595,
@@ -1027,6 +1031,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:53.011Z"
  },
+ "city|bloomington|US": {
+  "lat": 39.16533,
+  "lon": -86.52639,
+  "city": "Bloomington",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-25T05:11:26.348Z"
+ },
  "city|böblingen|DE": {
   "lat": 48.68212,
   "lon": 9.01171,
@@ -1579,6 +1591,14 @@
   "src": "city",
   "t": "2026-12-04T05:12:29.220Z"
  },
+ "city|carrboro|US": {
+  "lat": 35.91014,
+  "lon": -79.07529,
+  "city": "Carrboro",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-25T05:11:26.095Z"
+ },
  "city|cartagena|ES": {
   "lat": 37.60197,
   "lon": -0.98397,
@@ -1954,6 +1974,14 @@
  "city|comunidad valenciana|ES": {
   "miss": true,
   "t": "2026-12-02T14:07:17.030Z"
+ },
+ "city|concesio|IT": {
+  "lat": 45.60518,
+  "lon": 10.21697,
+  "city": "Concesio",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-25T05:11:26.906Z"
  },
  "city|concord|CA": {
   "lat": 43.80011,
@@ -4495,6 +4523,14 @@
   "src": "city",
   "t": "2026-11-08T12:11:02.906Z"
  },
+ "city|lake park|US": {
+  "lat": 43.45552,
+  "lon": -95.32083,
+  "city": "Lake Park",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-25T05:11:26.093Z"
+ },
  "city|lakewood|US": {
   "lat": 39.70471,
   "lon": -105.08137,
@@ -5753,7 +5789,7 @@
  },
  "city|new south wales|AU": {
   "miss": true,
-  "t": "2026-11-27T19:06:53.121Z"
+  "t": "2026-12-25T05:11:26.087Z"
  },
  "city|new york city|US": {
   "lat": 40.71427,
@@ -5834,6 +5870,14 @@
   "cc": "NL",
   "src": "city",
   "t": "2026-11-17T05:11:14.284Z"
+ },
+ "city|nîmes|FR": {
+  "lat": 43.83665,
+  "lon": 4.35788,
+  "city": "Nîmes",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-25T05:11:26.900Z"
  },
  "city|nokomis|US": {
   "lat": 27.11922,
@@ -6715,6 +6759,14 @@
   "src": "city",
   "t": "2026-11-08T12:11:03.770Z"
  },
+ "city|princeton|US": {
+  "lat": 38.35532,
+  "lon": -87.56752,
+  "city": "Princeton",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-25T05:11:26.096Z"
+ },
  "city|provincia di chieti|IT": {
   "miss": true,
   "t": "2026-12-24T17:18:14.810Z"
@@ -6886,6 +6938,14 @@
   "cc": "FR",
   "src": "city",
   "t": "2026-11-30T05:11:30.530Z"
+ },
+ "city|rende|IT": {
+  "lat": 39.33154,
+  "lon": 16.18041,
+  "city": "Rende",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-25T05:11:26.907Z"
  },
  "city|rennes|FR": {
   "lat": 48.11109,
@@ -7903,6 +7963,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:51.406Z"
  },
+ "city|stockerau|AT": {
+  "lat": 48.38333,
+  "lon": 16.21667,
+  "city": "Stockerau",
+  "cc": "AT",
+  "src": "city",
+  "t": "2026-12-25T05:11:26.357Z"
+ },
  "city|stockholm|": {
   "lat": 59.32938,
   "lon": 18.06871,
@@ -8842,6 +8910,14 @@
   "cc": "FR",
   "src": "city",
   "t": "2026-11-11T13:01:14.364Z"
+ },
+ "city|villejuif|FR": {
+  "lat": 48.7939,
+  "lon": 2.35992,
+  "city": "Villejuif",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-25T05:11:26.357Z"
  },
  "city|villeneuve-d'ascq|FR": {
   "lat": 50.61669,
@@ -10422,6 +10498,10 @@
   "cc": "IT",
   "src": "ror",
   "t": "2026-11-05T00:35:59.086Z"
+ },
+ "ror|university of northumbria|GB": {
+  "miss": true,
+  "t": "2026-12-25T05:11:26.650Z"
  },
  "ror|university of ottawa|CA": {
   "lat": 45.41117,
