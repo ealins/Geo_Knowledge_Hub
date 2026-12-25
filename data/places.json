@@ -25,7 +25,7 @@
  },
  "city|12ème arrondissement|FR": {
   "miss": true,
-  "t": "2026-12-18T06:06:49.531Z"
+  "t": "2026-12-25T06:06:57.487Z"
  },
  "city|13ème arrondissement|FR": {
   "lat": 48.8322,
@@ -833,7 +833,7 @@
  },
  "city|bentall centre|CA": {
   "miss": true,
-  "t": "2026-12-18T05:11:58.388Z"
+  "t": "2026-12-25T06:06:57.487Z"
  },
  "city|benton harbor|US": {
   "lat": 42.11671,
@@ -2533,7 +2533,7 @@
  },
  "city|edinburgh city centre|GB": {
   "miss": true,
-  "t": "2026-12-18T05:11:57.577Z"
+  "t": "2026-12-25T06:06:57.174Z"
  },
  "city|edinburgh technopole|GB": {
   "miss": true,
@@ -2658,6 +2658,14 @@
   "cc": "CH",
   "src": "city",
   "t": "2026-12-19T05:13:12.136Z"
+ },
+ "city|ennetmoos|CH": {
+  "lat": 46.95594,
+  "lon": 8.33884,
+  "city": "Ennetmoos",
+  "cc": "CH",
+  "src": "city",
+  "t": "2026-12-25T06:06:57.175Z"
  },
  "city|enschede|": {
   "lat": 52.21833,
@@ -7847,6 +7855,14 @@
   "src": "city",
   "t": "2026-11-08T12:11:02.909Z"
  },
+ "city|spruce grove|CA": {
+  "lat": 53.53344,
+  "lon": -113.91874,
+  "city": "Spruce Grove",
+  "cc": "CA",
+  "src": "city",
+  "t": "2026-12-25T06:06:57.174Z"
+ },
  "city|st columbans|US": {
   "miss": true,
   "t": "2026-12-05T09:06:40.830Z"
@@ -8721,7 +8737,7 @@
  },
  "city|val-de-marne|FR": {
   "miss": true,
-  "t": "2026-12-18T06:06:49.541Z"
+  "t": "2026-12-25T06:06:57.484Z"
  },
  "city|valencia|ES": {
   "lat": 39.47391,
@@ -9821,7 +9837,7 @@
  },
  "ror|global institute of sport|AU": {
   "miss": true,
-  "t": "2026-12-18T06:06:49.620Z"
+  "t": "2026-12-25T06:06:57.499Z"
  },
  "ror|global land surveying|US": {
   "miss": true,
@@ -10101,7 +10117,7 @@
  },
  "ror|survey solutions|GB": {
   "miss": true,
-  "t": "2026-12-18T05:11:57.562Z"
+  "t": "2026-12-25T06:06:56.992Z"
  },
  "ror|swedish university of agricultural sciences|SE": {
   "lat": 59.85882,
