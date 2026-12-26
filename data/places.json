@@ -1,7 +1,7 @@
 {
  "city|'s-gravenhage|NL": {
   "miss": true,
-  "t": "2026-12-19T05:13:12.143Z"
+  "t": "2026-12-26T05:59:32.121Z"
  },
  "city|'s-gravenland|NL": {
   "lat": 52.238,
@@ -2337,7 +2337,7 @@
  },
  "city|dgpf.de|": {
   "miss": true,
-  "t": "2026-12-19T05:13:13.062Z"
+  "t": "2026-12-26T05:59:32.121Z"
  },
  "city|didcot|GB": {
   "lat": 51.60928,
@@ -4029,7 +4029,7 @@
  },
  "city|ile-de-france|FR": {
   "miss": true,
-  "t": "2026-12-19T05:13:12.726Z"
+  "t": "2026-12-26T05:59:31.780Z"
  },
  "city|ille-et-vilaine|FR": {
   "miss": true,
@@ -4273,7 +4273,7 @@
  },
  "city|kanton schaffhausen|CH": {
   "miss": true,
-  "t": "2026-12-19T05:17:57.316Z"
+  "t": "2026-12-26T05:59:31.779Z"
  },
  "city|karabük türkiye|": {
   "miss": true,
@@ -6479,6 +6479,14 @@
   "src": "city",
   "t": "2026-11-26T05:11:15.069Z"
  },
+ "city|pejepscot|US": {
+  "lat": 44.0223,
+  "lon": -70.26561,
+  "city": "Danville",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-26T05:59:31.779Z"
+ },
  "city|pennsylvania state university|US": {
   "lat": 40.71201,
   "lon": -77.88278,
@@ -6837,7 +6845,7 @@
  },
  "city|provincia di siracusa|IT": {
   "miss": true,
-  "t": "2026-12-19T05:13:12.726Z"
+  "t": "2026-12-26T05:59:32.121Z"
  },
  "city|purdue university west lafayette|US": {
   "miss": true,
@@ -9837,7 +9845,7 @@
  },
  "ror|environmental systems research institute, inc.|NL": {
   "miss": true,
-  "t": "2026-12-19T05:13:12.389Z"
+  "t": "2026-12-26T05:59:31.506Z"
  },
  "ror|eth zurich jobs|": {
   "lat": 47.36667,
