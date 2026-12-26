@@ -919,6 +919,10 @@
   "src": "city",
   "t": "2026-11-06T13:14:01.447Z"
  },
+ "city|béthune-sud|FR": {
+  "miss": true,
+  "t": "2026-12-26T05:11:41.874Z"
+ },
  "city|bettenhausen|DE": {
   "lat": 50.5558,
   "lon": 10.2856,
@@ -1591,6 +1595,14 @@
   "src": "city",
   "t": "2026-12-04T05:12:29.220Z"
  },
+ "city|carolina forest|US": {
+  "lat": 35.36181,
+  "lon": -80.05172,
+  "city": "Carolina Forest",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-26T05:11:42.191Z"
+ },
  "city|carrboro|US": {
   "lat": 35.91014,
   "lon": -79.07529,
@@ -1911,6 +1923,14 @@
   "src": "city",
   "t": "2026-11-05T00:55:32.952Z"
  },
+ "city|cockrell hill|US": {
+  "lat": 32.73624,
+  "lon": -96.88695,
+  "city": "Cockrell Hill",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-26T05:11:42.191Z"
+ },
  "city|coffs harbour region|AU": {
   "miss": true,
   "t": "2026-12-22T12:10:48.631Z"
@@ -1938,6 +1958,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-06T13:13:58.354Z"
+ },
+ "city|college station|US": {
+  "lat": 30.62798,
+  "lon": -96.33441,
+  "city": "College Station",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-26T05:11:42.191Z"
  },
  "city|colorado springs|US": {
   "lat": 38.83388,
@@ -4191,6 +4219,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:54.819Z"
  },
+ "city|joinville-le-pont|FR": {
+  "lat": 48.82538,
+  "lon": 2.47458,
+  "city": "Joinville-le-Pont",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-26T05:11:41.873Z"
+ },
  "city|jönköping|": {
   "lat": 57.78145,
   "lon": 14.15618,
@@ -4490,6 +4526,10 @@
  "city|la rioja|ES": {
   "miss": true,
   "t": "2026-12-21T05:11:20.011Z"
+ },
+ "city|la rochelle 8e canton|FR": {
+  "miss": true,
+  "t": "2026-12-26T05:11:41.872Z"
  },
  "city|la teste-de-buch|FR": {
   "lat": 44.63278,
@@ -6374,6 +6414,14 @@
   "cc": "NZ",
   "src": "city",
   "t": "2026-11-13T13:30:21.549Z"
+ },
+ "city|palo alto|US": {
+  "lat": 37.44188,
+  "lon": -122.14302,
+  "city": "Palo Alto",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-26T05:11:42.191Z"
  },
  "city|panther creek|US": {
   "lat": 35.64344,
@@ -8975,6 +9023,14 @@
   "src": "city",
   "t": "2026-11-20T05:13:11.797Z"
  },
+ "city|viterbo|IT": {
+  "lat": 42.41937,
+  "lon": 12.1056,
+  "city": "Viterbo",
+  "cc": "IT",
+  "src": "city",
+  "t": "2026-12-26T05:11:41.873Z"
+ },
  "city|voorhout|NL": {
   "lat": 52.22167,
   "lon": 4.48472,
@@ -10174,6 +10230,14 @@
   "cc": "AU",
   "src": "ror",
   "t": "2026-11-29T23:15:07.543Z"
+ },
+ "ror|the university of new mexico|US": {
+  "lat": 35.08449,
+  "lon": -106.65114,
+  "city": "Albuquerque",
+  "cc": "US",
+  "src": "ror",
+  "t": "2026-12-26T05:11:42.958Z"
  },
  "ror|the university of new south wales|AU": {
   "miss": true,
