@@ -9,8 +9,10 @@ import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { getEnabledSources } from "./source-config.mjs";
-import { UA, fetchText, robotsAllows } from "./net.mjs";
+import { UA, fetchText, fetchStatus, robotsAllows } from "./net.mjs";
 import { dedupe } from "./dedupe.mjs";
+import { parseAcademicPositions, parseAcademicTransfer, parseJobbnorge } from "./job-boards.mjs";
+import { checkLinks, isCheckable, isPaused } from "./link-check.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA_DIR = path.join(ROOT, "data");
@@ -288,25 +290,29 @@ const WEAK = new Set(["mapping", "satellite", "Copernicus", "spatial data", "Ear
 const strongTerms = domainTerms.filter((d) => !WEAK.has(d.term));
 const hasStrong = (s) => strongTerms.filter((d) => d.re.test(s));
 let verifyBudget = 120;
-async function verifyAdverts(raws) {
+// Listed adverts not opened this run: they are still on the page, so what is already in the feed stays.
+const deferred = new Set();
+// max: the most new adverts one call may open, for sites that ask for a long pause between requests.
+async function verifyAdverts(raws, max = Infinity) {
   const keep = [];
   const todo = [];
   for (const r of raws) {
     const c = checkedOut[r.link];
     if (hasStrong(r.title).length) keep.push(r);
     else if (c?.v === VERIFY_V) { if (c.ok) keep.push({ ...r, summary: `${r.summary} ${c.terms}` }); }
-    else if (verifyBudget-- > 0) todo.push(r);
+    else if (todo.length < max && verifyBudget-- > 0) todo.push(r);
+    else deferred.add(r.link);
   }
   for (let n = 0; n < todo.length; n += 6) {
     await Promise.all(todo.slice(n, n + 6).map(async (r) => {
       try {
-        if (!(await robotsAllows(r.link))) return;
+        if (!(await robotsAllows(r.link))) { deferred.add(r.link); return; }
         const text = clean((await fetchText(r.link)).replace(/<(script|style|nav|footer|header)[\s\S]*?<\/\1>/gi, " "));
         const at = Math.max(0, text.indexOf(r.title));
         const terms = hasStrong(text.slice(at, at + 1500)).map((d) => d.term);
         checkedOut[r.link] = { v: VERIFY_V, ok: terms.length > 0, terms: terms.join(", "), at: nowIso };
         if (terms.length) keep.push({ ...r, summary: `${r.summary} ${terms.join(", ")}` });
-      } catch { /* try again next run */ }
+      } catch { deferred.add(r.link); /* try again next run */ }
     }));
   }
   return keep;
@@ -450,13 +456,15 @@ function classify(raw, source) {
 }
 
 // ---------- per source ----------
+// An empty result from these boards means the page layout changed: report it, do not drop their adverts.
+const mustList = (rows) => { if (!rows.length) throw new Error("no listings found on the page"); return rows; };
 async function runSource(src, statusOut) {
   const prev = statusPrev[src.id] ?? { consecutive_failures: 0 };
-  if ((prev.consecutive_failures ?? 0) >= MAX_FAILURES) {
+  if (isPaused(prev, MAX_FAILURES, now.getTime())) {
     statusOut[src.id] = {
       ...prev,
       state: "paused",
-      note: `paused after ${MAX_FAILURES} failures; set consecutive_failures to 0 to retry`,
+      note: `paused after ${MAX_FAILURES} failures; retried once a day`,
     };
     return [];
   }
@@ -567,6 +575,9 @@ async function runSource(src, statusOut) {
       : src.type === "jobsacuk" ? await verifyAdverts(parseJobsAc(body, src))
       : src.type === "euraxess" ? await verifyAdverts(parseEuraxess(body))
       : src.type === "page" ? parsePage(body, src, url)
+      : src.type === "academicpositions" ? await verifyAdverts(mustList(parseAcademicPositions(body, src)))
+      : src.type === "academictransfer" ? await verifyAdverts(mustList(parseAcademicTransfer(body, src)), 5)
+      : src.type === "jobbnorge" ? await verifyAdverts(parseJobbnorge(body, src))
       : [...parseJsonLd(body, src), ...parseHtml(body, src)];
     // A listing page that shows only current ads (open_posting): items stay open while they are on the page.
     const raw = src.open_posting ? parsed.map((r) => ({ ...r, date: r.date || nowIso, open_posting: true })) : parsed;
@@ -620,10 +631,10 @@ for (const it of fresh) {
 // Listing pages (html) show only what is currently open: if such a source was
 // read successfully and an item is no longer on it, the item is gone. Feeds
 // and APIs roll over quickly, so their items keep the per-kind window instead.
-const htmlOk = new Set(enabled.filter((s) => ["html", "jobtech", "reed", "jobsacuk", "euraxess", "adzuna", "collected", "boards", "page", "discovered", "discovered-events", "curated", "opendata"].includes(s.type) && statusOut[s.id]?.state === "ok").map((s) => s.id));
+const htmlOk = new Set(enabled.filter((s) => ["html", "jobtech", "reed", "jobsacuk", "euraxess", "adzuna", "collected", "boards", "page", "discovered", "discovered-events", "curated", "opendata", "academicpositions", "academictransfer", "jobbnorge"].includes(s.type) && statusOut[s.id]?.state === "ok").map((s) => s.id));
 const enabledIds = new Set(enabled.map((s) => s.id));
 for (const it of previous.items ?? []) {
-  if (merged.has(it.id) || htmlOk.has(it.source) || !enabledIds.has(it.source)) continue;
+  if (merged.has(it.id) || (htmlOk.has(it.source) && !deferred.has(it.url)) || !enabledIds.has(it.source)) continue;
   merged.set(it.id, it);
 }
 // Open status: positions, programmes and events rarely state a deadline in the
@@ -653,7 +664,22 @@ for (let n = 0; n < todo.length; n += 8) {
   );
 }
 
+// Adzuna keeps listing adverts that are already gone: check a few each run and drop the dead ones.
+const LINKS_FILE = path.join(DATA_DIR, "links.json");
+const links = await checkLinks(
+  [...merged.values()].filter((i) => i.source === "adzuna").map((i) => i.url),
+  await readJson(LINKS_FILE, {}),
+  {
+    now: now.getTime(),
+    limit: 30,
+    allowed: (u) => robotsAllows(u, { strict: true }),
+    fetchStatus: (u) => fetchStatus(u, isCheckable),
+  },
+);
+console.log(`advert links: checked ${links.stats.checked}, dead ${links.stats.dead}, unclear ${links.stats.unclear}${links.stats.stopped ? `, stopped: ${links.stats.stopped}` : ""}`);
+
 const items = [...merged.values()]
+  .filter((i) => !links.cache[i.url]?.dead)
   .map((i) => (i.kind === "event" && i.starts && i.deadline && Date.parse(i.deadline) > Date.parse(i.starts) ? { ...i, deadline: null } : i))
   .filter(isLive)
   .filter((i) => !isFakeSoftware(i))
@@ -672,6 +698,7 @@ await writeFile(
   path.join(DATA_DIR, "feed.json"),
   JSON.stringify({ generated_at: nowIso, retain_days: RETAIN_DAYS, count: items.length, items }, null, 2) + "\n",
 );
+await writeFile(LINKS_FILE, JSON.stringify(links.cache, null, 1) + "\n");
 await writeFile(path.join(DATA_DIR, "checked.json"), JSON.stringify(checkedOut, null, 1) + "\n");
 await writeFile(
   path.join(DATA_DIR, "status.json"),

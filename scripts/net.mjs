@@ -2,14 +2,42 @@
 export const UA = "GeoRadarBot/1.0 (+https://github.com/ealins/geo_knowlege_hub)";
 const robotsCache = new Map();
 
+// Sites that get one request at a time, with the pause (ms) after each.
+const HOST_GAP = { "www.jobs.ac.uk": 2000, "api.openalex.org": 1000, "academicpositions.com": 3000, "www.academictransfer.com": 10000, "www.jobbnorge.no": 3000 };
+const hostQueue = new Map();
+function politely(url, task) {
+  const host = new URL(url).host;
+  const gap = HOST_GAP[host] ?? (host.startsWith("www.adzuna.") ? 2000 : 0);
+  if (!gap) return task();
+  const run = (hostQueue.get(host) ?? Promise.resolve()).then(task);
+  hostQueue.set(host, run.catch(() => {}).then(() => new Promise((r) => setTimeout(r, gap))));
+  return run;
+}
+
+// Status code of a page, without reading it. A redirect is followed only where canFollow says so;
+// otherwise the redirect's own code is returned.
+export const fetchStatus = (url, canFollow = () => false) =>
+  politely(url, async () => {
+    let at = url;
+    for (let hop = 0; ; hop++) {
+      const res = await fetch(at, { headers: { "user-agent": UA, accept: "text/html" }, signal: AbortSignal.timeout(20_000), redirect: "manual" });
+      await res.body?.cancel();
+      const to = res.headers.get("location");
+      if (res.status < 300 || res.status >= 400 || !to || hop >= 3) return res.status;
+      const next = new URL(to, at).href;
+      if (!canFollow(next)) return res.status;
+      at = next;
+    }
+  });
+
 export async function fetchText(url, extraHeaders = {}) {
   try {
-    return await fetchOnce(url, extraHeaders);
+    return await politely(url, () => fetchOnce(url, extraHeaders));
   } catch (e) {
     // One retry for network hiccups ("fetch failed", timeouts); HTTP errors are final.
     if (/^HTTP \d+/.test(e.message)) throw e;
     await new Promise((r) => setTimeout(r, 1500));
-    return fetchOnce(url, extraHeaders);
+    return politely(url, () => fetchOnce(url, extraHeaders));
   }
 }
 
@@ -28,7 +56,8 @@ async function fetchOnce(url, extraHeaders = {}) {
 }
 
 // Minimal robots.txt check: longest matching rule wins; our UA group or "*".
-export async function robotsAllows(url) {
+// strict: when robots.txt cannot be read (anything but "not found"), treat the page as not allowed.
+export async function robotsAllows(url, { strict = false } = {}) {
   const u = new URL(url);
   if (!robotsCache.has(u.origin)) {
     robotsCache.set(
@@ -36,14 +65,15 @@ export async function robotsAllows(url) {
       (async () => {
         try {
           const r = await fetch(new URL("/robots.txt", u), { headers: { "user-agent": UA }, signal: AbortSignal.timeout(10_000) });
-          return r.ok ? await r.text() : "";
+          return r.ok ? await r.text() : r.status === 404 ? "" : null;
         } catch {
-          return "";
+          return null;
         }
       })(),
     );
   }
   const txt = await robotsCache.get(u.origin);
+  if (txt === null) return !strict;
   if (!txt) return true;
   const groups = [];
   let cur = null;

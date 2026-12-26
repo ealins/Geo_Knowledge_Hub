@@ -388,9 +388,83 @@
       "id": "academictransfer-rs",
       "name": "AcademicTransfer: remote sensing",
       "url": "https://www.academictransfer.com/en/jobs/?q=remote+sensing",
-      "type": "html",
+      "type": "academictransfer",
       "kind": "job",
       "enabled": true
+    },
+    {
+      "id": "academicpositions-phd-gis",
+      "name": "AcademicPositions: PhD, geoinformatics",
+      "url": "https://academicpositions.com/jobs/position/phd/field/geoinformatics-gis",
+      "type": "academicpositions",
+      "kind": "job",
+      "tag": "geoinformatics",
+      "enabled": true
+    },
+    {
+      "id": "academicpositions-phd-rs",
+      "name": "AcademicPositions: PhD, remote sensing",
+      "url": "https://academicpositions.com/jobs/position/phd/field/remote-sensing-geosciences",
+      "type": "academicpositions",
+      "kind": "job",
+      "tag": "remote sensing",
+      "enabled": true
+    },
+    {
+      "id": "academicpositions-postdoc-gis",
+      "name": "AcademicPositions: postdoc, geoinformatics",
+      "url": "https://academicpositions.com/jobs/position/post-doc/field/geoinformatics-gis",
+      "type": "academicpositions",
+      "kind": "job",
+      "tag": "geoinformatics",
+      "enabled": true
+    },
+    {
+      "id": "academictransfer-geoinformatics",
+      "name": "AcademicTransfer: geoinformatics",
+      "url": "https://www.academictransfer.com/en/jobs/?q=geoinformatics",
+      "type": "academictransfer",
+      "kind": "job",
+      "tag": "geoinformatics",
+      "enabled": true
+    },
+    {
+      "id": "academictransfer-photogrammetry",
+      "name": "AcademicTransfer: photogrammetry",
+      "url": "https://www.academictransfer.com/en/jobs/?q=photogrammetry",
+      "type": "academictransfer",
+      "kind": "job",
+      "tag": "photogrammetry",
+      "enabled": true
+    },
+    {
+      "id": "academictransfer-gis",
+      "name": "AcademicTransfer: GIS",
+      "url": "https://www.academictransfer.com/en/jobs/?q=GIS",
+      "type": "academictransfer",
+      "kind": "job",
+      "tag": "GIS",
+      "enabled": true
+    },
+    {
+      "id": "jobbnorge-remote",
+      "name": "Jobbnorge: remote sensing",
+      "url": "https://www.jobbnorge.no/search/en?OrderBy=Published&Period=All&term=remote%20sensing",
+      "type": "jobbnorge",
+      "kind": "job",
+      "tag": "remote sensing",
+      "enabled": true,
+      "render": true
+    },
+    {
+      "id": "jobbnorge-geomatics",
+      "name": "Jobbnorge: geomatics",
+      "url": "https://www.jobbnorge.no/search/en?OrderBy=Published&Period=All&term=geomatics",
+      "type": "jobbnorge",
+      "kind": "job",
+      "tag": "geomatics",
+      "enabled": true,
+      "render": true
     },
     {
       "id": "eurosdr-workshops",
