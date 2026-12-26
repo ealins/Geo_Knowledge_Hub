@@ -1,7 +1,7 @@
 .hero{background:var(--hero)}
 .hero .cloud,.hero .next{display:none!important}
 .hero-in{padding-top:14px;padding-bottom:18px}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,340px);column-gap:clamp(20px,3vw,48px);align-items:start;margin-top:8px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,340px);grid-template-areas:"copy radar" "next radar";column-gap:clamp(20px,3vw,48px);align-items:start;margin-top:8px}
 .hero .radar{max-width:340px;margin:0 0 0 auto;width:100%}
 .hero .gbox{max-width:340px}
 #globe{max-width:340px}
@@ -51,7 +51,7 @@
 .ftile,.matcher{border-radius:4px}
 .filters>summary{border-radius:4px}
 @media(max-width:860px){
-  .hero-grid{grid-template-columns:1fr}
+  .hero-grid{grid-template-columns:1fr;grid-template-areas:"copy" "radar" "next"}
   .hero .radar,.hero .gbox{max-width:300px;margin:0 auto}
   .layout{grid-template-columns:1fr;gap:12px}
   .filters>summary{background:transparent}
