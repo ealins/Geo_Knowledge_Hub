@@ -923,6 +923,14 @@
   "miss": true,
   "t": "2026-12-26T05:11:41.874Z"
  },
+ "city|béthune|FR": {
+  "lat": 50.52965,
+  "lon": 2.64003,
+  "city": "Béthune",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-27T05:11:47.909Z"
+ },
  "city|bettenhausen|DE": {
   "lat": 50.5558,
   "lon": 10.2856,
@@ -5547,6 +5555,14 @@
   "src": "city",
   "t": "2026-12-18T05:11:57.579Z"
  },
+ "city|montgomery village|US": {
+  "lat": 39.17677,
+  "lon": -77.19526,
+  "city": "Montgomery Village",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-27T05:11:47.899Z"
+ },
  "city|montgomery|US": {
   "lat": 32.36681,
   "lon": -86.29997,
@@ -9621,7 +9637,7 @@
  },
  "city|yvelines|FR": {
   "miss": true,
-  "t": "2026-12-15T11:31:31.429Z"
+  "t": "2026-12-27T05:11:47.900Z"
  },
  "city|zams|AT": {
   "lat": 47.15844,
