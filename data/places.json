@@ -659,6 +659,14 @@
   "src": "city",
   "t": "2026-11-22T05:11:16.509Z"
  },
+ "city|barnesville|US": {
+  "lat": 33.05457,
+  "lon": -84.15575,
+  "city": "Barnesville",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-28T06:06:47.731Z"
+ },
  "city|barop|DE": {
   "lat": 51.48173,
   "lon": 7.43197,
@@ -2317,7 +2325,7 @@
  },
  "city|denner hill|GB": {
   "miss": true,
-  "t": "2026-12-21T05:47:52.318Z"
+  "t": "2026-12-28T06:06:47.733Z"
  },
  "city|dennington|AU": {
   "lat": -38.35519,
@@ -4235,6 +4243,14 @@
   "miss": true,
   "t": "2026-12-21T19:07:09.229Z"
  },
+ "city|jefferson manor|US": {
+  "lat": 38.78984,
+  "lon": -77.0797,
+  "city": "Jefferson Manor",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-28T06:06:47.732Z"
+ },
  "city|jena|DE": {
   "lat": 50.92878,
   "lon": 11.5899,
@@ -5009,7 +5025,7 @@
  },
  "city|loiret|FR": {
   "miss": true,
-  "t": "2026-12-21T05:47:52.318Z"
+  "t": "2026-12-28T06:06:48.017Z"
  },
  "city|london|": {
   "lat": 51.50853,
@@ -6238,6 +6254,14 @@
  "city|obwalden|CH": {
   "miss": true,
   "t": "2026-12-23T06:07:01.161Z"
+ },
+ "city|occoquan|US": {
+  "lat": 38.68373,
+  "lon": -77.26026,
+  "city": "Occoquan",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-28T06:06:47.745Z"
  },
  "city|ocean village|GB": {
   "lat": 50.89583,
