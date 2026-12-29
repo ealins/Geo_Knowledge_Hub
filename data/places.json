@@ -563,6 +563,14 @@
   "src": "city",
   "t": "2026-11-13T17:47:41.915Z"
  },
+ "city|aurora|US": {
+  "lat": 39.72943,
+  "lon": -104.83192,
+  "city": "Aurora",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-29T05:54:34.616Z"
+ },
  "city|austin|US": {
   "lat": 30.26715,
   "lon": -97.74306,
@@ -1689,7 +1697,7 @@
  },
  "city|central london|GB": {
   "miss": true,
-  "t": "2026-12-22T05:13:45.407Z"
+  "t": "2026-12-29T05:54:34.923Z"
  },
  "city|centrum|DE": {
   "miss": true,
@@ -1938,6 +1946,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-30T05:11:30.529Z"
+ },
+ "city|clifton park|US": {
+  "lat": 42.86563,
+  "lon": -73.77095,
+  "city": "Clifton Park",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-29T05:54:34.615Z"
  },
  "city|clover bar|CA": {
   "lat": 53.56722,
@@ -2237,7 +2253,7 @@
  },
  "city|darwin region|AU": {
   "miss": true,
-  "t": "2026-12-22T05:13:45.408Z"
+  "t": "2026-12-29T05:54:34.924Z"
  },
  "city|datteln|DE": {
   "lat": 51.65598,
@@ -3775,6 +3791,14 @@
   "src": "city",
   "t": "2026-11-13T13:30:21.854Z"
  },
+ "city|hénin-beaumont|FR": {
+  "lat": 50.41359,
+  "lon": 2.96485,
+  "city": "Hénin-Beaumont",
+  "cc": "FR",
+  "src": "city",
+  "t": "2026-12-29T05:54:34.619Z"
+ },
  "city|henrico|US": {
   "lat": 36.53432,
   "lon": -77.83082,
@@ -5302,6 +5326,14 @@
   "cc": "FR",
   "src": "city",
   "t": "2026-11-10T21:45:13.804Z"
+ },
+ "city|marvin|US": {
+  "lat": 45.26135,
+  "lon": -96.91257,
+  "city": "Marvin",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-29T05:54:34.619Z"
  },
  "city|maryland|US": {
   "lat": 39.09205,
@@ -8869,7 +8901,7 @@
  },
  "city|val do dubra|ES": {
   "miss": true,
-  "t": "2026-12-22T05:13:46.425Z"
+  "t": "2026-12-29T05:54:34.921Z"
  },
  "city|val-d'or|CA": {
   "lat": 48.0974,
