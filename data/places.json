@@ -755,6 +755,14 @@
   "src": "city",
   "t": "2026-11-13T13:30:22.744Z"
  },
+ "city|bedfordshire|": {
+  "lat": 39.04372,
+  "lon": -77.20609,
+  "city": "Bedfordshire Neighborhood Park",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-29T23:50:00.061Z"
+ },
  "city|bee cave|US": {
   "lat": 30.30854,
   "lon": -97.94501,
@@ -4239,6 +4247,14 @@
   "src": "city",
   "t": "2026-11-07T11:57:08.219Z"
  },
+ "city|istanbul|": {
+  "lat": 41.01384,
+  "lon": 28.94966,
+  "city": "Istanbul",
+  "cc": "TR",
+  "src": "city",
+  "t": "2026-12-29T23:50:00.424Z"
+ },
  "city|italia|IT": {
   "lat": 42.83333,
   "lon": 12.83333,
@@ -5171,6 +5187,14 @@
   "src": "city",
   "t": "2026-11-11T13:01:20.845Z"
  },
+ "city|lyngby|": {
+  "lat": 56.86974,
+  "lon": 8.31476,
+  "city": "Lyngby",
+  "cc": "DK",
+  "src": "city",
+  "t": "2026-12-29T23:49:59.805Z"
+ },
  "city|lyon|FR": {
   "lat": 45.74906,
   "lon": 4.84789,
@@ -5979,6 +6003,14 @@
   "miss": true,
   "t": "2026-12-02T15:07:01.767Z"
  },
+ "city|newcastle upon tyne|": {
+  "lat": 54.97328,
+  "lon": -1.61396,
+  "city": "Newcastle upon Tyne",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-29T23:49:59.254Z"
+ },
  "city|newcastle upon tyne|GB": {
   "lat": 54.97328,
   "lon": -1.61396,
@@ -5990,6 +6022,14 @@
  "city|newcomb hall|US": {
   "miss": true,
   "t": "2026-12-26T15:06:57.602Z"
+ },
+ "city|newport|": {
+  "lat": 51.58774,
+  "lon": -2.99835,
+  "city": "Newport",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-29T23:50:00.737Z"
  },
  "city|newton solney|GB": {
   "lat": 52.8288,
@@ -7830,6 +7870,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-12-11T05:12:05.505Z"
+ },
+ "city|sheffield|": {
+  "lat": 53.38297,
+  "lon": -1.4659,
+  "city": "Sheffield",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-29T23:49:59.509Z"
  },
  "city|sherford|GB": {
   "lat": 50.36785,
@@ -9747,6 +9795,14 @@
   "src": "city",
   "t": "2026-12-11T05:12:05.243Z"
  },
+ "city|york|": {
+  "lat": 53.95763,
+  "lon": -1.08271,
+  "city": "York",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-29T23:50:00.061Z"
+ },
  "city|york|GB": {
   "lat": 53.95763,
   "lon": -1.08271,
@@ -9963,6 +10019,14 @@
   "miss": true,
   "t": "2026-12-23T17:06:49.249Z"
  },
+ "ror|cranfield university|": {
+  "lat": 52.06869,
+  "lon": -0.60884,
+  "city": "Cranfield",
+  "cc": "GB",
+  "src": "ror",
+  "t": "2026-12-29T23:50:00.172Z"
+ },
  "ror|curtin university|AU": {
   "lat": -31.95224,
   "lon": 115.8614,
@@ -10059,6 +10123,14 @@
   "src": "ror",
   "t": "2026-12-04T05:12:29.966Z"
  },
+ "ror|harper adams university|": {
+  "lat": 52.76684,
+  "lon": -2.37734,
+  "city": "Newport",
+  "cc": "GB",
+  "src": "ror",
+  "t": "2026-12-29T23:50:00.470Z"
+ },
  "ror|heriot-watt university|": {
   "lat": 55.95206,
   "lon": -3.19648,
@@ -10127,6 +10199,14 @@
   "src": "ror",
   "t": "2026-11-05T00:35:59.675Z"
  },
+ "ror|koç university|": {
+  "lat": 41.01384,
+  "lon": 28.94966,
+  "city": "Istanbul",
+  "cc": "TR",
+  "src": "ror",
+  "t": "2026-12-29T23:50:00.136Z"
+ },
  "ror|lase (university of greenwich)|": {
   "lat": 51.50853,
   "lon": -0.12574,
@@ -10142,6 +10222,22 @@
   "cc": "DE",
   "src": "ror",
   "t": "2026-11-16T03:17:05.146Z"
+ },
+ "ror|london school of economics and political science|": {
+  "lat": 51.50853,
+  "lon": -0.12574,
+  "city": "London",
+  "cc": "GB",
+  "src": "ror",
+  "t": "2026-12-29T23:50:00.485Z"
+ },
+ "ror|london school of hygiene & tropical medicine|": {
+  "lat": 51.50853,
+  "lon": -0.12574,
+  "city": "London",
+  "cc": "GB",
+  "src": "ror",
+  "t": "2026-12-29T23:49:59.168Z"
  },
  "ror|louisiana state university|US": {
   "lat": 30.44332,
@@ -10218,6 +10314,10 @@
   "cc": "US",
   "src": "ror",
   "t": "2026-11-17T05:11:14.032Z"
+ },
+ "ror|newcastle university|": {
+  "miss": true,
+  "t": "2026-12-29T23:49:59.191Z"
  },
  "ror|northern alberta institute of technology|CA": {
   "lat": 53.55014,
@@ -10335,6 +10435,14 @@
   "src": "ror",
   "t": "2026-11-05T00:35:58.504Z"
  },
+ "ror|technical university of denmark|": {
+  "lat": 55.77044,
+  "lon": 12.50378,
+  "city": "Kongens Lyngby",
+  "cc": "DK",
+  "src": "ror",
+  "t": "2026-12-29T23:49:59.545Z"
+ },
  "ror|technical university of munich|DE": {
   "lat": 48.13743,
   "lon": 11.57549,
@@ -10342,6 +10450,10 @@
   "cc": "DE",
   "src": "ror",
   "t": "2026-12-07T03:15:35.264Z"
+ },
+ "ror|the alan turing institute|": {
+  "miss": true,
+  "t": "2026-12-29T23:50:00.456Z"
  },
  "ror|the university of alabama huntsville|US": {
   "lat": 33.20984,
@@ -10791,6 +10903,14 @@
   "src": "ror",
   "t": "2026-12-10T05:12:09.286Z"
  },
+ "ror|university of sheffield|": {
+  "lat": 53.38297,
+  "lon": -1.4659,
+  "city": "Sheffield",
+  "cc": "GB",
+  "src": "ror",
+  "t": "2026-12-29T23:49:59.183Z"
+ },
  "ror|university of southampton|GB": {
   "lat": 50.90395,
   "lon": -1.40428,
@@ -10862,6 +10982,14 @@
   "cc": "US",
   "src": "ror",
   "t": "2026-11-05T00:35:59.680Z"
+ },
+ "ror|university of york|": {
+  "lat": 53.95763,
+  "lon": -1.08271,
+  "city": "York",
+  "cc": "GB",
+  "src": "ror",
+  "t": "2026-12-29T23:49:59.537Z"
  },
  "ror|unsw sydney|AU": {
   "lat": -33.86785,
