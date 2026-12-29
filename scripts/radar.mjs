@@ -11,6 +11,7 @@ import { fileURLToPath } from "node:url";
 import { getEnabledSources } from "./source-config.mjs";
 import { UA, fetchText, robotsAllows } from "./net.mjs";
 import { dedupe } from "./dedupe.mjs";
+import { isResting, isFreshEnough } from "./pause.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA_DIR = path.join(ROOT, "data");
@@ -452,11 +453,15 @@ function classify(raw, source) {
 // ---------- per source ----------
 async function runSource(src, statusOut) {
   const prev = statusPrev[src.id] ?? { consecutive_failures: 0 };
-  if ((prev.consecutive_failures ?? 0) >= MAX_FAILURES) {
+  if (isFreshEnough(src, prev, now)) {
+    statusOut[src.id] = prev; // fetched recently; its items stay in the feed
+    return [];
+  }
+  if (isResting(prev, now, MAX_FAILURES)) {
     statusOut[src.id] = {
       ...prev,
       state: "paused",
-      note: `paused after ${MAX_FAILURES} failures; set consecutive_failures to 0 to retry`,
+      note: `paused after ${MAX_FAILURES} failures; tried again once a day`,
     };
     return [];
   }
@@ -550,6 +555,10 @@ async function runSource(src, statusOut) {
     if (src.type === "reed") {
       if (!process.env.REED_API_KEY) { statusOut[src.id] = { ...(prev), state: "skipped", last_checked: nowIso, items_found: 0, items_matched: 0, consecutive_failures: 0, last_error: null, note: "REED_API_KEY not set" }; return []; }
       src = { ...src, headers: { authorization: "Basic " + Buffer.from(process.env.REED_API_KEY + ":").toString("base64") } };
+    }
+    // Optional free key: ten times the keyless daily budget. Sent as a header so it never appears in a URL or log.
+    if (src.type === "openalex" && process.env.OPENALEX_API_KEY) {
+      src = { ...src, headers: { ...src.headers, authorization: `Bearer ${process.env.OPENALEX_API_KEY}` } };
     }
     const body = src.type === "sedia" ? await fetchSedia(url) : src.render ? await renderPage(url) : await fetchText(url, src.api ? { accept: "application/json", ...src.headers } : src.headers);
     if (src.api && !src.headers) { /* APIs answer JSON */ }

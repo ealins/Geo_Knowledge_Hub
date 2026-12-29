@@ -89,7 +89,8 @@ It is not a research database or a search engine. It is a short, fresh list: wha
 - Positions, programmes and events are shown only with a **confirmed open deadline** read from the item's own page. Items without a listed deadline are hidden unless you tick the box. Closed items are removed.
 - Papers are kept only if they show impact: a top venue (list in `config/domain.json`), citations, field-weighted citation impact or OpenAlex's top-10 % flag, and are ranked by that score.
 - Each kind has its own retention window (`retain_days`). An item disappears once it has gone unseen for longer than that.
-- A source that fails 5 times in a row is paused. Set its `consecutive_failures` in `data/status.json` to `0` to retry.
+- A source that fails 5 times in a row is paused and then tried again once a day; one success brings it back. Set its `consecutive_failures` in `data/status.json` to `0` to retry at once.
+- `every_hours` on a source in `config/sources.json` limits how often it is fetched (used for OpenAlex, which meters calls). `OPENALEX_API_KEY` is an optional free repository secret that raises its daily budget.
 - Sources whose robots.txt disallows the bot are skipped and reported as errors.
 
 ---

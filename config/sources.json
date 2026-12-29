@@ -7,7 +7,8 @@
       "url": "https://api.openalex.org/works?search=photogrammetry&filter=from_publication_date:{since:60},to_publication_date:{since:0}&sort=cited_by_count:desc&per-page=100",
       "type": "openalex",
       "kind": "paper",
-      "enabled": true
+      "enabled": true,
+      "every_hours": 12
     },
     {
       "id": "openalex-remote-sensing",
@@ -15,7 +16,8 @@
       "url": "https://api.openalex.org/works?search=%22remote%20sensing%22&filter=from_publication_date:{since:60},to_publication_date:{since:0}&sort=cited_by_count:desc&per-page=100",
       "type": "openalex",
       "kind": "paper",
-      "enabled": true
+      "enabled": true,
+      "every_hours": 12
     },
     {
       "id": "openalex-insar",
@@ -23,7 +25,8 @@
       "url": "https://api.openalex.org/works?search=InSAR&filter=from_publication_date:{since:60},to_publication_date:{since:0}&sort=cited_by_count:desc&per-page=100",
       "type": "openalex",
       "kind": "paper",
-      "enabled": true
+      "enabled": true,
+      "every_hours": 12
     },
     {
       "id": "openalex-lidar",
@@ -31,7 +34,8 @@
       "url": "https://api.openalex.org/works?search=lidar%20point%20cloud&filter=from_publication_date:{since:60},to_publication_date:{since:0}&sort=cited_by_count:desc&per-page=100",
       "type": "openalex",
       "kind": "paper",
-      "enabled": true
+      "enabled": true,
+      "every_hours": 12
     },
     {
       "id": "openalex-geoai",
@@ -39,7 +43,8 @@
       "url": "https://api.openalex.org/works?search=geoinformatics&filter=from_publication_date:{since:60},to_publication_date:{since:0}&sort=cited_by_count:desc&per-page=100",
       "type": "openalex",
       "kind": "paper",
-      "enabled": true
+      "enabled": true,
+      "every_hours": 12
     },
     {
       "id": "openalex-citygml-bim",
@@ -47,7 +52,8 @@
       "url": "https://api.openalex.org/works?search=CityGML&filter=from_publication_date:{since:60},to_publication_date:{since:0}&sort=cited_by_count:desc&per-page=100",
       "type": "openalex",
       "kind": "paper",
-      "enabled": true
+      "enabled": true,
+      "every_hours": 12
     },
     {
       "id": "erasmus-mundus-catalogue",
@@ -1177,7 +1183,8 @@
       "url": "https://api.openalex.org/works?search=%22infrastructure%20monitoring%22%20remote%20sensing&filter=from_publication_date:{since:60},to_publication_date:{since:0}&sort=cited_by_count:desc&per-page=100",
       "type": "openalex",
       "kind": "paper",
-      "enabled": true
+      "enabled": true,
+      "every_hours": 12
     },
     {
       "id": "openalex-urban-planning",
@@ -1185,7 +1192,8 @@
       "url": "https://api.openalex.org/works?search=%22urban%20planning%22%20GIS&filter=from_publication_date:{since:60},to_publication_date:{since:0}&sort=cited_by_count:desc&per-page=100",
       "type": "openalex",
       "kind": "paper",
-      "enabled": true
+      "enabled": true,
+      "every_hours": 12
     },
     {
       "id": "openalex-environment-climate",
@@ -1193,7 +1201,8 @@
       "url": "https://api.openalex.org/works?search=%22environmental%20monitoring%22%20satellite&filter=from_publication_date:{since:60},to_publication_date:{since:0}&sort=cited_by_count:desc&per-page=100",
       "type": "openalex",
       "kind": "paper",
-      "enabled": true
+      "enabled": true,
+      "every_hours": 12
     },
     {
       "id": "openalex-agriculture",
@@ -1201,7 +1210,8 @@
       "url": "https://api.openalex.org/works?search=%22precision%20agriculture%22%20remote%20sensing&filter=from_publication_date:{since:60},to_publication_date:{since:0}&sort=cited_by_count:desc&per-page=100",
       "type": "openalex",
       "kind": "paper",
-      "enabled": true
+      "enabled": true,
+      "every_hours": 12
     },
     {
       "id": "openalex-disaster",
@@ -1209,7 +1219,8 @@
       "url": "https://api.openalex.org/works?search=%22disaster%22%20remote%20sensing%20flood%20landslide&filter=from_publication_date:{since:60},to_publication_date:{since:0}&sort=cited_by_count:desc&per-page=100",
       "type": "openalex",
       "kind": "paper",
-      "enabled": true
+      "enabled": true,
+      "every_hours": 12
     },
     {
       "id": "openalex-archaeology",
@@ -1217,7 +1228,8 @@
       "url": "https://api.openalex.org/works?search=archaeology%20lidar%20remote%20sensing&filter=from_publication_date:{since:60},to_publication_date:{since:0}&sort=cited_by_count:desc&per-page=100",
       "type": "openalex",
       "kind": "paper",
-      "enabled": true
+      "enabled": true,
+      "every_hours": 12
     },
     {
       "id": "openalex-surveying",
@@ -1225,7 +1237,8 @@
       "url": "https://api.openalex.org/works?search=surveying%20cadastre%20%22land%20administration%22&filter=from_publication_date:{since:60},to_publication_date:{since:0}&sort=cited_by_count:desc&per-page=100",
       "type": "openalex",
       "kind": "paper",
-      "enabled": true
+      "enabled": true,
+      "every_hours": 12
     },
     {
       "id": "zenodo-eo-datasets",
