@@ -1435,6 +1435,14 @@
   "src": "city",
   "t": "2026-11-18T05:11:53.453Z"
  },
+ "city|burgos|ES": {
+  "lat": 42.34106,
+  "lon": -3.70184,
+  "city": "Burgos",
+  "cc": "ES",
+  "src": "city",
+  "t": "2026-12-29T06:06:53.612Z"
+ },
  "city|burke|US": {
   "lat": 43.1825,
   "lon": -99.29205,
@@ -2958,6 +2966,14 @@
  "city|firswood|GB": {
   "miss": true,
   "t": "2026-12-24T05:11:57.796Z"
+ },
+ "city|five corners|US": {
+  "lat": 45.68456,
+  "lon": -122.5751,
+  "city": "Five Corners",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-29T06:06:53.646Z"
  },
  "city|flinders university|AU": {
   "miss": true,
