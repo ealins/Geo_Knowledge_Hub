@@ -599,6 +599,10 @@
   "src": "city",
   "t": "2026-12-28T05:11:45.254Z"
  },
+ "city|ba32af|": {
+  "miss": true,
+  "t": "2026-12-29T23:58:47.294Z"
+ },
  "city|bacon county|US": {
   "lat": 31.53604,
   "lon": -82.50652,
@@ -3575,6 +3579,18 @@
   "src": "city",
   "t": "2026-11-11T17:55:31.976Z"
  },
+ "city|gu512rt|": {
+  "miss": true,
+  "t": "2026-12-29T23:58:47.015Z"
+ },
+ "city|guildford|": {
+  "lat": 51.23536,
+  "lon": -0.57427,
+  "city": "Guildford",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-29T23:58:47.910Z"
+ },
  "city|guildford|GB": {
   "lat": 51.23536,
   "lon": -0.57427,
@@ -4030,6 +4046,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-05T00:55:32.950Z"
+ },
+ "city|huntingdon|": {
+  "lat": 40.4848,
+  "lon": -78.01028,
+  "city": "Huntingdon",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-29T23:58:47.908Z"
  },
  "city|huntsville|US": {
   "lat": 34.7304,
@@ -6855,6 +6879,10 @@
   "src": "city",
   "t": "2026-11-06T13:13:56.493Z"
  },
+ "city|po61uj|": {
+  "miss": true,
+  "t": "2026-12-29T23:58:47.294Z"
+ },
  "city|point edward|CA": {
   "lat": 46.16271,
   "lon": -60.27664,
@@ -7795,6 +7823,14 @@
   "src": "city",
   "t": "2026-12-19T05:17:57.013Z"
  },
+ "city|scotland|": {
+  "lat": 39.9687,
+  "lon": -77.58721,
+  "city": "Scotland",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-29T23:58:47.908Z"
+ },
  "city|scott air force base|US": {
   "lat": 38.5427,
   "lon": -89.85035,
@@ -7979,6 +8015,10 @@
   "src": "city",
   "t": "2026-11-17T05:11:13.551Z"
  },
+ "city|so198nj|": {
+  "miss": true,
+  "t": "2026-12-29T23:58:47.014Z"
+ },
  "city|söderhamn|": {
   "lat": 61.30373,
   "lon": 17.05921,
@@ -8038,6 +8078,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-12-02T00:20:01.613Z"
+ },
+ "city|southampton|": {
+  "lat": 50.90395,
+  "lon": -1.40428,
+  "city": "Southampton",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-29T23:58:47.015Z"
  },
  "city|southampton|GB": {
   "lat": 50.90395,
@@ -8603,6 +8651,10 @@
   "src": "city",
   "t": "2026-12-24T05:11:58.830Z"
  },
+ "city|tn133qq|": {
+  "miss": true,
+  "t": "2026-12-29T23:58:47.294Z"
+ },
  "city|tockington|GB": {
   "lat": 51.5771,
   "lon": -2.56433,
@@ -8766,6 +8818,10 @@
   "cc": "CA",
   "src": "city",
   "t": "2026-12-04T05:12:29.520Z"
+ },
+ "city|tw45aa|": {
+  "miss": true,
+  "t": "2026-12-29T23:58:48.242Z"
  },
  "city|überlingen|DE": {
   "lat": 47.76977,
@@ -9279,6 +9335,14 @@
   "src": "city",
   "t": "2026-11-18T05:11:53.747Z"
  },
+ "city|wakefield|": {
+  "lat": 53.68331,
+  "lon": -1.49768,
+  "city": "Wakefield",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-29T23:58:47.015Z"
+ },
  "city|wakefield|GB": {
   "lat": 53.68331,
   "lon": -1.49768,
@@ -9430,6 +9494,14 @@
   "cc": "AT",
   "src": "city",
   "t": "2026-11-11T13:01:20.542Z"
+ },
+ "city|welwyn garden city|": {
+  "lat": 51.80174,
+  "lon": -0.20691,
+  "city": "Welwyn Garden City",
+  "cc": "GB",
+  "src": "city",
+  "t": "2026-12-29T23:58:48.242Z"
  },
  "city|wenzenbach|DE": {
   "lat": 49.07561,
@@ -10087,6 +10159,10 @@
   "src": "ror",
   "t": "2026-11-29T23:15:06.757Z"
  },
+ "ror|geospatial surveyor empowering projects in a complex world|": {
+  "miss": true,
+  "t": "2026-12-29T23:58:47.631Z"
+ },
  "ror|gfz helmholtz centre for geosciences|": {
   "lat": 52.39886,
   "lon": 13.06566,
@@ -10414,6 +10490,10 @@
   "cc": "US",
   "src": "ror",
   "t": "2026-12-11T05:12:06.016Z"
+ },
+ "ror|senior geospatial surveyor work with us|": {
+  "miss": true,
+  "t": "2026-12-29T23:58:47.964Z"
  },
  "ror|suffolk new college|GB": {
   "lat": 52.05917,
