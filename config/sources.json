@@ -1666,6 +1666,122 @@
       "api": true,
       "enabled": true,
       "note": "Reed Jobseeker API, free key in the REED_API_KEY repository secret"
+    },
+    {
+      "id": "varbi-kth",
+      "name": "KTH Royal Institute of Technology vacancies",
+      "url": "https://kth.varbi.com/what:rssfeed/",
+      "type": "varbi",
+      "kind": "job",
+      "place": "Stockholm, Sweden",
+      "every_hours": 6,
+      "enabled": true
+    },
+    {
+      "id": "varbi-uu",
+      "name": "Uppsala University vacancies",
+      "url": "https://uu.varbi.com/what:rssfeed/",
+      "type": "varbi",
+      "kind": "job",
+      "place": "Uppsala, Sweden",
+      "every_hours": 6,
+      "enabled": true
+    },
+    {
+      "id": "varbi-lu",
+      "name": "Lund University vacancies",
+      "url": "https://lu.varbi.com/what:rssfeed/",
+      "type": "varbi",
+      "kind": "job",
+      "place": "Lund, Sweden",
+      "every_hours": 6,
+      "enabled": true
+    },
+    {
+      "id": "varbi-su",
+      "name": "Stockholm University vacancies",
+      "url": "https://su.varbi.com/what:rssfeed/",
+      "type": "varbi",
+      "kind": "job",
+      "place": "Stockholm, Sweden",
+      "every_hours": 6,
+      "enabled": true
+    },
+    {
+      "id": "varbi-umu",
+      "name": "Umeå University vacancies",
+      "url": "https://umu.varbi.com/what:rssfeed/",
+      "type": "varbi",
+      "kind": "job",
+      "place": "Umeå, Sweden",
+      "every_hours": 6,
+      "enabled": true
+    },
+    {
+      "id": "crossref-isprs-jprs",
+      "name": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "url": "https://api.crossref.org/journals/0924-2716/works?filter=type:journal-article,from-created-date:{since:14}&sort=created&order=desc&rows=20&select=DOI,title,created,is-referenced-by-count,container-title",
+      "type": "crossref",
+      "kind": "paper",
+      "tag": "photogrammetry, remote sensing",
+      "api": true,
+      "every_hours": 24,
+      "enabled": true
+    },
+    {
+      "id": "crossref-rse",
+      "name": "Remote Sensing of Environment",
+      "url": "https://api.crossref.org/journals/0034-4257/works?filter=type:journal-article,from-created-date:{since:14}&sort=created&order=desc&rows=20&select=DOI,title,created,is-referenced-by-count,container-title",
+      "type": "crossref",
+      "kind": "paper",
+      "tag": "remote sensing",
+      "api": true,
+      "every_hours": 24,
+      "enabled": true
+    },
+    {
+      "id": "crossref-jag",
+      "name": "International Journal of Applied Earth Observation and Geoinformation",
+      "url": "https://api.crossref.org/journals/1569-8432/works?filter=type:journal-article,from-created-date:{since:14}&sort=created&order=desc&rows=20&select=DOI,title,created,is-referenced-by-count,container-title",
+      "type": "crossref",
+      "kind": "paper",
+      "tag": "Earth observation, geoinformation",
+      "api": true,
+      "every_hours": 24,
+      "enabled": true
+    },
+    {
+      "id": "crossref-photogrammetric-record",
+      "name": "The Photogrammetric Record",
+      "url": "https://api.crossref.org/journals/0031-868X/works?filter=type:journal-article,from-created-date:{since:14}&sort=created&order=desc&rows=20&select=DOI,title,created,is-referenced-by-count,container-title",
+      "type": "crossref",
+      "kind": "paper",
+      "tag": "photogrammetry",
+      "api": true,
+      "every_hours": 24,
+      "enabled": true
+    },
+    {
+      "id": "crossref-journal-of-geodesy",
+      "name": "Journal of Geodesy",
+      "url": "https://api.crossref.org/journals/0949-7714/works?filter=type:journal-article,from-created-date:{since:14}&sort=created&order=desc&rows=20&select=DOI,title,created,is-referenced-by-count,container-title",
+      "type": "crossref",
+      "kind": "paper",
+      "tag": "geodesy",
+      "api": true,
+      "every_hours": 24,
+      "enabled": true
+    },
+    {
+      "id": "crossref-ijgis",
+      "name": "International Journal of Geographical Information Science",
+      "url": "https://api.crossref.org/journals/1365-8816/works?filter=type:journal-article,from-created-date:{since:14}&sort=created&order=desc&rows=20&select=DOI,title,created,is-referenced-by-count,container-title",
+      "type": "crossref",
+      "kind": "paper",
+      "tag": "GIS, geoinformation",
+      "api": true,
+      "every_hours": 24,
+      "enabled": true
     }
   ]
 }
