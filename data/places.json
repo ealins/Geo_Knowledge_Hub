@@ -37,7 +37,7 @@
  },
  "city|1er arrondissement|FR": {
   "miss": true,
-  "t": "2026-12-23T17:06:49.504Z"
+  "t": "2026-12-30T17:07:07.079Z"
  },
  "city|8ème arrondissement|FR": {
   "miss": true,
@@ -629,7 +629,7 @@
  },
  "city|balsall heath|GB": {
   "miss": true,
-  "t": "2026-12-23T17:06:49.224Z"
+  "t": "2026-12-30T17:07:06.755Z"
  },
  "city|bangor|US": {
   "lat": 44.79884,
@@ -2349,7 +2349,7 @@
  },
  "city|den haag|NL": {
   "miss": true,
-  "t": "2026-12-23T17:06:49.509Z"
+  "t": "2026-12-30T17:07:07.063Z"
  },
  "city|denistone west|AU": {
   "lat": -33.80049,
@@ -3089,7 +3089,7 @@
  },
  "city|fort mcmurray region|CA": {
   "miss": true,
-  "t": "2026-12-23T17:06:49.511Z"
+  "t": "2026-12-30T17:07:07.516Z"
  },
  "city|fort mcmurray|CA": {
   "lat": 56.72676,
@@ -7065,11 +7065,11 @@
  },
  "city|provincia di milano|IT": {
   "miss": true,
-  "t": "2026-12-23T17:06:49.806Z"
+  "t": "2026-12-30T17:07:07.064Z"
  },
  "city|provincia di roma|IT": {
   "miss": true,
-  "t": "2026-12-23T17:06:49.225Z"
+  "t": "2026-12-30T17:07:06.734Z"
  },
  "city|provincia di siracusa|IT": {
   "miss": true,
@@ -9441,7 +9441,7 @@
  },
  "city|warszawa|PL": {
   "miss": true,
-  "t": "2026-12-23T17:06:49.225Z"
+  "t": "2026-12-30T17:07:06.741Z"
  },
  "city|washington|": {
   "lat": 38.89511,
@@ -10129,7 +10129,7 @@
  },
  "ror|cooper aerial surveys co|US": {
   "miss": true,
-  "t": "2026-12-23T17:06:49.249Z"
+  "t": "2026-12-30T17:07:06.577Z"
  },
  "ror|cranfield university|": {
   "lat": 52.06869,
