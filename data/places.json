@@ -2903,6 +2903,14 @@
   "src": "city",
   "t": "2026-12-30T05:11:58.388Z"
  },
+ "city|falmouth|US": {
+  "lat": 38.67674,
+  "lon": -84.33021,
+  "city": "Falmouth",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-30T06:07:04.468Z"
+ },
  "city|falun|": {
   "lat": 60.60357,
   "lon": 15.62597,
@@ -11142,6 +11150,14 @@
   "cc": "US",
   "src": "ror",
   "t": "2026-12-11T05:12:06.065Z"
+ },
+ "ror|woodwell climate research center inc|US": {
+  "lat": 41.5515,
+  "lon": -70.61475,
+  "city": "Falmouth",
+  "cc": "US",
+  "src": "ror",
+  "t": "2026-12-30T06:07:04.397Z"
  },
  "ror|yjp surveyors pte ltd|SG": {
   "miss": true,
