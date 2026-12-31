@@ -1379,6 +1379,14 @@
   "src": "city",
   "t": "2026-11-18T05:11:53.748Z"
  },
+ "city|broomfield|US": {
+  "lat": 39.92054,
+  "lon": -105.08665,
+  "city": "Broomfield",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T05:12:07.194Z"
+ },
  "city|bruchem|NL": {
   "lat": 51.78667,
   "lon": 5.23611,
@@ -1550,6 +1558,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-27T05:11:24.694Z"
+ },
+ "city|camarillo|US": {
+  "lat": 34.21639,
+  "lon": -119.0376,
+  "city": "Camarillo",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T05:12:06.088Z"
  },
  "city|cambridge|": {
   "lat": 52.2,
@@ -2379,6 +2395,14 @@
   "src": "city",
   "t": "2026-11-05T00:35:50.843Z"
  },
+ "city|detroit|US": {
+  "lat": 42.33143,
+  "lon": -83.04575,
+  "city": "Detroit",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T05:12:07.174Z"
+ },
  "city|devens|US": {
   "lat": 42.5447,
   "lon": -71.61318,
@@ -2562,6 +2586,14 @@
   "cc": "DE",
   "src": "city",
   "t": "2026-11-07T16:29:05.023Z"
+ },
+ "city|eagle river|US": {
+  "lat": 45.91718,
+  "lon": -89.2443,
+  "city": "Eagle River",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T05:12:05.772Z"
  },
  "city|earlswood|GB": {
   "lat": 52.36575,
@@ -3451,6 +3483,14 @@
   "src": "city",
   "t": "2026-11-10T21:45:14.068Z"
  },
+ "city|goodison|US": {
+  "lat": 42.73281,
+  "lon": -83.16244,
+  "city": "Goodison",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T05:12:05.824Z"
+ },
  "city|göppingen|": {
   "lat": 48.70354,
   "lon": 9.65209,
@@ -3983,6 +4023,14 @@
   "src": "city",
   "t": "2026-12-06T05:11:47.155Z"
  },
+ "city|holyoke|US": {
+  "lat": 40.58444,
+  "lon": -102.30241,
+  "city": "Holyoke",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T05:12:06.093Z"
+ },
  "city|honeoye falls|US": {
   "lat": 42.95229,
   "lon": -77.59028,
@@ -4362,6 +4410,14 @@
   "cc": "DE",
   "src": "city",
   "t": "2026-11-05T00:35:54.819Z"
+ },
+ "city|johnston|US": {
+  "lat": 41.82186,
+  "lon": -71.50675,
+  "city": "Johnston",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T05:12:07.178Z"
  },
  "city|joinville-le-pont|FR": {
   "lat": 48.82538,
@@ -4779,6 +4835,14 @@
   "src": "city",
   "t": "2026-11-16T05:12:34.221Z"
  },
+ "city|lannesdorf|DE": {
+  "lat": 50.66487,
+  "lon": 7.17005,
+  "city": "Lannesdorf",
+  "cc": "DE",
+  "src": "city",
+  "t": "2026-12-31T05:12:06.377Z"
+ },
  "city|lannion|FR": {
   "lat": 48.73264,
   "lon": -3.45657,
@@ -4910,6 +4974,14 @@
   "cc": "GB",
   "src": "city",
   "t": "2026-11-05T00:35:48.762Z"
+ },
+ "city|leek|NL": {
+  "lat": 53.1625,
+  "lon": 6.37639,
+  "city": "Leek",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-12-31T05:12:06.391Z"
  },
  "city|leeuwarden|NL": {
   "lat": 53.20271,
@@ -5258,6 +5330,14 @@
   "cc": "FR",
   "src": "city",
   "t": "2026-11-06T13:13:56.497Z"
+ },
+ "city|macon|US": {
+  "lat": 32.84069,
+  "lon": -83.6324,
+  "city": "Macon",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T05:12:06.107Z"
  },
  "city|madison|US": {
   "lat": 43.07305,
@@ -6231,6 +6311,14 @@
   "src": "city",
   "t": "2026-11-09T14:19:25.997Z"
  },
+ "city|north port|US": {
+  "lat": 27.04422,
+  "lon": -82.23593,
+  "city": "North Port",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T05:12:06.092Z"
+ },
  "city|north ryde|AU": {
   "lat": -33.79677,
   "lon": 151.12436,
@@ -6663,6 +6751,14 @@
   "src": "city",
   "t": "2026-11-26T05:11:15.068Z"
  },
+ "city|paradise valley|US": {
+  "lat": 33.53115,
+  "lon": -111.94265,
+  "city": "Paradise Valley",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T05:12:07.180Z"
+ },
  "city|paris|FR": {
   "lat": 48.85341,
   "lon": 2.3488,
@@ -6786,6 +6882,10 @@
   "cc": "DE",
   "src": "city",
   "t": "2026-11-05T00:35:55.384Z"
+ },
+ "city|petit-caux|FR": {
+  "miss": true,
+  "t": "2026-12-31T05:12:06.377Z"
  },
  "city|pfäffikon|CH": {
   "lat": 47.36453,
@@ -7335,6 +7435,14 @@
   "src": "city",
   "t": "2026-12-05T06:07:11.418Z"
  },
+ "city|rochester hills|US": {
+  "lat": 42.65837,
+  "lon": -83.14993,
+  "city": "Rochester Hills",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T05:12:05.762Z"
+ },
  "city|rochester|US": {
   "lat": 43.15478,
   "lon": -77.61556,
@@ -7774,6 +7882,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-06T13:14:02.062Z"
+ },
+ "city|savannah|US": {
+  "lat": 32.08354,
+  "lon": -81.09983,
+  "city": "Savannah",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T05:12:06.893Z"
  },
  "city|savièse|CH": {
   "lat": 46.25115,
@@ -9347,6 +9463,14 @@
   "src": "city",
   "t": "2026-12-22T05:13:46.421Z"
  },
+ "city|waco|US": {
+  "lat": 31.54933,
+  "lon": -97.14667,
+  "city": "Waco",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T05:12:06.896Z"
+ },
  "city|waddinxveen|NL": {
   "lat": 52.045,
   "lon": 4.65139,
@@ -9374,6 +9498,10 @@
   "cc": "NZ",
   "src": "city",
   "t": "2026-11-18T05:11:53.747Z"
+ },
+ "city|wake county|US": {
+  "miss": true,
+  "t": "2026-12-31T05:12:05.749Z"
  },
  "city|wakefield|": {
   "lat": 53.68331,
@@ -9935,6 +10063,14 @@
   "miss": true,
   "t": "2026-12-27T05:11:47.900Z"
  },
+ "city|zaltbommel|NL": {
+  "lat": 51.81,
+  "lon": 5.24444,
+  "city": "Zaltbommel",
+  "cc": "NL",
+  "src": "city",
+  "t": "2026-12-31T05:12:06.895Z"
+ },
  "city|zams|AT": {
   "lat": 47.15844,
   "lon": 10.5897,
@@ -10035,6 +10171,14 @@
   "src": "city",
   "t": "2026-11-05T00:55:33.535Z"
  },
+ "city|żyrardów|PL": {
+  "lat": 52.0488,
+  "lon": 20.44599,
+  "city": "Żyrardów",
+  "cc": "PL",
+  "src": "city",
+  "t": "2026-12-31T05:12:06.912Z"
+ },
  "ror|american university|US": {
   "miss": true,
   "t": "2026-12-20T05:13:59.033Z"
@@ -10070,6 +10214,14 @@
   "cc": "GB",
   "src": "ror",
   "t": "2026-11-05T00:35:55.664Z"
+ },
+ "ror|bundesinstitut für bau-, stadt- und raumforschung|DE": {
+  "lat": 50.73438,
+  "lon": 7.09549,
+  "city": "Bonn",
+  "cc": "DE",
+  "src": "ror",
+  "t": "2026-12-31T05:12:06.626Z"
  },
  "ror|california institute of technology jet propulsion laboratory|US": {
   "lat": 34.14778,
@@ -10657,7 +10809,7 @@
  },
  "ror|tss total surveying solutions pty|AU": {
   "miss": true,
-  "t": "2026-12-24T05:11:58.428Z"
+  "t": "2026-12-31T05:12:07.498Z"
  },
  "ror|tu delft vacancies|": {
   "lat": 52.00667,
