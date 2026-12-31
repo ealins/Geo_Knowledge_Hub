@@ -631,6 +631,10 @@
   "miss": true,
   "t": "2026-12-30T17:07:06.755Z"
  },
+ "city|bangalore|IN": {
+  "miss": true,
+  "t": "2026-12-31T06:07:18.550Z"
+ },
  "city|bangor|US": {
   "lat": 44.79884,
   "lon": -68.77265,
@@ -1006,6 +1010,14 @@
   "cc": "DE",
   "src": "city",
   "t": "2026-11-05T00:35:47.314Z"
+ },
+ "city|big lake|US": {
+  "lat": 31.19154,
+  "lon": -101.46039,
+  "city": "Big Lake",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T06:07:18.549Z"
  },
  "city|billings|US": {
   "lat": 45.78329,
@@ -6791,6 +6803,14 @@
   "src": "city",
   "t": "2026-12-21T05:11:20.011Z"
  },
+ "city|paw creek|US": {
+  "lat": 35.27486,
+  "lon": -80.93841,
+  "city": "Paw Creek",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T06:07:18.550Z"
+ },
  "city|pedrengo|IT": {
   "lat": 45.69598,
   "lon": 9.73495,
@@ -8222,6 +8242,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-11-14T12:33:47.777Z"
+ },
+ "city|south beloit|US": {
+  "lat": 42.49307,
+  "lon": -89.03678,
+  "city": "South Beloit",
+  "cc": "US",
+  "src": "city",
+  "t": "2026-12-31T06:07:18.550Z"
  },
  "city|south east london|GB": {
   "miss": true,
