@@ -377,7 +377,7 @@
  },
  "city|ancenis-saint-géréon|FR": {
   "miss": true,
-  "t": "2026-12-25T05:11:26.907Z"
+  "t": "2027-01-01T05:12:23.486Z"
  },
  "city|andalucía|ES": {
   "lat": 40.54005,
@@ -6121,7 +6121,7 @@
  },
  "city|new south wales|AU": {
   "miss": true,
-  "t": "2026-12-25T05:11:26.087Z"
+  "t": "2027-01-01T05:12:23.486Z"
  },
  "city|new york city|US": {
   "lat": 40.71427,
@@ -9939,6 +9939,14 @@
   "src": "city",
   "t": "2026-12-03T05:32:44.109Z"
  },
+ "city|winssen|NL": {
+  "lat": 51.8825,
+  "lon": 5.70694,
+  "city": "Winssen",
+  "cc": "NL",
+  "src": "city",
+  "t": "2027-01-01T05:12:23.492Z"
+ },
  "city|winterburn|CA": {
   "lat": 53.5562,
   "lon": -113.7021,
@@ -11145,7 +11153,7 @@
  },
  "ror|university of northumbria|GB": {
   "miss": true,
-  "t": "2026-12-25T05:11:26.650Z"
+  "t": "2027-01-01T05:12:23.295Z"
  },
  "ror|university of ottawa|CA": {
   "lat": 45.41117,
