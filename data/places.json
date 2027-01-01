@@ -2215,6 +2215,14 @@
   "src": "city",
   "t": "2026-11-06T15:57:59.997Z"
  },
+ "city|cromvoirt|NL": {
+  "lat": 51.66083,
+  "lon": 5.23194,
+  "city": "Cromvoirt",
+  "cc": "NL",
+  "src": "city",
+  "t": "2027-01-01T06:06:44.458Z"
+ },
  "city|crownhill|GB": {
   "lat": 50.41667,
   "lon": -4.13333,
@@ -5931,6 +5939,14 @@
   "miss": true,
   "t": "2026-11-14T12:33:48.720Z"
  },
+ "city|muncey|CA": {
+  "lat": 42.82132,
+  "lon": -81.44094,
+  "city": "Muncey",
+  "cc": "CA",
+  "src": "city",
+  "t": "2027-01-01T06:06:44.458Z"
+ },
  "city|münchen|DE": {
   "lat": 48.13743,
   "lon": 11.57549,
@@ -7350,6 +7366,14 @@
   "cc": "FR",
   "src": "city",
   "t": "2026-11-30T05:11:30.530Z"
+ },
+ "city|reinach|CH": {
+  "lat": 47.49702,
+  "lon": 7.59172,
+  "city": "Reinach",
+  "cc": "CH",
+  "src": "city",
+  "t": "2027-01-01T06:06:44.457Z"
  },
  "city|rende|IT": {
   "lat": 39.33154,
