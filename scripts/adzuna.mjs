@@ -37,6 +37,7 @@ for (const [country, what] of todays) {
         posted: x.created || "",
         summary: (x.description || "").replace(/<[^>]+>/g, "").slice(0, 400),
         query: `${country}:${what}`,
+        seen: new Date().toISOString(),
       });
     }
     console.log(`${country} "${what}": ${j.results?.length ?? 0} (total ${j.count ?? "?"})`);
@@ -44,9 +45,19 @@ for (const [country, what] of todays) {
   await new Promise((s) => setTimeout(s, 3000)); // stay far below the per-minute limit
 }
 if (!items.size && failed) { console.log("All calls failed; keeping previous file."); process.exit(0); }
-// Keep earlier results too (a daily slice of 20 queries differs from day to day); age them out after max_days_old.
-const cutoff = Date.now() - (cfg.max_days_old ?? 30) * 864e5;
-const urls = new Set([...items.values()].map((x) => x.url));
-for (const old of prev.items ?? []) if (!urls.has(old.url) && (Date.parse(old.posted) || 0) >= cutoff) items.set(old.url, old);
+// Keep only ads Adzuna still returns: ads it has dropped mostly answer 404 or 410. A run where every call
+// succeeded replaces the list. After a partial run, ads seen in the last 2 days stay, so a failed call
+// does not empty its country. Ads are matched by ad id: the /land/ad/ links change on every fetch.
+const fresh = items.size;
+if (failed || limited) {
+  const cutoff = Date.now() - 2 * 864e5;
+  const adId = (url) => url.match(/\/(?:ad|details)\/(\d+)/)?.[1] ?? url;
+  const have = new Set([...items.values()].map((x) => adId(x.url)));
+  for (const old of prev.items ?? []) {
+    const k = adId(old.url);
+    const seen = old.seen ?? prev.fetched_at;
+    if (!have.has(k) && Date.parse(seen) >= cutoff) { have.add(k); items.set(k, { ...old, seen }); }
+  }
+}
 await writeFile(OUT, JSON.stringify({ fetched_at: new Date().toISOString(), calls, ok_calls: calls - failed, limited, items: [...items.values()] }, null, 2) + "\n");
-console.log(`calls ${calls}, items ${items.size}`);
+console.log(`calls ${calls}, items ${items.size} (${items.size - fresh} carried over)`);
