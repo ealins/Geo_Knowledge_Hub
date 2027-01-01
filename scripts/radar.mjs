@@ -12,6 +12,7 @@ import { getEnabledSources } from "./source-config.mjs";
 import { UA, fetchText, robotsAllows } from "./net.mjs";
 import { dedupe } from "./dedupe.mjs";
 import { isResting, isFreshEnough } from "./pause.mjs";
+import { pickVarbi, parseCrossref, mergeFresh } from "./new-sources-lib.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA_DIR = path.join(ROOT, "data");
@@ -93,7 +94,7 @@ async function renderPage(url) {
 }
 
 // ---------- parsing ----------
-function parseFeed(xml) {
+function parseFeed(xml, full = false) {
   const blocks = xml.match(/<(item|entry)\b[\s\S]*?<\/\1>/gi) || [];
   return blocks.map((b) => {
     const alt = b.match(/<link\b[^>]*href=["']([^"']+)["'][^>]*\/?>/i);
@@ -105,6 +106,7 @@ function parseFeed(xml) {
       summary: (
         tag(b, "description") || tag(b, "summary") || tag(b, "content")
       ).slice(0, 400),
+      ...(full ? { full: tag(b, "description") } : {}),
     };
   });
 }
@@ -565,6 +567,8 @@ async function runSource(src, statusOut) {
     const parsed =
       src.type === "rss" ? parseFeed(body)
       : src.type === "openalex" ? parseOpenAlex(body)
+      : src.type === "crossref" ? parseCrossref(body, src.tag)
+      : src.type === "varbi" ? pickVarbi(parseFeed(body, true), (s) => hasStrong(s).map((d) => d.term), src.place)
       : src.type === "zenodo" ? parseZenodo(body)
       : src.type === "github" ? parseGithub(body)
       : src.type === "hf" ? parseHf(body)
@@ -620,16 +624,12 @@ const fresh = batches.flat();
 const retainMs = (kind) => (domain.retain_days?.[kind] ?? RETAIN_DAYS) * 864e5;
 const isLive = (it) => now.getTime() - Date.parse(it.last_seen) <= retainMs(it.kind);
 const prevById = new Map((previous.items ?? []).map((i) => [i.id, i]));
-const merged = new Map();
-for (const it of fresh) {
-  if (merged.has(it.id)) continue;
-  const p = prevById.get(it.id);
-  merged.set(it.id, { ...it, first_seen: p?.first_seen ?? nowIso, last_seen: nowIso });
-}
+const backupIds = new Set(enabled.filter((s) => s.type === "crossref").map((s) => s.id));
+const merged = mergeFresh(fresh, prevById, (id) => backupIds.has(id), nowIso);
 // Listing pages (html) show only what is currently open: if such a source was
 // read successfully and an item is no longer on it, the item is gone. Feeds
 // and APIs roll over quickly, so their items keep the per-kind window instead.
-const htmlOk = new Set(enabled.filter((s) => ["html", "jobtech", "reed", "jobsacuk", "euraxess", "adzuna", "collected", "boards", "page", "discovered", "discovered-events", "curated", "opendata"].includes(s.type) && statusOut[s.id]?.state === "ok").map((s) => s.id));
+const htmlOk = new Set(enabled.filter((s) => ["html", "varbi", "jobtech", "reed", "jobsacuk", "euraxess", "adzuna", "collected", "boards", "page", "discovered", "discovered-events", "curated", "opendata"].includes(s.type) && statusOut[s.id]?.state === "ok").map((s) => s.id));
 const enabledIds = new Set(enabled.map((s) => s.id));
 for (const it of previous.items ?? []) {
   if (merged.has(it.id) || htmlOk.has(it.source) || !enabledIds.has(it.source)) continue;

@@ -8,7 +8,7 @@ const MONTHS = {
   nov: 11, november: 11, dec: 12, december: 12, dezember: 12, dez: 12,
 };
 const MON = Object.keys(MONTHS).sort((a, b) => b.length - a.length).join("|");
-const KEY = /(deadline|closing date|closes|apply by|apply until|application (?:period|window|due)|applications? (?:close|are open until)|submit(?:ted)? by|until|bewerbungsfrist|bewerbungsschluss|frist|bewerben bis|bis zum)/i;
+const KEY = /(deadline|closing date|closes|apply by|apply until|application (?:period|window|due|date)|applications? (?:close|are open until)|submit(?:ted)? by|until|bewerbungsfrist|bewerbungsschluss|frist|bewerben bis|bis zum)/i;
 
 const iso = (y, m, d) => {
   if (m < 1 || m > 12 || d < 1 || d > 31) return null;
@@ -31,7 +31,7 @@ export function datesIn(snippet, now) {
   while ((m = reNum.exec(snippet))) out.push(iso(+m[3], +m[2], +m[1]));
   const reIso = /\b(20\d{2})-(\d{2})-(\d{2})\b/g;
   while ((m = reIso.exec(snippet))) out.push(iso(+m[1], +m[2], +m[3]));
-  const reDmy = new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)?\\.?\\s+(?:of\\s+)?(${MON})\\.?,?\\s*(20\\d{2})?`, "gi"); // 15 January 2027 / 15 January
+  const reDmy = new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)?(?:\\.?\\s+|\\.)(?:of\\s+)?(${MON})\\.?,?\\s*(20\\d{2})?`, "gi"); // 15 January 2027 / 15 January
   while ((m = reDmy.exec(snippet))) {
     const mo = MONTHS[m[2].toLowerCase()];
     out.push(m[3] ? iso(+m[3], mo, +m[1]) : yearless(mo, +m[1]));
