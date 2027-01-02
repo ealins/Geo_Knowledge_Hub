@@ -1,7 +1,7 @@
 {
  "city|'s-gravenhage|NL": {
   "miss": true,
-  "t": "2026-12-26T05:59:32.121Z"
+  "t": "2027-01-02T06:06:52.703Z"
  },
  "city|'s-gravenland|NL": {
   "lat": 52.238,
@@ -969,7 +969,7 @@
  },
  "city|béthune-sud|FR": {
   "miss": true,
-  "t": "2026-12-26T05:11:41.874Z"
+  "t": "2027-01-02T06:06:52.391Z"
  },
  "city|béthune|FR": {
   "lat": 50.52965,
@@ -2449,7 +2449,7 @@
  },
  "city|dgpf.de|": {
   "miss": true,
-  "t": "2026-12-26T05:59:32.121Z"
+  "t": "2027-01-02T06:06:52.703Z"
  },
  "city|didcot|GB": {
   "lat": 51.60928,
@@ -4493,7 +4493,7 @@
  },
  "city|kanton schaffhausen|CH": {
   "miss": true,
-  "t": "2026-12-26T05:59:31.779Z"
+  "t": "2027-01-02T06:06:52.391Z"
  },
  "city|karabük türkiye|": {
   "miss": true,
@@ -4534,6 +4534,14 @@
   "cc": "AU",
   "src": "city",
   "t": "2026-11-18T05:11:53.160Z"
+ },
+ "city|kerns|CH": {
+  "lat": 46.90121,
+  "lon": 8.27514,
+  "city": "Kerns",
+  "cc": "CH",
+  "src": "city",
+  "t": "2027-01-02T06:06:52.390Z"
  },
  "city|kershaw|US": {
   "lat": 34.55182,
@@ -7217,7 +7225,7 @@
  },
  "city|provincia di siracusa|IT": {
   "miss": true,
-  "t": "2026-12-26T05:59:32.121Z"
+  "t": "2027-01-02T06:06:52.702Z"
  },
  "city|purdue university west lafayette|US": {
   "miss": true,
@@ -10393,7 +10401,7 @@
  },
  "ror|environmental systems research institute, inc.|NL": {
   "miss": true,
-  "t": "2026-12-26T05:59:31.506Z"
+  "t": "2027-01-02T06:06:52.279Z"
  },
  "ror|eth zurich jobs|": {
   "lat": 47.36667,
