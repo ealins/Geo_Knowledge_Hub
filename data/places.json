@@ -3045,7 +3045,7 @@
  },
  "city|firswood|GB": {
   "miss": true,
-  "t": "2026-12-24T05:11:57.796Z"
+  "t": "2027-01-02T05:12:21.564Z"
  },
  "city|fiumicino|IT": {
   "lat": 41.77093,
@@ -4749,7 +4749,7 @@
  },
  "city|la rochelle 8e canton|FR": {
   "miss": true,
-  "t": "2026-12-26T05:11:41.872Z"
+  "t": "2027-01-02T05:12:21.565Z"
  },
  "city|la teste-de-buch|FR": {
   "lat": 44.63278,
@@ -5902,6 +5902,14 @@
   "cc": "US",
   "src": "city",
   "t": "2026-12-11T05:12:05.765Z"
+ },
+ "city|morinville|CA": {
+  "lat": 53.80014,
+  "lon": -113.65203,
+  "city": "Morinville",
+  "cc": "CA",
+  "src": "city",
+  "t": "2027-01-02T05:12:21.820Z"
  },
  "city|mornant|FR": {
   "lat": 45.61885,
@@ -8515,6 +8523,10 @@
   "src": "city",
   "t": "2026-12-13T05:12:52.948Z"
  },
+ "city|sturgeon county|CA": {
+  "miss": true,
+  "t": "2027-01-02T05:12:21.564Z"
+ },
  "city|stuttgart germany|": {
   "miss": true,
   "t": "2026-12-31T07:06:59.160Z"
@@ -9234,6 +9246,10 @@
   "cc": "NL",
   "src": "city",
   "t": "2026-11-29T05:11:35.336Z"
+ },
+ "city|val di vizze|IT": {
+  "miss": true,
+  "t": "2027-01-02T05:12:21.564Z"
  },
  "city|val do dubra|ES": {
   "miss": true,
